@@ -1,0 +1,26 @@
+Command exited with code 0.
+
+Command output:
+/etc/xdg/autostart:
+total 88
+drwxr-xr-x 2 nobody nogroup 4096 nov  2 23:04 .
+drwxr-xr-x 8 nobody nogroup 4096 nov  2 23:04 ..
+-rw-r--r-- 1 nobody nogroup  193 nov 21  2025 at-spi-dbus-bus.desktop
+-rw-r--r-- 1 nobody nogroup 2285 jan 19  2024 blueman.desktop
+-rw-r--r-- 1 nobody nogroup  457 jul 28 11:40 com.system76.CosmicInitialSetup.desktop
+-rw-r--r-- 1 nobody nogroup  349 mar 10  2026 gnome-keyring-pkcs11.desktop
+-rw-r--r-- 1 nobody nogroup  342 mar 10  2026 gnome-keyring-secrets.desktop
+-rw-r--r-- 1 nobody nogroup  309 mar 10  2026 gnome-keyring-ssh.desktop
+-rw-r--r-- 1 nobody nogroup  228 nov 30  2022 ibus-mozc-gnome-initial-setup.desktop
+-rw-r--r-- 1 nobody nogroup  274 nov 30  2022 ibus-mozc-launch-xwayland.desktop
+-rw-r--r-- 1 nobody nogroup  165 jul 20  2023 im-launch.desktop
+-rw-r--r-- 1 nobody nogroup 7793 ago  1  2024 nm-applet.desktop
+-rw-r--r-- 1 nobody nogroup  242 out  1  2025 nvidia-settings-autostart.desktop
+-rw-r--r-- 1 nobody nogroup  331 nov 21  2025 orca-autostart.desktop
+-rw-r--r-- 1 nobody nogroup  246 mar 31  2024 org.gnome.SettingsDaemon.DiskUtilityNotify.desktop
+-rw-r--r-- 1 nobody nogroup  214 jan  9  2023 org.pop_os.transition.Notify.desktop
+-rw-r--r-- 1 nobody nogroup  219 jul 17 21:10 pop-app-folders.desktop
+-rw-r--r-- 1 nobody nogroup  222 jul 17 21:10 pop-flatpak-repos.desktop
+-rw-r--r-- 1 nobody nogroup  369 abr  8  2024 print-applet.desktop
+-rw-r--r-- 1 nobody nogroup  303 mar 31  2024 user-dirs-update-gtk.desktop
+-rw-r--r-- 1 nobody nogroup  250 abr  8  2024 xdg-user-dirs.desktop

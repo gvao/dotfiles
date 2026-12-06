@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+○ waybar.service
+     Loaded: masked (Reason: Unit waybar.service is masked.)
+     Active: inactive (dead) since Tue 2026-11-03 10:25:44 -03; 49s ago
+   Duration: 2min 3.220s
+   Main PID: 6857 (code=killed, signal=TERM)
+        CPU: 445ms
+
+nov 03 10:23:42 pop-os waybar[6857]: [2026-11-03 10:23:42.172] [info] Disco…ark'
+nov 03 10:23:42 pop-os waybar[6857]: [2026-11-03 10:23:42.173] [info] Using….css
+nov 03 10:23:42 pop-os waybar[6857]: basic_string::_M_create
+nov 03 10:23:42 pop-os waybar[6857]: [2026-11-03 10:23:42.217] [warning] mo…mpty
+nov 03 10:23:42 pop-os waybar[6857]: [2026-11-03 10:23:42.233] [warning] mo…mpty
+nov 03 10:23:42 pop-os waybar[6857]: [2026-11-03 10:23:42.244] [warning] mo…mpty
+nov 03 10:23:42 pop-os waybar[6857]: [2026-11-03 10:23:42.492] [info] Bar c…DP-1
+nov 03 10:23:51 pop-os waybar[6857]: Unable to replace properties on 0: Err…r ID
+nov 03 10:25:44 pop-os systemd[1646]: Stopping waybar.service - Highly cust…....
+nov 03 10:25:44 pop-os systemd[1646]: Stopped waybar.service - Highly custo…rs..
+Hint: Some lines were ellipsized, use -l to show in full.
+Waybar está completamente fechado.

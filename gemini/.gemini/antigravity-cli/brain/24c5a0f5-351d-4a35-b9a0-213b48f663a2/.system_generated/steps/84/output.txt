@@ -1,0 +1,46 @@
+The search for ""tmux" "padding"" returned the following summary:
+If you are looking into **padding** or **margins** in `tmux`, it usually refers to one of three things: pane spacing, status bar adjustments, or terminal-level padding. 
+
+Here is how `tmux` handles these contexts:
+
+---
+
+### 1. Pane Padding / Gaps Between Panes
+**Does tmux natively support inner pane padding or margins (gaps between panes)?**
+* **No**, `tmux` does not have a native configuration option to add empty padding/margins *inside* a pane or leave blank gaps (gutters) between split panes[1][2]. Panes always sit directly adjacent to one another separated by a single-character border line[1].
+* Feature requests for internal pane padding or floating gaps have been discussed on the official tmux GitHub repository (e.g., issues #3097 and #3585), but as of now, it is not a built-in feature[3][2].
+* **Workarounds:** 
+  * Some users rely on their **terminal emulator** (such as Kitty, Alacritty, WezTerm, or iTerm2) to handle window padding/margins globally[4]. Since `tmux` fills the terminal window, terminal-level padding will effectively create a border around the entire tmux session.
+  * If you want a centered, padded floating environment, you can use tmux's native **popups** (`display-popup`), which act as floating windows over your layout[5].
+
+---
+
+### 2. Status Bar Padding / Spacing
+If you want to add visual spacing or padding around your **status bar** (for example, to separate it from text or command lines inside your editor)[6]:
+* You can add spaces directly into your `status-left` or `status-right` strings in your `~/.tmux.conf`:
+  ```tmux
+  set -g status-left " #[bold]#S #[default]"
+  set -g status-right "%H:%M "
+  ```
+* To add a subtle boundary buffer above a bottom status bar, some users turn on pane borders for the bottom or use specific status positioning:
+  ```tmux
+  set -g status-position bottom
+  ```
+
+---
+
+### 3. Terminal Window "Gaps" (Font/Size Mismatch)
+If you are seeing an annoying blank strip or padding at the bottom or side of your terminal when maximizing `tmux`, this is usually caused by your terminal emulator's grid sizing rather than tmux itself[7]:
+* Terminal windows snap to character cell dimensions (rows and columns). If your pixel window height doesn't cleanly divide by your font's pixel height, the terminal leaves a small blank dead-zone[7].
+* **Fix:** Adjust your terminal emulator's font size slightly up or down, or look for a "window size / resize hints" setting in your terminal application (like disabling resize constraints)[7].
+
+Sources:
+[1] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVfgwUlLCQFY8moTQ6uL2t7lWr9B6gfxHFyn33SUWsO-4OiRewu-y46GGvtYhPDAPDb7Abc8AX3eREHslOvA6AMYh7f7yY3lpZxSzG8M1RwShiZCxVZYRfJ3hW2lq6W--5q4jzmlQlM0Wbl0KA4XWgvA==)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw6ZlB1PraiJba4nF6hi0z3zrQQ98mAKLKtLZYZN3d27rS_-WkZkAkLREHbKQFS8EKPgvuRyuZIDPTyyhln2tp7f9K2SgcbO1GJjTgaOrsfhI85DNKe9xEk0bvlqcL)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHsRW7_CcmFv---nILBQQ1pUi27cXUY5Gpg-6fBfmJL59iiCicjGKTauZWnEgyDqEL3bW7MrZV_ARy7BAV5uUwmfz7--Dtzp06SIa1T2HMBxt2fkKdLf4AHoxSCBiOW)
+[4] [stackoverflow.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5YqILpDmJqstBNaQZi2BGTxJqeLmT-_Vh3gU8PbiAlQqBBVGlrvjOA_0PVUvvXVGCUVuggCiQ75dGwQJixSZiBIkYipK4IBq_puClMis7OQrDpH9tJvTNygXBdjCIj2AU-HLu3hlK--s-DFREn0pDogYUtAbBR7tfW4mMcmqUPN0QPJmhaY1DN8n1jdUAvA==)
+[5] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEotUp9LZF2TqJVP2RHRYmeiCKnXYCbwKPglNVTqL7qSMFgSvg0ZqKI9TaUXg0mnYCtifHEmolzttUIFRdZCcN6qYNF39quz3AvEIZWvYcJMuUL1QP1zaxMHVlzxl06ojY_Oz2EqAMQlWcTgPQUxBAl-fmftGpnpNxYrOzvOpx2bCbbX02EvTkS3s4U1jxsgKT-8kgjhHBleJe4kZc=)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2BEchX7N5TbdXx6mzICDpKIpHMys1O-a8f92hEqnaySYNqk4mc0_8mYBM9ESP6X9VC76nCQ68oARo38iNAx4O-sMawH_-zA0k4gUp4_tThSHGvNVntx6_2BRc5VY=)
+[7] [stackoverflow.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1yW1LujjWSjmxImH0nfuMqGSPd1DCYZo-6z5tB-0FWa6q_zgeUcPuuD0PfpDcBmpxktMNY15nYX19h1sSEl2lb1b_AfuERYWCWN0_V3PokdVXfyfyLDtz6B3xYu_FueLLElPnICXg11CqjKqzUXLu2WkE234_9nY2yZ10Ft4TsIDqQUucAYbR2JshFyDhjvZMgtYfTSTLvvY5n9d39piK1R3b9PnTq7TXEpkKf_mSg20=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

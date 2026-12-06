@@ -1,0 +1,6 @@
+Created At: 2026-11-18T22:16:10-03:00
+Completed At: 2026-11-18T22:16:18-03:00
+Command exited with code 1.
+
+Command output:
+can't find session: main

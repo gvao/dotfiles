@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+/home/gvao/.dotfiles
+/home/gvao/.dotfiles/alacritty
+/home/gvao/.dotfiles/bash
+/home/gvao/.dotfiles/docs
+/home/gvao/.dotfiles/.git
+/home/gvao/.dotfiles/.gitignore
+/home/gvao/.dotfiles/i3
+/home/gvao/.dotfiles/nvim
+/home/gvao/.dotfiles/READ.md
+/home/gvao/.dotfiles/scripts
+/home/gvao/.dotfiles/sway
+/home/gvao/.dotfiles/tmux
+/home/gvao/.dotfiles/zsh

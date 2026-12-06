@@ -1,0 +1,5 @@
+Created At: 2026-11-14T23:29:58-03:00
+Completed At: 2026-11-14T23:29:58-03:00
+Command exited with code 1.
+
+No output from the command.

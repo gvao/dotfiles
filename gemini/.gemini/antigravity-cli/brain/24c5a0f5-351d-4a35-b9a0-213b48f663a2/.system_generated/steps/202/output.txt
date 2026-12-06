@@ -1,0 +1,4 @@
+Command exited with code 2.
+
+Command output:
+grep: README.md: Arquivo ou diretório inexistente

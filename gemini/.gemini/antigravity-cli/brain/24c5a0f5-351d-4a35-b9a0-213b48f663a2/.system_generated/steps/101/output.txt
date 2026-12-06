@@ -1,0 +1,102 @@
+Command exited with code 0.
+
+Command output:
+@_ctp_status_bg "#181825"
+@batt_icon_status_attached 󱈑
+@batt_icon_status_charged 󰚥
+@batt_icon_status_charging 󰂄
+@batt_icon_status_discharging 󰂃
+@batt_icon_status_unknown 󰂑
+@catppuccin_pane_border_status off
+@catppuccin_pane_status_enabled no
+@catppuccin_pomodoro_plus_text " #{l:#{pomodoro_status}}"
+@catppuccin_status_application "#[fg=#eba0ac]#[fg=#11111b,bg=#eba0ac] #[fg=#cdd6f4,bg=#313244]#{E:@catppuccin_application_text}#[fg=#313244] "
+@catppuccin_status_application_icon_bg "#eba0ac"
+@catppuccin_status_application_icon_fg "#11111b"
+@catppuccin_status_application_text_fg "#cdd6f4"
+@catppuccin_status_background default
+@catppuccin_status_battery "#[fg=#b4befe]#[fg=#11111b,bg=#b4befe]#{l:#{battery_icon}} #[fg=#cdd6f4,bg=#313244]#{E:@catppuccin_battery_text}#[fg=#313244] "
+@catppuccin_status_battery_icon_bg "#b4befe"
+@catppuccin_status_battery_icon_fg "#11111b"
+@catppuccin_status_battery_text_fg "#cdd6f4"
+@catppuccin_status_clima "#[fg=#f9e2af]#[fg=#11111b,bg=#f9e2af] #[fg=#cdd6f4,bg=#313244]#{E:@catppuccin_clima_text}#[fg=#313244] "
+@catppuccin_status_clima_icon_bg "#f9e2af"
+@catppuccin_status_clima_icon_fg "#11111b"
+@catppuccin_status_clima_text_fg "#cdd6f4"
+@catppuccin_status_connect_separator yes
+@catppuccin_status_cpu "#[fg=#f9e2af]#[fg=#11111b,bg=#f9e2af] #[fg=#{l:#{cpu_fg_color}},bg=#{l:#{cpu_bg_color}}]#{E:@catppuccin_cpu_text}#[fg=#{l:#{cpu_bg_color}}] "
+@catppuccin_status_cpu_icon_bg "#f9e2af"
+@catppuccin_status_cpu_icon_fg "#11111b"
+@catppuccin_status_cpu_text_bg "#{l:#{cpu_bg_color}}"
+@catppuccin_status_cpu_text_fg "#{l:#{cpu_fg_color}}"
+@catppuccin_status_date_time "#[fg=#74c7ec]#[fg=#11111b,bg=#74c7ec]󰃰 #[fg=#cdd6f4,bg=#313244]#{E:@catppuccin_date_time_text}#[fg=#313244] "
+@catppuccin_status_date_time_icon_bg "#74c7ec"
+@catppuccin_status_date_time_icon_fg "#11111b"
+@catppuccin_status_date_time_text_fg "#cdd6f4"
+@catppuccin_status_directory "#[fg=#f5e0dc]#[fg=#11111b,bg=#f5e0dc] #[fg=#cdd6f4,bg=#313244]#{E:@catppuccin_directory_text}#[fg=#313244] "
+@catppuccin_status_directory_icon_bg "#f5e0dc"
+@catppuccin_status_directory_icon_fg "#11111b"
+@catppuccin_status_directory_text_fg "#cdd6f4"
+@catppuccin_status_gitmux "#[fg=#94e2d5]#[fg=#11111b,bg=#94e2d5]󰊢 #[fg=#cdd6f4,bg=#313244]#{E:@catppuccin_gitmux_text}#[fg=#313244] "
+@catppuccin_status_gitmux_icon_bg "#94e2d5"
+@catppuccin_status_gitmux_icon_fg "#11111b"
+@catppuccin_status_gitmux_text_fg "#cdd6f4"
+@catppuccin_status_host "#[fg=#cba6f7]#[fg=#11111b,bg=#cba6f7]󰒋 #[fg=#cdd6f4,bg=#313244]#{E:@catppuccin_host_text}#[fg=#313244] "
+@catppuccin_status_host_icon_bg "#cba6f7"
+@catppuccin_status_host_icon_fg "#11111b"
+@catppuccin_status_host_text_fg "#cdd6f4"
+@catppuccin_status_kube "#[fg=#89b4fa]#[fg=#11111b,bg=#89b4fa]󱃾 #[fg=#cdd6f4,bg=#313244]#{E:@catppuccin_kube_text}#[fg=#313244] "
+@catppuccin_status_kube_icon_bg "#89b4fa"
+@catppuccin_status_kube_icon_fg "#11111b"
+@catppuccin_status_kube_text_fg "#cdd6f4"
+@catppuccin_status_left_separator 
+@catppuccin_status_load "#[fg=#89b4fa]#[fg=#11111b,bg=#89b4fa]󰊚 #[fg=#cdd6f4,bg=#313244]#{E:@catppuccin_load_text}#[fg=#313244] "
+@catppuccin_status_load_icon_bg "#89b4fa"
+@catppuccin_status_load_icon_fg "#11111b"
+@catppuccin_status_load_text_fg "#cdd6f4"
+@catppuccin_status_middle_separator ''
+@catppuccin_status_module_text_bg "#{?@catppuccin_status_module_bg_color,#{E:@catppuccin_status_module_bg_color},#{@thm_surface_0}}"
+@catppuccin_status_pomodoro_plus "#[fg=]#[fg=#11111b,bg=] #[fg=#cdd6f4,bg=#313244]#{E:@catppuccin_pomodoro_plus_text}#[fg=#313244] "
+@catppuccin_status_pomodoro_plus_icon_bg ''
+@catppuccin_status_pomodoro_plus_icon_fg "#11111b"
+@catppuccin_status_pomodoro_plus_text_fg "#cdd6f4"
+@catppuccin_status_right_separator " "
+@catppuccin_status_session "#[fg=#{?client_prefix,#{E:@thm_red},#{E:@thm_green}}]#[fg=#11111b,bg=#{?client_prefix,#{E:@thm_red},#{E:@thm_green}}] #[fg=#cdd6f4,bg=#313244]#{E:@catppuccin_session_text}#[fg=#313244] "
+@catppuccin_status_session_icon_bg "#{?client_prefix,#{E:@thm_red},#{E:@thm_green}}"
+@catppuccin_status_session_icon_fg "#11111b"
+@catppuccin_status_session_text_fg "#cdd6f4"
+@catppuccin_status_uptime "#[fg=#74c7ec]#[fg=#11111b,bg=#74c7ec]󰔟 #[fg=#cdd6f4,bg=#313244]#{E:@catppuccin_uptime_text}#[fg=#313244] "
+@catppuccin_status_uptime_icon_bg "#74c7ec"
+@catppuccin_status_uptime_icon_fg "#11111b"
+@catppuccin_status_uptime_text_fg "#cdd6f4"
+@catppuccin_status_user "#[fg=#89dceb]#[fg=#11111b,bg=#89dceb] #[fg=#cdd6f4,bg=#313244]#{E:@catppuccin_user_text}#[fg=#313244] "
+@catppuccin_status_user_icon_bg "#89dceb"
+@catppuccin_status_user_icon_fg "#11111b"
+@catppuccin_status_user_text_fg "#cdd6f4"
+@catppuccin_status_weather "#[fg=#f9e2af]#[fg=#11111b,bg=#f9e2af] #[fg=#cdd6f4,bg=#313244]#{E:@catppuccin_weather_text}#[fg=#313244] "
+@catppuccin_status_weather_icon_bg "#f9e2af"
+@catppuccin_status_weather_icon_fg "#11111b"
+@catppuccin_status_weather_text_fg "#cdd6f4"
+@catppuccin_window_current_left_separator "#[fg=#{@_ctp_status_bg},reverse]#[none]"
+@catppuccin_window_current_right_separator "#[fg=#{@_ctp_status_bg},reverse]#[none]"
+@catppuccin_window_left_separator "#[fg=#{@_ctp_status_bg},reverse]#[none]"
+@catppuccin_window_right_separator "#[fg=#{@_ctp_status_bg},reverse]#[none]"
+@catppuccin_window_status_style rounded
+@cpu_low_bg_color "#{E:@catppuccin_status_module_text_bg}"
+@cpu_medium_bg_color "#{E:@catppuccin_status_module_text_bg}"
+status 2
+status-bg default
+status-fg default
+status-format[0] "#[align=left range=left #{E:status-left-style}]#[push-default]#{T;=/#{status-left-length}:status-left}#[pop-default]#[norange default]#[list=on align=#{status-justify}]#[list=left-marker]<#[list=right-marker]>#[list=on]#{W:#[range=window|#{window_index} #{E:window-status-style}#{?#{&&:#{window_last_flag},#{!=:#{E:window-status-last-style},default}}, #{E:window-status-last-style},}#{?#{&&:#{window_bell_flag},#{!=:#{E:window-status-bell-style},default}}, #{E:window-status-bell-style},#{?#{&&:#{||:#{window_activity_flag},#{window_silence_flag}},#{!=:#{E:window-status-activity-style},default}}, #{E:window-status-activity-style},}}]#[push-default]#{T:window-status-format}#[pop-default]#[norange default]#{?window_end_flag,,#{window-status-separator}},#[range=window|#{window_index} list=focus #{?#{!=:#{E:window-status-current-style},default},#{E:window-status-current-style},#{E:window-status-style}}#{?#{&&:#{window_last_flag},#{!=:#{E:window-status-last-style},default}}, #{E:window-status-last-style},}#{?#{&&:#{window_bell_flag},#{!=:#{E:window-status-bell-style},default}}, #{E:window-status-bell-style},#{?#{&&:#{||:#{window_activity_flag},#{window_silence_flag}},#{!=:#{E:window-status-activity-style},default}}, #{E:window-status-activity-style},}}]#[push-default]#{T:window-status-current-format}#[pop-default]#[norange list=on default]#{?window_end_flag,,#{window-status-separator}}}#[nolist align=right range=right #{E:status-right-style}]#[push-default]#{T;=/#{status-right-length}:status-right}#[pop-default]#[norange default]"
+status-format[1] "#[align=centre]#{P:#{?pane_active,#[reverse],}#{pane_index}[#{pane_width}x#{pane_height}]#[default] }"
+status-interval 5
+status-justify left
+status-keys emacs
+status-left " "
+status-left-length 100
+status-left-style default
+status-position top
+status-right " #{E:@catppuccin_status_directory}#{E:@catppuccin_status_session}"
+status-right-length 100
+status-right-style default
+status-style "bg=#181825,fg=#cdd6f4"

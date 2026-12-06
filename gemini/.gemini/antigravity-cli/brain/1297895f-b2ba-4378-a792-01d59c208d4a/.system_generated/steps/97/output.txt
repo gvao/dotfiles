@@ -1,0 +1,26 @@
+Created At: 2026-11-15T00:30:54-03:00
+Completed At: 2026-11-15T00:30:55-03:00
+Command exited with code 0.
+
+Command output:
+       new-session [-AdDEPX] [-c start-directory] [-e environment] [-f  flags]
+               [-F  format] [-n window-name] [-s session-name] [-t group-name]
+               [-x width] [-y height] [shell-command]
+                     (alias: new)
+               Create a new session with name session-name.
+
+               The new session is attached to the current terminal  unless  -d
+               is  given.   window-name  and shell-command are the name of and
+               shell command to execute in the initial window.  With  -d,  the
+               initial  size comes from the global default-size option; -x and
+               -y can be used to specify a different size.  ‘-’ uses the  size
+               of  the  current  client  if  any.   If  -x or -y is given, the
+               default-size option is set for the session.  -f sets  a  comma-
+               separated list of client flags (see attach-session).
+
+               If  run  from a terminal, any termios(4) special characters are
+               saved and used for new windows in the new session.
+
+               The -A flag makes new-session  behave  like  attach-session  if
+               session-name already exists; if -A is given, -D behaves like -d
+               to attach-session, and -X behaves like -x to attach-session.

@@ -1,0 +1,56 @@
+The search for "tmux status bar blank line padding "status 2"" returned the following summary:
+To add a blank padding line above or below your tmux status bar using tmux's multi-line status feature (`set -g status 2`), you can configure the individual `status-format` lines[1]. 
+
+Depending on whether you want the blank padding line to act as a spacer **above** or **below** your actual status bar, add one of the following configurations to your `~/.tmux.conf` file:
+
+### Option 1: Blank padding line *above* the status bar
+If you want an empty spacer line sitting right on top of your main status bar, set `status-format[0]` to empty and push your real status configuration to `status-format[1]`[1]:
+
+```tmux
+# Enable a 2-line status bar
+set -g status 2
+
+# Line 0: Blank padding line (top)
+set -g 'status-format[0]' ''
+
+# Line 1: Your actual active status bar content (bottom)
+set -g 'status-format[1]' '#{T:status-left}#{T:window-status-current}#{T:window-status}#{T:status-right}'
+```
+
+### Option 2: Blank padding line *below* the status bar
+If you want your main status bar on top and an empty spacer line padded right underneath it (separating it from the bottom edge of the terminal window):
+
+```tmux
+# Enable a 2-line status bar
+set -g status 2
+
+# Line 0: Your actual active status bar content (top)
+set -g 'status-format[0]' '#{T:status-left}#{T:window-status-current}#{T:window-status}#{T:status-right}'
+
+# Line 1: Blank padding line (bottom)
+set -g 'status-format[1]' ''
+```
+
+---
+
+### Pro-Tip: Matching Background Colors
+If your terminal background isn't the default transparent/black, a blank status line (`''`) might render with tmux's default background color, creating an awkward contrasting block. 
+
+To ensure the blank padding line cleanly matches your theme's background, you can force its background color using formatting styles. For example, to make a blank padding line match a black or specific theme background (`colour232`):
+
+```tmux
+set -g status 2
+set -g 'status-format[0]' '#[bg=colour232] '
+set -g 'status-format[1]' '#[bg=colour235,fg=colour255] #S #[default]'
+```
+
+After adding either configuration to your `~/.tmux.conf`, reload your settings inside tmux by pressing `prefix` (usually `Ctrl+b` or `Ctrl+space`) followedr by `:` and typing[2]:
+```text
+source-file ~/.tmux.conf
+```
+
+Sources:
+[1] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE7F5AXupf84NxhWZdcQw75Zr-KUvUtendtOnt88xE86BCw2-EOpL35r_2VZLmPBBLTfRgjs8HRSnWeQWJnjO6tx9zo4PhiZar6aY0-7ERTCj1JmNLGe7F1y1iX-Vn_tegCDzIeI5AQ7EExUlKxpYfUVrSs_rz74bEE_IKNc6adfY8gNItB-Nt8Z8FIsOJDE8TdJ75g)
+[2] [baeldung.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGww1DFTE7KFnTEMWRfxB_4Zo9y0KCZvd7ok0cZ8a59w68niXIdtIYDep5E-_wifyR_Q_R-C0sjxWD9Rbw4X_7N7hUQi7XnQnazT3izx-7lR24kwPXvaZhhYIkcLcg6rYlhXmJ-SD1hyPVUhpRl_YaTGaE=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+SWAY_CHEATSHEET.md  TMUX_CHEATSHEET.md

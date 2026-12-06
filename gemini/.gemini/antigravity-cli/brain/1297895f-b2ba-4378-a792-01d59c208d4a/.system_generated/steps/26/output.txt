@@ -1,0 +1,9 @@
+Created At: 2026-11-15T00:21:59-03:00
+Completed At: 2026-11-15T00:21:59-03:00
+Command exited with code 0.
+
+Command output:
+./tmux/.tmux/plugins/vim-tmux-navigator
+./tmux/.tmux/plugins/vim-tmux-navigator/vim-tmux-navigator.tmux
+./tmux/.tmux/plugins/vim-tmux-navigator/plugin/tmux_navigator.vim
+./tmux/.tmux/plugins/vim-tmux-navigator/doc/tmux-navigator.txt

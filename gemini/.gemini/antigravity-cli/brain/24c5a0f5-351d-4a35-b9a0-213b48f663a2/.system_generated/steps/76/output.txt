@@ -1,0 +1,6 @@
+Command exited with code 0.
+
+Command output:
+ M README.md
+ M alacritty/.config/alacritty/alacritty.toml
+?? docs/NVIM_CHEATSHEET.md

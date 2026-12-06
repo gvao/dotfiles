@@ -1,0 +1,28 @@
+Created At: 2026-11-14T23:33:51-03:00
+Completed At: 2026-11-14T23:33:52-03:00
+Command exited with code 0.
+
+Command output:
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/go.mod
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/cmd/api/main.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/infra/eventbus/bus.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/infra/eventbus/bus_test.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/infra/projection/repository.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/infra/projection/read_model.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/infra/projection/handler.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/infra/eventstore/task_repository.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/infra/eventstore/store.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/infra/commandbus/task_handlers.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/infra/commandbus/bus.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/infra/commandbus/bus_test.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/domain/task/repository.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/domain/task/commands.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/domain/task/aggregate.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/domain/task/aggregate_test.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/domain/task/events.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/domain/command.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/domain/event.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/pkg/uuid/uuid.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/transport/http/router.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/internal/transport/http/handler.go
+/home/gvao/.gemini/antigravity/scratch/go-event-sourcing-todo/README.md

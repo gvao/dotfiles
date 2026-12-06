@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+/home/gvao/.dotfiles/docs/SWAY_CHEATSHEET.md
+/home/gvao/.dotfiles/docs/TMUX_CHEATSHEET.md

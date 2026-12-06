@@ -1,0 +1,1 @@
+Made 1 replacement in /home/gvao/.dotfiles/sway/.config/sway/config starting at line 118 (+2/-2 lines).

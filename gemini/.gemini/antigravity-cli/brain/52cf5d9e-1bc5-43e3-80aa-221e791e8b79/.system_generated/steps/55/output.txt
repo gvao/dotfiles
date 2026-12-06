@@ -1,0 +1,6 @@
+Created At: 2026-11-18T22:05:07-03:00
+Completed At: 2026-11-18T22:05:17-03:00
+Command exited with code 0.
+
+Command output:
+status-right " #{E:@catppuccin_status_directory}#{E:@catppuccin_status_session}"

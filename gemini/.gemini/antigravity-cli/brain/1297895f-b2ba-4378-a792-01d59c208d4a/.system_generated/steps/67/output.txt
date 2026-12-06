@@ -1,0 +1,27 @@
+Created At: 2026-11-15T00:26:35-03:00
+Completed At: 2026-11-15T00:26:35-03:00
+Command exited with code 0.
+
+Command output:
+docs/TMUX_CHEATSHEET.md:1:# Tmux Cheatsheet & Guia de Produtividade
+docs/TMUX_CHEATSHEET.md:3:> Documentação e referência rápida baseada nas configurações portáteis dos seus dotfiles em [`.tmux.conf`](file:///home/gvao/.dotfiles/tmux/.tmux.conf).
+docs/TMUX_CHEATSHEET.md:9:* **Tema Visual**: Catppuccin Mocha com 24-bit True Color (`tmux-256color` + overrides RGB).
+docs/TMUX_CHEATSHEET.md:19:  - Bootstrap automático do **TPM**: ao clonar seus dotfiles em um computador novo, o tmux baixa o TPM e instala todos os plugins sozinho na primeira execução.
+docs/TMUX_CHEATSHEET.md:20:  - `tmux/.tmux/` ignorado no `.gitignore` para não versionar plugins de terceiros.
+docs/TMUX_CHEATSHEET.md:41:| `Ctrl+a` seguido de `r` | **Recarrega** o `.tmux.conf` instantaneamente sem fechar a sessão. |
+docs/TMUX_CHEATSHEET.md:74:O modo de cópia usa as teclas clássicas do Vim e sincroniza direto com a área de transferência do Linux (X11 / Wayland via `xclip` / `wl-copy` / `tmux-yank`):
+docs/TMUX_CHEATSHEET.md:86:| `Ctrl+a` seguido de `]` | Cola o conteúdo do buffer interno do tmux (ou use `Ctrl+Shift+V` normal do terminal). |
+docs/TMUX_CHEATSHEET.md:93:### Atalhos no Tmux:
+docs/TMUX_CHEATSHEET.md:99:| `Ctrl+a` seguido de `:` | Abre a linha de comandos do tmux. |
+docs/TMUX_CHEATSHEET.md:104:tmux new -s meu-projeto
+docs/TMUX_CHEATSHEET.md:107:tmux ls
+docs/TMUX_CHEATSHEET.md:110:tmux attach -t meu-projeto
+docs/TMUX_CHEATSHEET.md:112:tmux a
+docs/TMUX_CHEATSHEET.md:115:tmux kill-session -t meu-projeto
+docs/TMUX_CHEATSHEET.md:124:| `tmux-plugins/tpm` | Gerenciador oficial de plugins do Tmux. |
+docs/TMUX_CHEATSHEET.md:125:| `tmux-plugins/tmux-sensible` | Configurações padrão universais e seguras. |
+docs/TMUX_CHEATSHEET.md:126:| `catppuccin/tmux#v2.1.2` | Tema estético moderno Mocha com pílulas arredondadas. |
+docs/TMUX_CHEATSHEET.md:127:| `tmux-plugins/tmux-yank` | Cópia integrada ao clipboard do sistema operacional. |
+docs/TMUX_CHEATSHEET.md:128:| `tmux-plugins/tmux-resurrect` | Salva o estado (`Ctrl+a` + `Ctrl+s`) e restaura (`Ctrl+a` + `Ctrl+r`). |
+docs/TMUX_CHEATSHEET.md:129:| `tmux-plugins/tmux-continuum` | Salva e restaura as sessões automaticamente a cada 15 min. |
+docs/TMUX_CHEATSHEET.md:132:* `Ctrl+a` seguido de `I` *(Shift+i)*: Instala plugins declarados no `.tmux.conf`.

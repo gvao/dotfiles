@@ -1,0 +1,19 @@
+{
+  "plugins": {
+    "swarm": {
+      "enabled": true
+    }
+  },
+  "sidecars": {
+    "swarm/swarm_board": {
+      "projectId": "c9fcbfc9-dfd7-451b-8a24-ce074f11f2fb",
+      "resolvedPermissions": {},
+      "schemaVersion": 1
+    }
+  },
+  "userSettings": {
+    "permissionGrantsV2Migrated": true,
+    "remoteControlHostname": "pop-os-mighty-halo",
+    "sandboxEnabledAtV2Migration": true
+  }
+}

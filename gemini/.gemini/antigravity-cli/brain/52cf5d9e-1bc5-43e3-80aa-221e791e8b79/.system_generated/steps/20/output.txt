@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+/home/gvao/.local/share/tmux/resurrect
+/home/gvao/.local/share/tmux/resurrect/tmux_resurrect_20261103T100755.txt
+/home/gvao/.local/share/tmux/resurrect/tmux_resurrect_20261103T013909.txt
+/home/gvao/.dotfiles/tmux/.tmux/plugins/tmux-resurrect
+/home/gvao/.dotfiles/tmux/.tmux/plugins/tmux-resurrect/tests/helpers/resurrect_helpers.sh
+/home/gvao/.dotfiles/tmux/.tmux/plugins/tmux-resurrect/tests/test_resurrect_save.sh
+/home/gvao/.dotfiles/tmux/.tmux/plugins/tmux-resurrect/tests/test_resurrect_restore.sh
+/home/gvao/.dotfiles/tmux/.tmux/plugins/tmux-resurrect/resurrect.tmux

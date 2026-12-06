@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "hindsight": {
+      "url": "http://127.0.0.1:8888/mcp",
+      "headers": {
+        "X-Bank-Id": "hermes"
+      }
+    }
+  }
+}

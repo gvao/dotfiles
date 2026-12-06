@@ -1,0 +1,40 @@
+Created At: 2026-11-15T00:21:52-03:00
+Completed At: 2026-11-15T00:21:53-03:00
+Command exited with code 0.
+
+Command output:
+./tmux/.tmux/plugins/tmux-resurrect/scripts/restore.sh:204:		tmux select-pane -t "$session_name:$window_number.$pane_index" -T "$pane_title"
+./tmux/.tmux/plugins/tmux-resurrect/scripts/restore.sh:322:			tmux select-pane -t "$active_pane"
+./tmux/.tmux/plugins/tmux-resurrect/scripts/process_restore_helpers.sh:19:		tmux select-pane -t "$pane_index"
+./tmux/.tmux/plugins/vim-tmux-navigator/vim-tmux-navigator.tmux:57:  for k in $(echo "$move_left");  do bind_key_vim "$k" "select-pane -L"; done
+./tmux/.tmux/plugins/vim-tmux-navigator/vim-tmux-navigator.tmux:58:  for k in $(echo "$move_down");  do bind_key_vim "$k" "select-pane -D"; done
+./tmux/.tmux/plugins/vim-tmux-navigator/vim-tmux-navigator.tmux:59:  for k in $(echo "$move_up");    do bind_key_vim "$k" "select-pane -U"; done
+./tmux/.tmux/plugins/vim-tmux-navigator/vim-tmux-navigator.tmux:60:  for k in $(echo "$move_right"); do bind_key_vim "$k" "select-pane -R"; done
+./tmux/.tmux/plugins/vim-tmux-navigator/vim-tmux-navigator.tmux:61:  for k in $(echo "$move_prev");  do bind_key_vim "$k" "select-pane -l"; done
+./tmux/.tmux/plugins/vim-tmux-navigator/plugin/tmux_navigator.vim:143:    let args = 'select-pane -t ' . shellescape($TMUX_PANE) . ' -' . tr(a:direction, 'phjkl', 'lLDUR')
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:99:bind-key -n 'C-h' if-shell "$is_vim" 'send-keys C-h'  'select-pane -L'
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:100:bind-key -n 'C-j' if-shell "$is_vim" 'send-keys C-j'  'select-pane -D'
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:101:bind-key -n 'C-k' if-shell "$is_vim" 'send-keys C-k'  'select-pane -U'
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:102:bind-key -n 'C-l' if-shell "$is_vim" 'send-keys C-l'  'select-pane -R'
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:105:    "bind-key -n 'C-\\' if-shell \"$is_vim\" 'send-keys C-\\'  'select-pane -l'"
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:107:    "bind-key -n 'C-\\' if-shell \"$is_vim\" 'send-keys C-\\\\'  'select-pane -l'"
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:109:bind-key -T copy-mode-vi 'C-h' select-pane -L
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:110:bind-key -T copy-mode-vi 'C-j' select-pane -D
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:111:bind-key -T copy-mode-vi 'C-k' select-pane -U
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:112:bind-key -T copy-mode-vi 'C-l' select-pane -R
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:113:bind-key -T copy-mode-vi 'C-\' select-pane -l
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:249:option to `select-pane`, which keeps the window zoomed if it was zoomed. To
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:329:bind-key -n 'C-h' if-shell "$is_vim" { send-keys C-h } { if-shell -F '#{pane_at_left}'   {} { select-pane -L } }
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:330:bind-key -n 'C-j' if-shell "$is_vim" { send-keys C-j } { if-shell -F '#{pane_at_bottom}' {} { select-pane -D } }
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:331:bind-key -n 'C-k' if-shell "$is_vim" { send-keys C-k } { if-shell -F '#{pane_at_top}'    {} { select-pane -U } }
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:332:bind-key -n 'C-l' if-shell "$is_vim" { send-keys C-l } { if-shell -F '#{pane_at_right}'  {} { select-pane -R } }
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:334:bind-key -T copy-mode-vi 'C-h' if-shell -F '#{pane_at_left}'   {} { select-pane -L }
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:335:bind-key -T copy-mode-vi 'C-j' if-shell -F '#{pane_at_bottom}' {} { select-pane -D }
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:336:bind-key -T copy-mode-vi 'C-k' if-shell -F '#{pane_at_top}'    {} { select-pane -U }
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:337:bind-key -T copy-mode-vi 'C-l' if-shell -F '#{pane_at_right}'  {} { select-pane -R }
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:372:bind -r C-h run "tmux select-pane -L"
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:373:bind -r C-j run "tmux select-pane -D"
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:374:bind -r C-k run "tmux select-pane -U"
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:375:bind -r C-l run "tmux select-pane -R"
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:376:bind -r C-\ run "tmux select-pane -l"
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:573:[Mislav's original external script]: https://github.com/mislav/dotfiles/blob/master/bin/tmux-vim-select-pane

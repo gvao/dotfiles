@@ -1,0 +1,26 @@
+Command exited with code 0.
+
+Command output:
+15-| `i3/` | Window manager i3 (X11) com i3status e Picom (compositor). | `~/.config/i3/`, `~/.config/i3status/`, `~/.config/picom/` |
+16-| `nvim/` | Neovim com Lazy.nvim, LSP, autocompletion e tema Catppuccin. | `~/.config/nvim/` |
+17-| `sway/` | Window manager Sway (Wayland) com Waybar, Mako e Wofi. | `~/.config/sway/`, `~/.config/waybar/`, `~/.config/mako/`, `~/.config/wofi/` |
+18-| `tmux/` | Tmux com TPM, Catppuccin, vim-tmux-navigator e resurrect. | `~/.tmux.conf`, `~/.tmux/` |
+19-| `zsh/` | Zsh com configuração modular (aliases, FZF, prompt, syntax highlighting). | `~/.zshrc`, `~/.zsh/` |
+20:| `scripts/` | Scripts utilitários avulsos (ex: otimização de VRAM/swap). | `~/scripts/` |
+21-
+22----
+23-
+24-## 🚀 Instalação
+25-
+--
+124-│       ├── env.sh
+125-│       ├── fzf.sh
+126-│       ├── path.sh
+127-│       ├── prompt.sh
+128-│       └── syntax-highlighting.sh
+129:├── scripts/            # Utilitários
+130-│   └── otimizar_vram_swap.sh
+131-├── docs/               # Documentação
+132-│   ├── NVIM_CHEATSHEET.md
+133-│   ├── SWAY_CHEATSHEET.md
+134-│   └── TMUX_CHEATSHEET.md

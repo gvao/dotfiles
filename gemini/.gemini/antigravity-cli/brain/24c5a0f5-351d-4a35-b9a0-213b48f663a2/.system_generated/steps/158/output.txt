@@ -1,0 +1,39 @@
+Command exited with code 0.
+
+Command output:
+root         790  0.1  0.1 621664  8996 ?        SNsl 10:19   0:00 /usr/bin/cosmic-greeter-daemon
+root        1062  0.0  0.0   3868  3844 ?        SNLs 10:19   0:00 greetd --config /etc/greetd/cosmic-greeter.toml
+gvao        2489  0.0  0.2 692304 16132 ?        SNsl 10:20   0:00 /usr/bin/cosmic-applet-status-area --status-notifier-watcher
+gvao        6455  0.0  0.0  77828  7188 tty1     SN+  10:23   0:00 /usr/bin/cosmic-session
+gvao        6540  3.0  2.1 2084300 170312 tty1   S<l+ 10:23   0:01 cosmic-comp
+gvao        6588  0.1  0.1 570740 15956 tty1     SNl+ 10:23   0:00 cosmic-settings-daemon
+gvao        6654  0.1  0.2 708832 21868 tty1     SNl+ 10:23   0:00 cosmic-notifications
+gvao        6656  0.8  1.5 1935156 125316 tty1   SNl+ 10:23   0:00 cosmic-panel
+gvao        6657  0.3  1.3 2205992 108760 tty1   SNl+ 10:23   0:00 cosmic-app-library
+gvao        6659  0.3  1.3 2138332 108448 tty1   SNl+ 10:23   0:00 cosmic-launcher
+gvao        6664  0.3  1.7 2520676 140696 tty1   SNl+ 10:23   0:00 cosmic-workspaces
+gvao        6672  0.2  0.3 1522656 28488 tty1    SNl+ 10:23   0:00 cosmic-osd
+gvao        6694  0.5  0.3 1798268 26184 tty1    SNl+ 10:23   0:00 cosmic-osk
+gvao        6700  0.5  0.4 179472 35092 tty1     SNl+ 10:23   0:00 cosmic-bg
+gvao        6735  0.2  0.4 1542692 36124 tty1    SNl+ 10:23   0:00 cosmic-greeter
+gvao        6736  0.4  0.6 2194952 49708 tty1    SNl+ 10:23   0:00 cosmic-files-applet
+gvao        6737  0.0  0.0 415192  6476 tty1     SNl+ 10:23   0:00 cosmic-idle
+gvao        6806  0.1  0.3 899112 30396 tty1     SNl+ 10:23   0:00 cosmic-applet-audio
+gvao        6813  0.1  0.3 1169524 31076 tty1    SNl+ 10:23   0:00 cosmic-applet-battery
+gvao        6829  0.2  0.3 899148 30832 tty1     SNl+ 10:23   0:00 cosmic-applet-bluetooth
+gvao        6840  0.2  0.3 899476 31332 tty1     SNl+ 10:23   0:00 cosmic-applet-input-sources
+gvao        6854  0.2  0.4 1034324 32712 tty1    SNl+ 10:23   0:00 cosmic-applet-network
+gvao        6857  0.6  0.6 1137088 54832 ?       SNsl 10:23   0:00 /usr/bin/waybar
+gvao        6860  0.1  0.3 899172 30220 tty1     SNl+ 10:23   0:00 cosmic-applet-notifications
+gvao        6866  0.1  0.3 899184 29880 tty1     SNl+ 10:23   0:00 cosmic-applet-power
+gvao        6893  0.1  0.3 899112 31000 tty1     SNl+ 10:23   0:00 cosmic-applet-status-area
+gvao        6899  0.1  0.3 899128 30400 tty1     SNl+ 10:23   0:00 cosmic-applet-tiling
+gvao        6901  0.1  0.4 899500 32108 tty1     SNl+ 10:23   0:00 cosmic-applet-time
+gvao        6917  0.1  0.3 831788 30348 tty1     SNl+ 10:23   0:00 cosmic-panel-button com.system76.CosmicWorkspaces
+gvao        6919  0.2  0.3 900088 31772 tty1     SNl+ 10:23   0:00 cosmic-app-list
+gvao        6938  0.1  0.3 899756 30088 tty1     SNl+ 10:23   0:00 cosmic-applet-minimize
+gvao        6945  0.1  0.3 831512 29316 tty1     SNl+ 10:23   0:00 cosmic-panel-button com.system76.CosmicAppLibrary
+gvao        6951  0.3  1.4 1480872 113852 ?      SNsl 10:23   0:00 /usr/libexec/xdg-desktop-portal-cosmic
+gvao        6952  0.1  0.3 831520 29420 tty1     SNl+ 10:23   0:00 cosmic-panel-button com.system76.CosmicLauncher
+gvao        6954  0.1  0.3 831516 29856 tty1     SNl+ 10:23   0:00 cosmic-panel-button com.system76.CosmicWorkspaces
+gvao        6965  0.0  0.2 1194916 18040 tty1    SNl+ 10:23   0:00 /usr/lib/pop-launcher/plugins/cosmic_toplevel/cosmic-toplevel

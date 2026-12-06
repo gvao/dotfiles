@@ -1,0 +1,3 @@
+Created At: 2026-11-14T23:23:58-03:00
+Completed At: 2026-11-14T23:24:52-03:00
+A1: Tarefas / To-Do simples (ex: CriarTarefa, AtualizarDescricao, ConcluirTarefa, ExcluirTarefa)

@@ -1,0 +1,6 @@
+{
+  "summary": "Plano de diagnóstico e resolução do Tmux: remoção definitiva de atalhos que interceptam Ctrl+l / Ctrl+hjkl, explicação do congelamento da restauração de sessões pelo tmux-resurrect/continuum, e correção da ordem do TPM no .tmux.conf.",
+  "updatedAt": "2026-11-19T01:10:39.972837583Z",
+  "requestFeedback": true,
+  "userFacing": true
+}

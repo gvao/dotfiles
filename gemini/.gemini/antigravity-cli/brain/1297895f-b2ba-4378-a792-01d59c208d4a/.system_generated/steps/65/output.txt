@@ -1,0 +1,11 @@
+Created At: 2026-11-15T00:26:31-03:00
+Completed At: 2026-11-15T00:26:31-03:00
+Command exited with code 0.
+
+Command output:
+total 36
+drwxrwxr-x  2 gvao gvao 4096 nov  3 02:08 .
+drwxrwxr-x 12 gvao gvao 4096 nov  3 01:47 ..
+-rw-r--r--  1 gvao gvao 8244 nov  3 02:08 NVIM_CHEATSHEET.md
+-rw-r--r--  1 gvao gvao 8030 nov  3 10:33 SWAY_CHEATSHEET.md
+-rw-r--r--  1 gvao gvao 5819 nov 15 00:23 TMUX_CHEATSHEET.md

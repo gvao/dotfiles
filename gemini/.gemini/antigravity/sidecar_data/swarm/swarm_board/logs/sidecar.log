@@ -1,0 +1,3 @@
+=== sidecar "swarm/swarm_board" started at 2026-11-14T23:18:53-03:00 ===
+[swarm_board] app data dirs: /home/gvao/.gemini/antigravity
+[sidecar] listening on 127.0.0.1:42201

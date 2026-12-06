@@ -1,0 +1,6 @@
+Created At: 2026-11-14T23:29:32-03:00
+Completed At: 2026-11-14T23:29:33-03:00
+Command exited with code 127.
+
+Command output:
+bash: linha 1: go: comando não encontrado

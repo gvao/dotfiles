@@ -1,0 +1,3 @@
+Created At: 2026-11-14T23:24:58-03:00
+Completed At: 2026-11-14T23:25:06-03:00
+A1: (Recommended) SQLite (arquivo local, persistência real sem precisar subir containers no Docker)

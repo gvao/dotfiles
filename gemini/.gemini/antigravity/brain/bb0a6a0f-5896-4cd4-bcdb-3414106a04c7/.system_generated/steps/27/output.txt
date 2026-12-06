@@ -1,0 +1,13 @@
+Created At: 2026-11-14T23:29:54-03:00
+Completed At: 2026-11-14T23:29:54-03:00
+Command exited with code 0.
+
+Command output:
+nvim .bash_logout 
+cargo -v
+apt search cargo
+go version
+go version
+apt search go
+apt search golanG
+apt search golang

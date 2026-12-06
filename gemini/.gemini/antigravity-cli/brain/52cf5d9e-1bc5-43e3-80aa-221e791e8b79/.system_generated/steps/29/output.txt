@@ -1,0 +1,477 @@
+Created At: 2026-11-18T22:03:08-03:00
+Completed At: 2026-11-18T22:03:12-03:00
+Command exited with code 0.
+
+Command output:
+commit f644bdd69767c7c9890ed9b62237962542aaf573
+Author: Yuri Galvão <yuri.gvao@gmail.com>
+Date:   Tue Nov 3 01:48:27 2026 -0300
+
+    created documentation
+
+diff --git a/README.md b/README.md
+new file mode 100644
+index 0000000..bb9f8a6
+--- /dev/null
++++ b/README.md
+@@ -0,0 +1,178 @@
++# 🗂️ Dotfiles
++
++Repositório pessoal com todas as configurações do meu ambiente de desenvolvimento e desktop Linux, gerenciado com [GNU Stow](https://www.gnu.org/software/stow/).
++
++Cada diretório na raiz é um **módulo independente** que espelha a estrutura do `$HOME` — basta um comando `stow` para criar os symlinks automaticamente no lugar certo.
++
++---
++
++## 📦 Módulos Disponíveis
++
++| Módulo | Descrição | Destino dos Symlinks |
++| :--- | :--- | :--- |
++| `alacritty/` | Terminal GPU-accelerated com tema Catppuccin (Mocha & Latte). | `~/.config/alacritty/` |
++| `bash/` | Configuração do Bash com Oh My Bash, `.bashrc` e `.inputrc`. | `~/` |
++| `i3/` | Window manager i3 (X11) com i3status e Picom (compositor). | `~/.config/i3/`, `~/.config/i3status/`, `~/.config/picom/` |
++| `nvim/` | Neovim com Lazy.nvim, LSP, autocompletion e tema Catppuccin. | `~/.config/nvim/` |
++| `sway/` | Window manager Sway (Wayland) com Waybar, Mako e Wofi. | `~/.config/sway/`, `~/.config/waybar/`, `~/.config/mako/`, `~/.config/wofi/` |
++| `tmux/` | Tmux com TPM, Catppuccin, vim-tmux-navigator e resurrect. | `~/.tmux.conf`, `~/.tmux/` |
++| `zsh/` | Zsh com configuração modular (aliases, FZF, prompt, syntax highlighting). | `~/.zshrc`, `~/.zsh/` |
++| `scripts/` | Scripts utilitários avulsos (ex: otimização de VRAM/swap). | `~/scripts/` |
++
++---
++
++## 🚀 Instalação
++
++### Requisitos
++
++- [Git](https://git-scm.com/)
++- [GNU Stow](https://www.gnu.org/software/stow/) (`sudo apt install stow` / `sudo pacman -S stow`)
++
++### 1. Clonar o repositório
++
++```bash
++git clone https://github.com/gvao/dotfiles.git ~/.dotfiles
++cd ~/.dotfiles
++```
++
++### 2. Instalar módulos com Stow
++
++O GNU Stow cria **symlinks** dos arquivos de cada módulo para o seu `$HOME`, respeitando a estrutura de diretórios interna.
++
++#### Instalar um módulo específico
++
++```bash
++stow nvim        # Cria: ~/.config/nvim → .dotfiles/nvim/.config/nvim
++stow tmux        # Cria: ~/.tmux.conf → .dotfiles/tmux/.tmux.conf
++stow sway        # Cria: ~/.config/sway, waybar, mako, wofi
++```
++
++#### Instalar todos os módulos de uma vez
++
++```bash
++stow */
++```
++
++#### Remover symlinks de um módulo
++
++```bash
++stow -D nvim     # Remove os symlinks do nvim sem apagar os arquivos
++```
++
++#### Reinstalar (atualizar) um módulo
++
++```bash
++stow -R tmux     # Remove e recria os symlinks do tmux
++```
++
++> [!TIP]
++> Se houver conflito (arquivo já existe no destino), o Stow vai avisar. Faça backup do arquivo existente e remova-o antes de rodar o `stow`.
++
++### 3. Exemplo prático completo
++
++```bash
++# Clonar
++git clone https://github.com/SEU_USUARIO/dotfiles.git ~/.dotfiles
++cd ~/.dotfiles
++
++# Instalar shell + terminal + editor + WM
++stow zsh alacritty nvim tmux sway
++
++# Pronto! Todos os symlinks foram criados no $HOME.
++```
++
++---
++
++## 🗺️ Estrutura do Repositório
++
++```
++~/.dotfiles/
++├── alacritty/          # Terminal
++│   └── .config/alacritty/
++│       ├── alacritty.toml
++│       ├── catppuccin-mocha.toml
++│       └── catppuccin-latte.toml
++├── bash/               # Shell Bash
++│   ├── .bashrc
++│   ├── .bash_logout
++│   ├── .inputrc
++│   └── .oh-my-bash/
++├── i3/                 # WM X11
++│   └── .config/
++│       ├── i3/config
++│       ├── i3status/config
++│       └── picom/picom.conf
++├── nvim/               # Editor
++│   └── .config/nvim/
++│       ├── init.lua
++│       └── lua/
++│           ├── config/     (keymaps, options, lazy)
++│           └── plugins/    (completion, lsp, theme)
++├── sway/               # WM Wayland
++│   └── .config/
++│       ├── sway/config
++│       ├── waybar/     (config + style.css)
++│       ├── mako/config
++│       └── wofi/style.css
++├── tmux/               # Multiplexador
++│   └── .tmux.conf
++├── zsh/                # Shell Zsh
++│   ├── .zshrc
++│   └── .zsh/
++│       ├── aliases.sh
++│       ├── completion.sh
++│       ├── env.sh
++│       ├── fzf.sh
++│       ├── path.sh
++│       ├── prompt.sh
++│       └── syntax-highlighting.sh
++├── scripts/            # Utilitários
++│   └── otimizar_vram_swap.sh
++└── docs/               # Documentação
++    ├── TMUX_CHEATSHEET.md
++    └── SWAY_CHEATSHEET.md
++```
++
++---
++
++## 📚 Documentação & Cheatsheets
++
++Guias de referência rápida com todos os atalhos e configurações documentados:
++
++| Documento | Descrição |
++| :--- | :--- |
++| [TMUX_CHEATSHEET.md](docs/TMUX_CHEATSHEET.md) | Atalhos, plugins, copy-mode, sessões e visual do Tmux. |
++| [SWAY_CHEATSHEET.md](docs/SWAY_CHEATSHEET.md) | Keybindings, workspaces, Waybar, Wofi e daemons do Sway. |
++
++---
++
++## 🎨 Stack Visual
++
++- **Tema**: Catppuccin Mocha em todo o ambiente (terminal, editor, WM, barra de status).
++- **Fonte**: JetBrainsMono Nerd Font.
++- **Ícones**: Nerd Fonts integrado em Waybar, Tmux e Neovim.
++
++---
++
++## 💡 Como Funciona o GNU Stow
++
++O Stow trata cada subdiretório como um **pacote**. Ao executar `stow <pacote>`, ele cria symlinks no diretório pai (por padrão `$HOME`) espelhando a estrutura interna do pacote:
++
++```
++# Dentro do repositório:
++nvim/.config/nvim/init.lua
++
++# Após `stow nvim`, o Stow cria:
++~/.config/nvim/init.lua → ~/.dotfiles/nvim/.config/nvim/init.lua
++```
++
++Isso significa que **editar o arquivo no `$HOME` ou no repositório é a mesma coisa** — são symlinks apontando para o mesmo lugar. Qualquer alteração é rastreada pelo Git automaticamente.
++
++| Comando | O que faz |
++| :--- | :--- |
++| `stow <pacote>` | Cria os symlinks do pacote no `$HOME`. |
++| `stow -D <pacote>` | Remove os symlinks (não apaga os arquivos originais). |
++| `stow -R <pacote>` | Reinstala (remove + cria novamente). |
++| `stow */` | Instala todos os pacotes de uma vez. |
++| `stow -n <pacote>` | Simula a operação sem executar (dry-run). |
++| `stow -v <pacote>` | Modo verboso — mostra cada symlink criado. |
+
+commit b84ce6c6c8f2c7c53fd93b0b0c2b1251992bbe39
+Author: Yuri Galvão <yuri.gvao@gmail.com>
+Date:   Tue Nov 3 01:19:42 2026 -0300
+
+    Updated tmux
+
+diff --git a/TMUX_CHEATSHEET.md b/TMUX_CHEATSHEET.md
+new file mode 100644
+index 0000000..b3e05fe
+--- /dev/null
++++ b/TMUX_CHEATSHEET.md
+@@ -0,0 +1,147 @@
++# Tmux Cheatsheet & Guia de Produtividade
++
++> Documentação e referência rápida baseada nas configurações portáteis dos seus dotfiles em [`.tmux.conf`](file:///home/gvao/.dotfiles/tmux/.tmux.conf).
++
++---
++
++## 1. Destaques da Configuração & Visual
++
++* **Tema Visual**: Catppuccin Mocha com 24-bit True Color (`tmux-256color` + overrides RGB).
++* **Barra de Status (Topo)**: Módulos no estilo "pílula arredondada" (*rounded*) com ícones Nerd Fonts:
++  - Diretório do projeto atual (``)
++  - Identificador da sessão (``)
++  - Janelas ativas e inativas com badges numerados e nomes dos processos.
++* **Foco & Conforto nos Painéis**:
++  - **Painel Ativo**: Borda em destaque vibrante **Catppuccin Mauve** (`#cba6f7`).
++  - **Modo Zoom**: Quando um painel está maximizado (`[Z]`), a borda muda para amarelo/pêssego (`#f9e2af`) para alertar visualmente.
++  - **Painéis Inativos**: Bordas discretas em tom escuro (**Surface0** `#313244`).
++* **Portabilidade Git**:
++  - Bootstrap automático do **TPM**: ao clonar seus dotfiles em um computador novo, o tmux baixa o TPM e instala todos os plugins sozinho na primeira execução.
++  - `tmux/.tmux/` ignorado no `.gitignore` para não versionar plugins de terceiros.
++
++---
++
++## 2. Prefixo Mestre
++
++> **Prefix:** `Ctrl+a` *(pressione `Ctrl+a`, solte e em seguida pressione a tecla do comando)*
++
++---
++
++## 3. Divisões de Tela (Splits) & Produtividade
++
++> **Nota:** Todos os splits e novas janelas mantêm automaticamente a **pasta atual** (`#{pane_current_path}`).
++
++| Atalho | Ação |
++| :--- | :--- |
++| `Ctrl+a` seguido de `\|` | Divide o painel na **vertical** (lado a lado) na pasta atual. |
++| `Ctrl+a` seguido de `-` | Divide o painel na **horizontal** (cima / baixo) na pasta atual. |
++| `Ctrl+a` seguido de `c` | Cria uma **nova janela** aberta na pasta do painel atual. |
++| `Ctrl+a` seguido de `z` | **Zoom / Maximizar** o painel (pressione de novo para restaurar). Borda fica amarela! |
++| `Ctrl+a` seguido de `x` | **Fecha** o painel atual (pede confirmação `y/n`). |
++| `Ctrl+a` seguido de `r` | **Recarrega** o `.tmux.conf` instantaneamente sem fechar a sessão. |
++
++---
++
++## 4. Navegação Transparente com Neovim (`vim-tmux-navigator`)
++
++Com o plugin ativo, você transita de forma fluida entre splits do Neovim e painéis do Tmux usando as mesmas teclas, **sem precisar apertar o prefixo**:
++
++| Atalho Direto *(sem prefixo)* | Ação |
++| :--- | :--- |
++| `Ctrl + h` | Foca o painel ou split da **esquerda**. |
++| `Ctrl + j` | Foca o painel ou split de **baixo**. |
++| `Ctrl + k` | Foca o painel ou split de **cima**. |
++| `Ctrl + l` | Foca o painel ou split da **direita**. |
++| `Ctrl + \` | Alterna para o **painel anterior**. |
++
++### Redimensionamento de Painéis (Estilo Vi)
++
++| Atalho com Prefixo | Ação |
++| :--- | :--- |
++| `Ctrl+a` seguido de `H` *(Shift+h)* | Expande o painel 5 passos para a **esquerda**. |
++| `Ctrl+a` seguido de `J` *(Shift+j)* | Expande o painel 5 passos para **baixo**. |
++| `Ctrl+a` seguido de `K` *(Shift+k)* | Expande o painel 5 passos para **cima**. |
++| `Ctrl+a` seguido de `L` *(Shift+l)* | Expande o painel 5 passos para a **direita**. |
++
++*(Você também pode arrastar as linhas divisórias usando o mouse).*
++
++---
++
++## 5. Gerenciamento de Janelas (Tabs)
++
++| Atalho | Ação |
++| :--- | :--- |
++| `Ctrl+a` seguido de `1` a `9` | Pula diretamente para a janela pelo número. |
++| `Ctrl+a` seguido de `n` | Vai para a **próxima** janela (*next*). |
++| `Ctrl+a` seguido de `p` | Vai para a janela **anterior** (*previous*). |
++| `Ctrl+a` seguido de `l` | Alterna com a **última janela acessada** (*last*). |
++| `Ctrl+a` seguido de `,` | **Renomeia** a janela atual. |
++| `Ctrl+a` seguido de `&` | **Fecha** a janela atual. |
++| `Ctrl+a` seguido de `w` | Exibe a lista interativa de janelas/sessões. |
++
++---
++
++## 6. Modo Vi de Cópia & Integração com o Clipboard do Sistema
++
++O modo de cópia usa as teclas clássicas do Vim e sincroniza direto com a área de transferência do Linux (X11 / Wayland via `xclip` / `wl-copy` / `tmux-yank`):
++
++1. Pressione `Ctrl+a` seguido de `[` (ou use o scroll do mouse) para entrar no **Copy Mode**.
++2. Navegue pelo texto usando `h`, `j`, `k`, `l`, `w`, `b`, `Ctrl+u`, `Ctrl+d`, etc.
++3. Para buscar texto: digite `/` (busca à frente) ou `?` (busca para trás), pressione `Enter` e navegue com `n`/`N`.
++
++| Tecla no Copy Mode | Ação |
++| :--- | :--- |
++| `v` | Inicia a seleção visual de texto (*modo caractere*). |
++| `Ctrl+v` | Alterna para seleção em bloco retangular. |
++| `y` | **Copia (Yank)** a seleção direto para o Clipboard do sistema e sai do copy mode. |
++| Selecionar com o Mouse | Copia automaticamente para o Clipboard ao soltar o clique. |
++| `Ctrl+a` seguido de `]` | Cola o conteúdo do buffer interno do tmux (ou use `Ctrl+Shift+V` normal do terminal). |
++| `q` ou `Esc` | Sai do modo de cópia sem copiar. |
++
++---
++
++## 7. Gerenciamento de Sessões
++
++### Atalhos no Tmux:
++| Atalho | Ação |
++| :--- | :--- |
++| `Ctrl+a` seguido de `d` | **Desanexa** da sessão atual (*detach*). |
++| `Ctrl+a` seguido de `s` | Lista interativa de sessões com pré-visualização. |
++| `Ctrl+a` seguido de `$` | **Renomeia** a sessão atual. |
++| `Ctrl+a` seguido de `:` | Abre a linha de comandos do tmux. |
++
++### Comandos no Terminal (Bash):
++```bash
++# Iniciar nova sessão nomeada
++tmux new -s meu-projeto
++
++# Listar sessões existentes
++tmux ls
++
++# Reconectar a uma sessão existente
++tmux attach -t meu-projeto
++# ou simplesmente:
++tmux a
++
++# Encerrar uma sessão pelo nome
++tmux kill-session -t meu-projeto
++```
++
++---
++
++## 8. Plugins Instalados (TPM)
++
++| Plugin | Descrição |
++| :--- | :--- |
++| `tmux-plugins/tpm` | Gerenciador oficial de plugins do Tmux. |
++| `tmux-plugins/tmux-sensible` | Configurações padrão universais e seguras. |
++| `catppuccin/tmux#v2.1.2` | Tema estético moderno Mocha com pílulas arredondadas. |
++| `christoomey/vim-tmux-navigator` | Navegação fluida entre nvim e tmux (`Ctrl+h/j/k/l`). |
++| `tmux-plugins/tmux-yank` | Cópia integrada ao clipboard do sistema operacional. |
++| `tmux-plugins/tmux-resurrect` | Salva o estado (`Ctrl+a` + `Ctrl+s`) e restaura (`Ctrl+a` + `Ctrl+r`). |
++| `tmux-plugins/tmux-continuum` | Salva e restaura as sessões automaticamente a cada 15 min. |
++
++### Comandos de Gestão do TPM:
++* `Ctrl+a` seguido de `I` *(Shift+i)*: Instala plugins declarados no `.tmux.conf`.
++* `Ctrl+a` seguido de `U` *(Shift+u)*: Atualiza todos os plugins instalados.
++* `Ctrl+a` seguido de `Alt+u`: Remove plugins que foram excluídos do arquivo.
+diff --git a/tmux/.tmux.conf b/tmux/.tmux.conf
+index 3e06470..43dbfe0 100644
+--- a/tmux/.tmux.conf
++++ b/tmux/.tmux.conf
+@@ -1,20 +1,106 @@
++# ==============================================================================
++# TMUX CONFIGURATION (.tmux.conf) - Dotfiles
++# ==============================================================================
++
++# ------------------------------------------------------------------------------
++# 1. Configurações Gerais & Cores
++# ------------------------------------------------------------------------------
++# Suporte a 24-bit True Color e terminais modernos
++set -g default-terminal "tmux-256color"
++set -as terminal-features ",xterm-256color:RGB"
++set -ag terminal-overrides ",xterm-256color:RGB"
++
++# Prefixo ergonômico: Ctrl+a
+ set -g prefix C-a
++unbind C-b
++bind C-a send-prefix
++
++# Iniciar contagem de janelas e painéis em 1
++set -g base-index 1
++setw -g pane-base-index 1
++set -g renumber-windows on
++
++# Mouse ativo e comportamento de encerramento
++set -g mouse on
++set -g detach-on-destroy off
++
++# Posição da barra no topo
++set -g status-position top
++
++# Zero delay no Escape (essencial para agilidade no Vim/Neovim)
++set -s escape-time 0
++
++# Histórico generoso de rolagem
++set -g history-limit 10000
++
++# ------------------------------------------------------------------------------
++# 2. Ergonomia, Splits e Mentalidade Vi
++# ------------------------------------------------------------------------------
++# Ativar modo Vi para navegação e cópia
++setw -g mode-keys vi
++
++# Recarregar configurações facilmente: prefix + r
++bind r source-file ~/.tmux.conf \; display-message "Tmux recarregado com sucesso!"
+ 
+-# List of plugins
++# Preservar o diretório atual em novos splits e janelas
++bind | split-window -h -c "#{pane_current_path}"
++bind - split-window -v -c "#{pane_current_path}"
++bind c new-window -c "#{pane_current_path}"
++unbind '"'
++unbind %
++
++# Redimensionamento de painéis estilo Vi (prefix + H/J/K/L)
++bind -r H resize-pane -L 5
++bind -r J resize-pane -D 5
++bind -r K resize-pane -U 5
++bind -r L resize-pane -R 5
++
++# Atalhos Vi para Copy-Mode (v para selecionar, y para copiar)
++bind -T copy-mode-vi v send-keys -X begin-selection
++bind -T copy-mode-vi C-v send-keys -X rectangle-toggle
++bind -T copy-mode-vi y send-keys -X copy-pipe-and-cancel "xclip -in -selection clipboard 2>/dev/null || wl-copy 2>/dev/null"
++
++# ------------------------------------------------------------------------------
++# 3. Diferenciação Visual de Painéis
++# ------------------------------------------------------------------------------
++set -g pane-border-style "fg=#313244"
++# Mauve (#cba6f7) quando normal, Peach/Yellow (#f9e2af) quando em zoom [Z]
++set -g pane-active-border-style "#{?window_zoomed_flag,fg=#f9e2af,fg=#cba6f7}"
++
++# ------------------------------------------------------------------------------
++# 4. Plugins (TPM)
++# ------------------------------------------------------------------------------
+ set -g @plugin 'tmux-plugins/tpm'
+ set -g @plugin 'tmux-plugins/tmux-sensible'
++set -g @plugin 'catppuccin/tmux#v2.1.2'
++set -g @plugin 'christoomey/vim-tmux-navigator'
++set -g @plugin 'tmux-plugins/tmux-yank'
+ set -g @plugin 'tmux-plugins/tmux-resurrect'
+ set -g @plugin 'tmux-plugins/tmux-continuum'
+-set -g @plugin 'catppuccin/tmux'
+ 
+-# Initialize TMUX plugin manager (keep this line at the very bottom of tmux.conf)
+-run '~/.tmux/plugins/tpm/tpm'
+-run '~/.tmux/plugins/catppuccin/tmux/catppuccin.tmux'
++# Opções do tema Catppuccin Mocha
++set -g @catppuccin_flavor 'mocha'
++set -g @catppuccin_window_status_style 'rounded'
++set -g @catppuccin_window_number_position 'right'
++set -g @catppuccin_window_text ' #W'
++set -g @catppuccin_window_current_text ' #W'
+ 
+-setw -g mode-keys vi
+-set -g base-index 1
+-set -g renumber-windows on
+-set -g detach-on-destroy off
++# Opções de restauração automática do continuum
++set -g @continuum-restore 'on'
++set -g @resurrect-capture-pane-contents 'on'
++
++# ------------------------------------------------------------------------------
++# 5. Bootstrap Automático do TPM & Inicialização
++# ------------------------------------------------------------------------------
++if "test ! -d ~/.tmux/plugins/tpm" \
++   "run 'git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm && ~/.tmux/plugins/tpm/bin/install_plugins'"
++
++# Inicializa o TPM
++run '~/.tmux/plugins/tpm/tpm'
+ 
+-set-option -g mouse on
+-set-option -g status-position top
++# Configuração da barra de status (após o carregamento dos módulos do Catppuccin)
++set -g status-left ""
++set -g status-left-length 100
++set -g status-right-length 100
++set -g status-right "#{E:@catppuccin_status_directory}"
++set -ag status-right "#{E:@catppuccin_status_session}"

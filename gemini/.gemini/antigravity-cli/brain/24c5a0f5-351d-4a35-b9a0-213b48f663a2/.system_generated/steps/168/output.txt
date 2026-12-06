@@ -1,0 +1,35 @@
+Command exited with code 0.
+
+Command output:
+UNIT FILE                                    STATE   PRESET
+dbus-broker.service                          enabled enabled
+filter-chain.service                         enabled enabled
+foot-server.service                          enabled enabled
+gcr-ssh-agent.service                        enabled enabled
+gnome-keyring-daemon.service                 enabled enabled
+mako.service                                 enabled enabled
+obex.service                                 enabled enabled
+org.freedesktop.IBus.session.GNOME.service   enabled enabled
+pipewire-pulse.service                       enabled enabled
+pipewire.service                             enabled enabled
+session-migration.service                    enabled enabled
+waybar.service                               enabled enabled
+wireplumber.service                          enabled enabled
+xdg-desktop-portal-rewrite-launchers.service enabled enabled
+dirmngr.socket                               enabled enabled
+foot-server.socket                           enabled enabled
+gcr-ssh-agent.socket                         enabled enabled
+gnome-keyring-daemon.socket                  enabled enabled
+gpg-agent-browser.socket                     enabled enabled
+gpg-agent-extra.socket                       enabled enabled
+gpg-agent-ssh.socket                         enabled enabled
+gpg-agent.socket                             enabled enabled
+keyboxd.socket                               enabled enabled
+pipewire-pulse.socket                        enabled enabled
+pipewire.socket                              enabled enabled
+pk-debconf-helper.socket                     enabled enabled
+speech-dispatcher.socket                     enabled enabled
+launchpadlib-cache-clean.timer               enabled enabled
+pop-upgrade-notify.timer                     enabled enabled
+
+29 unit files listed.

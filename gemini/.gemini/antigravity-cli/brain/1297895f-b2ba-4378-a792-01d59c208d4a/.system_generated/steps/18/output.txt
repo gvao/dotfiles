@@ -1,0 +1,17 @@
+Created At: 2026-11-15T00:21:42-03:00
+Completed At: 2026-11-15T00:21:43-03:00
+Command exited with code 0.
+
+Command output:
+total 64
+drwxrwxr-x 6 gvao gvao  4096 nov  3 00:58 .
+drwxrwxr-x 9 gvao gvao  4096 nov  3 00:58 ..
+drwxrwxr-x 2 gvao gvao  4096 nov  3 00:58 doc
+drwxrwxr-x 8 gvao gvao  4096 nov  3 00:58 .git
+drwxrwxr-x 3 gvao gvao  4096 nov  3 00:58 .github
+-rw-rw-r-- 1 gvao gvao     9 nov  3 00:58 .gitignore
+-rw-rw-r-- 1 gvao gvao  1069 nov  3 00:58 License.md
+-rw-rw-r-- 1 gvao gvao  3044 nov  3 00:58 pattern-check
+drwxrwxr-x 2 gvao gvao  4096 nov  3 00:58 plugin
+-rw-rw-r-- 1 gvao gvao 21778 nov  3 00:58 README.md
+-rwxrwxr-x 1 gvao gvao  2693 nov  3 00:58 vim-tmux-navigator.tmux

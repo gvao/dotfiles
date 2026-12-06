@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+● waybar.service - Highly customizable Wayland bar for Sway and Wlroots based compositors.
+     Loaded: loaded (/usr/lib/systemd/user/waybar.service; enabled; preset: enabled)
+     Active: active (running) since Tue 2026-11-03 10:23:41 -03; 1min 17s ago
+       Docs: https://github.com/Alexays/Waybar/wiki/
+   Main PID: 6857 (waybar)
+      Tasks: 17 (limit: 7460)
+     Memory: 14.2M (peak: 14.8M)
+        CPU: 413ms
+     CGroup: /user.slice/user-1000.slice/user@1000.service/app.slice/waybar.service
+             └─6857 /usr/bin/waybar
+
+nov 03 10:23:41 pop-os systemd[1646]: Started waybar.service - Highly custo…rs..
+nov 03 10:23:42 pop-os waybar[6857]: [2026-11-03 10:23:42.056] [info] Using…nfig
+nov 03 10:23:42 pop-os waybar[6857]: [2026-11-03 10:23:42.172] [info] Disco…ark'
+nov 03 10:23:42 pop-os waybar[6857]: [2026-11-03 10:23:42.173] [info] Using….css
+nov 03 10:23:42 pop-os waybar[6857]: basic_string::_M_create
+nov 03 10:23:42 pop-os waybar[6857]: [2026-11-03 10:23:42.217] [warning] mo…mpty
+nov 03 10:23:42 pop-os waybar[6857]: [2026-11-03 10:23:42.233] [warning] mo…mpty
+nov 03 10:23:42 pop-os waybar[6857]: [2026-11-03 10:23:42.244] [warning] mo…mpty
+nov 03 10:23:42 pop-os waybar[6857]: [2026-11-03 10:23:42.492] [info] Bar c…DP-1
+nov 03 10:23:51 pop-os waybar[6857]: Unable to replace properties on 0: Err…r ID
+Hint: Some lines were ellipsized, use -l to show in full.

@@ -1,0 +1,103 @@
+Created At: 2026-11-15T00:32:38-03:00
+Completed At: 2026-11-15T00:32:39-03:00
+Command exited with code 0.
+
+Command output:
+diff --git a/README.md b/README.md
+index 03f2b7f..da9896a 100644
+--- a/README.md
++++ b/README.md
+@@ -10,12 +10,12 @@ Cada diretório na raiz é um **módulo independente** que espelha a estrutura d
+ 
+ | Módulo | Descrição | Destino dos Symlinks |
+ | :--- | :--- | :--- |
+-| `alacritty/` | Terminal GPU-accelerated com tema Catppuccin (Mocha & Latte). | `~/.config/alacritty/` |
++| `alacritty/` | Terminal GPU-accelerated com Catppuccin e inicialização automática de nova sessão Tmux. | `~/.config/alacritty/` |
+ | `bash/` | Configuração do Bash com Oh My Bash, `.bashrc` e `.inputrc`. | `~/` |
+ | `i3/` | Window manager i3 (X11) com i3status e Picom (compositor). | `~/.config/i3/`, `~/.config/i3status/`, `~/.config/picom/` |
+ | `nvim/` | Neovim com Lazy.nvim, LSP, autocompletion e tema Catppuccin. | `~/.config/nvim/` |
+ | `sway/` | Window manager Sway (Wayland) com Waybar, Mako e Wofi. | `~/.config/sway/`, `~/.config/waybar/`, `~/.config/mako/`, `~/.config/wofi/` |
+-| `tmux/` | Tmux com TPM, Catppuccin, vim-tmux-navigator e resurrect. | `~/.tmux.conf`, `~/.tmux/` |
++| `tmux/` | Tmux com TPM, Catppuccin e resurrect. | `~/.tmux.conf`, `~/.tmux/` |
+ | `zsh/` | Zsh com configuração modular (aliases, FZF, prompt, syntax highlighting). | `~/.zshrc`, `~/.zsh/` |
+ | `scripts/` | Scripts utilitários avulsos (otimização de VRAM/swap, isolamento de daemons Wayland). | `~/scripts/` |
+ 
+diff --git a/docs/SWAY_CHEATSHEET.md b/docs/SWAY_CHEATSHEET.md
+index 7242ba4..718b498 100644
+--- a/docs/SWAY_CHEATSHEET.md
++++ b/docs/SWAY_CHEATSHEET.md
+@@ -7,7 +7,7 @@
+ ## 1. Destaques da Configuração & Visual
+ 
+ * **Compositor Wayland**: Sway — tiling window manager compatível com i3, 100% nativo Wayland.
+-* **Terminal Padrão**: Alacritty (`$mod+Return`).
++* **Terminal Padrão**: Alacritty (`$mod+Return`) — inicia automaticamente uma nova sessão do Tmux a cada janela.
+ * **Navegador Padrão**: Firefox (`$mod+e`).
+ * **Barra de Status (Waybar)**: Posicionada no topo com módulos de sistema:
+   - Workspaces e modo ativo (esquerda)
+diff --git a/docs/TMUX_CHEATSHEET.md b/docs/TMUX_CHEATSHEET.md
+index 6754e57..534a216 100644
+--- a/docs/TMUX_CHEATSHEET.md
++++ b/docs/TMUX_CHEATSHEET.md
+@@ -18,6 +18,7 @@
+ * **Portabilidade Git**:
+   - Bootstrap automático do **TPM**: ao clonar seus dotfiles em um computador novo, o tmux baixa o TPM e instala todos os plugins sozinho na primeira execução.
+   - `tmux/.tmux/` ignorado no `.gitignore` para não versionar plugins de terceiros.
++* **Integração com Alacritty**: O terminal Alacritty está configurado para iniciar automaticamente uma sessão nova e independente do Tmux (`tmux new-session`) a cada janela aberta.
+ 
+ ---
+ 
+@@ -42,16 +43,19 @@
+ 
+ ---
+ 
+-## 4. Navegação Transparente com Neovim (`vim-tmux-navigator`)
++## 4. Navegação & Redimensionamento de Painéis
+ 
+-Com o plugin ativo, você transita de forma fluida entre splits do Neovim e painéis do Tmux usando as mesmas teclas, **sem precisar apertar o prefixo**:
++### Navegação de Foco
+ 
+-| Atalho Direto *(sem prefixo)* | Ação |
++| Atalho com Prefixo | Ação |
+ | :--- | :--- |
+-| `Ctrl + Shift + h` | Foca o painel ou split da **esquerda**. |
+-| `Ctrl + Shift + j` | Foca o painel ou split de **baixo**. |
+-| `Ctrl + Shift + k` | Foca o painel ou split de **cima**. |
+-| `Ctrl + Shift + l` | Foca o painel ou split da **direita**. |
++| `Ctrl+a` seguido de `←` / `↓` / `↑` / `→` | Foca o painel na direção indicada (setas direcionais). |
++| `Ctrl+a` seguido de `o` | Alterna o foco para o **próximo painel**. |
++| `Ctrl+a` seguido de `;` | Alterna com o **último painel ativo**. |
++| `Ctrl+a` seguido de `q` | Exibe os números dos painéis na tela (digite o número para focar). |
++
++> [!NOTE]
++> Os atalhos diretos sem prefixo com `Ctrl+h/j/k/l` foram desabilitados para evitar conflitos com o shell, Neovim e atalhos de terminal. A navegação de painéis é feita via prefixo ou diretamente pelo mouse.
+ 
+ ### Redimensionamento de Painéis (Estilo Vi)
+ 
+@@ -62,7 +66,7 @@ Com o plugin ativo, você transita de forma fluida entre splits do Neovim e pain
+ | `Ctrl+a` seguido de `K` *(Shift+k)* | Expande o painel 5 passos para **cima**. |
+ | `Ctrl+a` seguido de `L` *(Shift+l)* | Expande o painel 5 passos para a **direita**. |
+ 
+-*(Você também pode arrastar as linhas divisórias usando o mouse).*
++*(Você também pode redimensionar ou focar painéis arrastando as linhas divisórias ou clicando com o mouse).*
+ 
+ ---
+ 
+@@ -101,6 +105,9 @@ O modo de cópia usa as teclas clássicas do Vim e sincroniza direto com a área
+ 
+ ## 7. Gerenciamento de Sessões
+ 
++> [!TIP]
++> Ao abrir uma nova janela do terminal Alacritty, o Tmux inicia automaticamente uma **nova sessão isolada**. Se você quiser alternar ou anexar a uma sessão já existente, use `Ctrl+a` seguido de `s` para listar e trocar de sessão interativamente.
++
+ ### Atalhos no Tmux:
+ | Atalho | Ação |
+ | :--- | :--- |
+@@ -135,7 +142,6 @@ tmux kill-session -t meu-projeto
+ | `tmux-plugins/tpm` | Gerenciador oficial de plugins do Tmux. |
+ | `tmux-plugins/tmux-sensible` | Configurações padrão universais e seguras. |
+ | `catppuccin/tmux#v2.1.2` | Tema estético moderno Mocha com pílulas arredondadas. |
+-| `christoomey/vim-tmux-navigator` | Navegação fluida entre nvim e tmux (`Ctrl+h/j/k/l`). |
+ | `tmux-plugins/tmux-yank` | Cópia integrada ao clipboard do sistema operacional. |
+ | `tmux-plugins/tmux-resurrect` | Salva o estado (`Ctrl+a` + `Ctrl+s`) e restaura (`Ctrl+a` + `Ctrl+r`). |
+ | `tmux-plugins/tmux-continuum` | Salva e restaura as sessões automaticamente a cada 15 min. |

@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+diff --git a/alacritty/.config/alacritty/alacritty.toml b/alacritty/.config/alacritty/alacritty.toml
+index 5404cac..f35f167 100644
+--- a/alacritty/.config/alacritty/alacritty.toml
++++ b/alacritty/.config/alacritty/alacritty.toml
+@@ -27,8 +27,8 @@ columns = 200
+ lines = 40
+ 
+ [window.padding]
+-x = 12
+-y = 12
++x = 0
++y = 0
+ 
+ # ------------------------------------------------------------------------------
+ # Tipografia & Legibilidade
+@@ -116,6 +116,6 @@ bindings = [
+ # Inicialização Automática do Tmux (Opcional)
+ # Quando quiser iniciar o Alacritty já anexado a uma sessão do tmux, basta descomentar:
+ # ------------------------------------------------------------------------------
+-# [shell]
+-# program = "/usr/bin/tmux"
+-# args = ["new-session", "-A", "-s", "main"]
++[shell]
++program = "/usr/bin/tmux"
++args = ["new-session", "-A", "-s", "main"]

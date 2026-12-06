@@ -1,0 +1,2 @@
+#!/bin/sh
+exec "/home/gvao/Downloads/Antigravity/Antigravity-x64/resources/bin/language_server" agentapi "$@"

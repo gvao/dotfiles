@@ -1,0 +1,193 @@
+I1115 00:12:30.869832      66 server.go:1897] Starting language server process with pid 103902
+I1115 00:12:30.871851      66 server.go:1953] Language server version: 1.4.12
+I1115 00:12:30.871863      66 server.go:729] Language server will attempt to listen on host localhost
+I1115 00:12:30.872229      66 server.go:744] Language server listening on random port at 35787 for HTTPS (gRPC)
+I1115 00:12:30.872325      66 server.go:752] Language server listening on random port at 34537 for HTTP
+W1115 00:12:30.873215      75 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.873265      75 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.873797      75 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1115 00:12:30.873881      75 model_configs.go:355] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+I1115 00:12:30.879992      81 store_client.go:714] summary store: starting background reconciliation (trigger=startup)
+W1115 00:12:30.882008      66 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.882052      66 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.882157      66 cache.go:146] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.882172      66 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.883019      66 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.883045      66 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.883128      66 cache.go:146] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.883146      66 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.883276      66 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.883299      66 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.883382      66 cache.go:146] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.883397      66 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.883702      97 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.883773      97 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.884021      97 cache.go:146] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.884050      97 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.884099     107 cache.go:146] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.884360     107 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+I1115 00:12:30.886411      66 auth_store.go:199] Using file-based secret storage at /home/gvao/.config/antigravity/plugin-secrets.json
+I1115 00:12:30.886433      66 auth_store.go:199] Using file-based secret storage at /home/gvao/.config/antigravity/plugin-secrets.json
+W1115 00:12:30.886959      66 defaults.go:732] failed to get cs path: cs path /usr/bin/cs invalid
+I1115 00:12:30.887006      66 manager.go:120] Creating trajectory store manager with proto store and SQLite store
+W1115 00:12:30.888302      66 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.888348      66 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.888442      66 cache.go:146] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.888476      66 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1115 00:12:30.891106     148 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1115 00:12:30.891340     148 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1115 00:12:30.891358     148 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1115 00:12:30.891437     148 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1115 00:12:30.891446     148 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1115 00:12:30.891519     148 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1115 00:12:30.891530     148 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1115 00:12:30.891534     148 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1115 00:12:30.891553     148 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1115 00:12:30.891558     148 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1115 00:12:30.893093      81 store_client.go:764] summary store: reconciliation complete, synced 1 records
+W1115 00:12:30.893263      81 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.893324      81 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.893461      81 cache.go:146] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.893490      81 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1115 00:12:30.932867      66 server.go:3653] Auth succeeded, refreshing features and managers
+W1115 00:12:30.933052      66 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.933120      66 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.933167     137 cache.go:146] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.933197     137 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.933267     137 rpcs_plugin_auth.go:106] Not reloading plugin MCP servers: cannot get the signed-in user: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.933274      66 errorreport.go:224] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.933347      30 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+I1115 00:12:30.933367      66 server.go:3665] State refresh took 0ms
+I1115 00:12:30.933385      66 server.go:3675] [RemoteControl] Subscription callback triggered.
+E1115 00:12:30.933376      30 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.933485      30 cache.go:146] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.933497      30 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1115 00:12:30.933601      66 server.go:3678] [RemoteControl] RemoteControlEnabled value: false
+I1115 00:12:30.933615      66 server.go:4479] [RemoteControl] Session toggle is off, staying disconnected
+I1115 00:12:30.933619      66 server.go:4182] [RemoteControl] Resolved proxyServerURL: ""
+I1115 00:12:30.933678      66 profiler.go:231] Continuous pprof profiling is disabled.
+I1115 00:12:30.933767      46 reconcile_summaries.go:94] [Summaries] reconcile checked 1 conversations, restored 0, cached 1, skipped 0, dropped 0, cancelled false in 0ms (resident: 0 -> 0)
+I1115 00:12:30.933822      49 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+W1115 00:12:30.933846      46 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.933865      46 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.933934      46 cache.go:146] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.933945      46 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1115 00:12:30.933986      49 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1115 00:12:30.933996      49 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1115 00:12:30.933980      66 server.go:3140] initialized server successfully in 63.985465ms
+I1115 00:12:30.934051      49 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1115 00:12:30.934058      49 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1115 00:12:30.934107      49 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1115 00:12:30.934115      49 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1115 00:12:30.934121      49 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1115 00:12:30.934151      49 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1115 00:12:30.934158      49 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+W1115 00:12:30.934450     164 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.934483     164 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.934620     164 cache.go:146] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.934639     164 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1115 00:12:30.935072       1 auto_updater.go:334] Spawned background update process with PID 103917
+I1115 00:12:30.935124       1 common.go:173] Launching CLI mode
+E1115 00:12:30.935143       1 launchsteps.go:95] Failed to resolve GeminiDir ".gemini": .gemini must be an absolute path: path is not absolute, falling back to default
+I1115 00:12:30.935172       1 common.go:194] CLI app data directory: /home/gvao/.gemini/antigravity-cli
+I1115 00:12:30.935191       1 server.go:315] Creating CLI server backend: product=antigravity workspaceDirs=[/home/gvao] appDataDir=/home/gvao/.gemini/antigravity-cli languageServer=true codeAssist=true
+I1115 00:12:30.935624       1 auth_provider.go:954] [AuthProvider] SetEnableBusinessLogin called with enable: true
+W1115 00:12:30.937167     144 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.937267     144 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.937510     144 cache.go:146] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.937525     144 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1115 00:12:30.937705       1 server.go:2219] Backend project ID updated dynamically to: default-cli-project
+I1115 00:12:30.937729       1 manager.go:499] Initializing CLI store manager for workspace /home/gvao
+I1115 00:12:30.941122       1 cli_setting_manager.go:160] applyUserSettings: no shared config permissions from /home/gvao/.gemini/config/config.json
+I1115 00:12:30.941245       1 cli_setting_manager.go:96] CLI settings initialized: permissions=&{Allow:[command(ls) command(which) command(cat)] Deny:[] Ask:[]}, toolPermission=request-review
+W1115 00:12:30.941506     144 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.941549     144 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.941657     144 cache.go:146] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.941679     144 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1115 00:12:30.942157       1 hooks_manager.go:53] loaded 0 named hooks from 0 hooks.json file(s)
+I1115 00:12:30.942201       1 manager.go:687] CLI store manager initialized successfully
+I1115 00:12:30.942214       1 common.go:328] CLI store manager created successfully
+I1115 00:12:30.942223       1 cli_setting_manager.go:224] ApplyProjectPermissionGrants: no grants for project "CLI Project", cleared project permissions
+I1115 00:12:30.942259     189 quota_manager.go:36] doRefreshQuota: skipped (not logged in)
+W1115 00:12:30.949398     144 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.949471     144 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.949639     144 cache.go:146] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.949656     144 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1115 00:12:30.951852       1 terminal_info_manager.go:354] Terminal detection: TERM="tmux-256color" altScreen=true ssh=false osc8=false osc52=true appleTerminalSSH=false
+I1115 00:12:30.951911       1 common.go:528] Starting CLI program
+CLI ready for user input
+W1115 00:12:30.952135     144 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.952180     144 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.952423     144 cache.go:146] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.952455     144 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1115 00:12:30.957177      15 gemini_extensions.go:28] Detecting Gemini extensions in /home/gvao/.gemini/extensions
+I1115 00:12:30.957228      15 gemini_extensions.go:49] No extensions found
+I1115 00:12:30.957451     279 manager.go:1540] Reloading system slash commands and skills
+I1115 00:12:30.957593     279 manager.go:1497] Reloading system slash commands
+I1115 00:12:30.957623     279 manager.go:1505] Slash commands unchanged, skipping update
+I1115 00:12:30.958020       1 analytics.go:249] CLI startup completed (took 92.436821ms, phases [main_entered=0ms ls_start=4ms ls_ready=68ms launch_cli=69ms backend_created=71ms project_resolved=72ms manager_created=76ms program_run=86ms tui_init_start=90ms tui_init_done=90ms])
+I1115 00:12:30.958066     278 hooks_manager.go:53] loaded 0 named hooks from 0 hooks.json file(s)
+W1115 00:12:30.958830     144 cache.go:146] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.958901     144 errorreport.go:224] error getting token source: You are not logged into Antigravity.
+W1115 00:12:30.959292     144 cache.go:146] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:12:30.959313     144 errorreport.go:224] failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1115 00:12:31.008548     389 manager.go:1017] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 1ms
+I1115 00:12:31.027028     247 keyring.go:64] keyringAuth: loaded token, expiry=2026-11-15 00:18:50.529276257 -0300 -03 expired=false
+I1115 00:12:31.027066     246 auth.go:157] ChainedAuth: authenticated via keyring (effective: keyring)
+I1115 00:12:31.027073     246 server_oauth.go:224] applyAuthResult: email=yuri.gvao@gmail.com, authMethod=consumer, quotaProject=
+I1115 00:12:31.027076     246 server_oauth.go:229] OAuth: authenticated successfully as yuri.gvao@gmail.com
+I1115 00:12:31.027080     246 server_oauth.go:238] b.codeAssistClient.AuthProvider (0x3341f0781e00) is same as b.cliAuth (0x3341f0781e00)
+W1115 00:12:31.027128     305 cache.go:177] Failed to refresh cache in background: admin controls not applicable
+W1115 00:12:31.027147     413 cache.go:177] Failed to refresh cache in background: admin controls not applicable
+I1115 00:12:31.586887     300 http_helpers.go:359] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x64935870e02c8688
+I1115 00:12:32.155963     301 http_helpers.go:359] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x380807723952a974
+I1115 00:12:32.248851     246 model_config_manager.go:363] Propagating selected model override to backend: label="Gemini 3.8 Flash (Medium)"
+I1115 00:12:32.248932     189 quota_manager.go:45] doRefreshQuota: starting reload (force=true)
+I1115 00:12:32.249021     190 experiment_manager.go:66] Starting experiment refresh after login
+I1115 00:12:32.565546     190 http_helpers.go:84] UseAICodeMendel routing switch changed: false -> true
+I1115 00:12:32.565939     190 server.go:4479] [RemoteControl] Session toggle is off, staying disconnected
+I1115 00:12:32.565951     190 server.go:4182] [RemoteControl] Resolved proxyServerURL: ""
+I1115 00:12:32.565955     190 experiment_manager.go:70] Experiments refreshed after login
+I1115 00:12:32.566056     487 manager.go:1497] Reloading system slash commands
+I1115 00:12:32.674274     501 http_helpers.go:359] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x65fb4d7494383d77
+I1115 00:12:33.004353     501 http_helpers.go:359] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xfb943c3238d58483
+I1115 00:12:33.225954     501 model_config_manager.go:363] Propagating selected model override to backend: label="Gemini 3.8 Flash (Medium)"
+I1115 00:12:33.226015     190 experiment_manager.go:66] Starting experiment refresh after login
+I1115 00:12:33.226034     189 quota_manager.go:45] doRefreshQuota: starting reload (force=true)
+I1115 00:12:33.226444     593 model_config_manager.go:363] Propagating selected model override to backend: label="Gemini 3.8 Flash (Medium)"
+I1115 00:12:33.428358     190 server.go:4479] [RemoteControl] Session toggle is off, staying disconnected
+I1115 00:12:33.428376     190 server.go:4182] [RemoteControl] Resolved proxyServerURL: ""
+I1115 00:12:33.428381     190 experiment_manager.go:70] Experiments refreshed after login
+I1115 00:12:33.428430     190 experiment_manager.go:66] Starting experiment refresh after login
+I1115 00:12:33.428465     617 manager.go:1497] Reloading system slash commands
+I1115 00:12:33.431650     190 server.go:4479] [RemoteControl] Session toggle is off, staying disconnected
+I1115 00:12:33.431666     190 server.go:4182] [RemoteControl] Resolved proxyServerURL: ""
+I1115 00:12:33.431672     190 experiment_manager.go:70] Experiments refreshed after login
+I1115 00:12:33.431708     622 manager.go:1497] Reloading system slash commands
+I1115 00:12:33.437074     617 manager.go:1505] Slash commands unchanged, skipping update
+I1115 00:12:33.439009     622 manager.go:1505] Slash commands unchanged, skipping update
+I1115 00:12:33.573862     189 quota_manager.go:45] doRefreshQuota: starting reload (force=true)
+I1115 00:12:33.662065     592 http_helpers.go:359] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x53bd33d9fbaa3ca7
+I1115 00:12:42.061481     113 common.go:457] Terminal gone, shutting down
+I1115 00:12:42.062903       1 common.go:537] CLI program exited, shutting down
+I1115 00:12:42.064756       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261031_121343.log
+I1115 00:12:42.065045       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261031_143945.log
+I1115 00:12:42.068189       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261102_012835.log
+I1115 00:12:42.068676       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261102_015150.log
+I1115 00:12:42.069259       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261102_215925.log
+I1115 00:12:42.070934       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261102_222520.log
+I1115 00:12:42.073029       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261102_230932.log
+I1115 00:12:42.073943       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261102_234803.log
+I1115 00:12:42.074208       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261103_002701.log
+I1115 00:12:42.074237       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261103_012729.log
+I1115 00:12:42.074256       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261103_013239.log
+I1115 00:12:42.074511       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261103_013310.log
+I1115 00:12:42.074816       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261103_020644.log
+I1115 00:12:42.074883       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261103_021240.log
+I1115 00:12:42.075591       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261103_094034.log
+I1115 00:12:42.075624       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261103_102133.log
+I1115 00:12:42.076160       1 logfile.go:127] cleanStaleLogs: removed stale log cli-20261103_102350.log
+I1115 00:12:42.076202     795 server.go:3502] Language server shutting down
+I1115 00:12:42.076212     795 server.go:3507] Waiting for migrations to complete to prevent partial migration state...
+E1115 00:12:42.089115     130 file_watcher.go:194] skipping empty or temp file: 
+I1115 00:12:42.237280       1 manager.go:864] CLI store manager shutting down

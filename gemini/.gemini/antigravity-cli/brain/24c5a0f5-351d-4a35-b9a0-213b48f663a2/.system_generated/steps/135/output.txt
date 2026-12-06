@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+grep: /home/gvao/.dotfiles/.git/index: arquivo binário coincide com o padrão
+/home/gvao/.dotfiles/docs/SWAY_CHEATSHEET.md:166:> Configuração em [`waybar/config`](file:///home/gvao/.dotfiles/sway/.config/waybar/config) e estilo em [`waybar/style.css`](file:///home/gvao/.dotfiles/sway/.config/waybar/style.css).
+/home/gvao/.dotfiles/docs/SWAY_CHEATSHEET.md:189:| [`waybar/config`](file:///home/gvao/.dotfiles/sway/.config/waybar/config) | Módulos e layout da barra de status Waybar. |
+/home/gvao/.dotfiles/docs/SWAY_CHEATSHEET.md:190:| [`waybar/style.css`](file:///home/gvao/.dotfiles/sway/.config/waybar/style.css) | Tema visual da Waybar (cores, fontes, bordas). |
+/home/gvao/.dotfiles/sway/.config/sway/config:154:    swaybar_command waybar
+/home/gvao/.dotfiles/sway/.config/waybar/style.css:7:window#waybar {
+/home/gvao/.dotfiles/README.md:17:| `sway/` | Window manager Sway (Wayland) com Waybar, Mako e Wofi. | `~/.config/sway/`, `~/.config/waybar/`, `~/.config/mako/`, `~/.config/wofi/` |
+/home/gvao/.dotfiles/README.md:47:stow sway        # Cria: ~/.config/sway, waybar, mako, wofi
+/home/gvao/.dotfiles/README.md:114:│       ├── waybar/     (config + style.css)

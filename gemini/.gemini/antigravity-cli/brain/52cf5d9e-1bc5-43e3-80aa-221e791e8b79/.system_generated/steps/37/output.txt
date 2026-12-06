@@ -1,0 +1,6 @@
+Created At: 2026-11-18T22:03:31-03:00
+Completed At: 2026-11-18T22:03:31-03:00
+Command exited with code 0.
+
+Command output:
+lrwxrwxrwx 1 gvao gvao 25 out 31 14:34 /home/gvao/.tmux.conf -> .dotfiles/tmux/.tmux.conf

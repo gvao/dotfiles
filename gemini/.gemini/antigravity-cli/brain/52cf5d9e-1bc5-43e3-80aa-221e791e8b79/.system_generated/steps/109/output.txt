@@ -1,0 +1,6 @@
+Created At: 2026-11-18T22:19:51-03:00
+Completed At: 2026-11-18T22:20:10-03:00
+Command exited with code 0.
+
+Command output:
+status-right "#(/home/gvao/.tmux/plugins/tmux-continuum/scripts/continuum_save.sh) #{E:@catppuccin_status_directory}#{E:@catppuccin_status_session}"

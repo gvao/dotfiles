@@ -1,0 +1,9 @@
+Created At: 2026-11-18T22:08:19-03:00
+Completed At: 2026-11-18T22:08:58-03:00
+Command exited with code 0.
+
+Command output:
+sway/.config/sway/config:50:bindsym $mod+Left focus left
+sway/.config/sway/config:56:bindsym $mod+Shift+Left move left
+sway/.config/sway/config:64:bindsym $mod+Shift+l move up
+sway/.config/sway/config:130:bindsym $mod+Control+Left resize shrink width 5 px or 10 ppt

@@ -1,0 +1,3 @@
+Created At: 2026-11-14T23:26:29-03:00
+Completed At: 2026-11-14T23:27:13-03:00
+A1: (Recommended) HTTP REST API com net/http nativo do Go (utilizando os recursos modernos de roteamento e path params do Go 1.22+)

@@ -1,0 +1,4 @@
+Command exited with code 1.
+
+Command output:
+mv: não foi possível obter estado de '/home/gvao/.dotfiles/SWAY_CHEATSHEET.md': Arquivo ou diretório inexistente

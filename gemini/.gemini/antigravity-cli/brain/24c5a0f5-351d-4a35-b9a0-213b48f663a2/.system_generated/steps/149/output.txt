@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+lrwxrwxrwx 1 gvao gvao 30 nov  2 22:11 /home/gvao/.config/sway -> ../.dotfiles/sway/.config/sway

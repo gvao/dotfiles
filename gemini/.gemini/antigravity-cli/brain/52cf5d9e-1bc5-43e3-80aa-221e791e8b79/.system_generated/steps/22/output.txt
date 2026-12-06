@@ -1,0 +1,14 @@
+Created At: 2026-11-18T22:02:50-03:00
+Completed At: 2026-11-18T22:02:50-03:00
+Command exited with code 0.
+
+Command output:
+total 44
+drwxrwxr-x 4 gvao gvao  4096 nov  3 10:07 .
+drwxrwxr-x 3 gvao gvao  4096 nov  3 01:39 ..
+lrwxrwxrwx 1 gvao gvao    34 nov  3 10:07 last -> tmux_resurrect_20261103T100755.txt
+-rw-rw-r-- 1 gvao gvao 16738 nov  3 10:07 pane_contents.tar.gz
+drwxrwxr-x 3 gvao gvao  4096 nov  3 02:25 restore
+drwxrwxr-x 3 gvao gvao  4096 nov  3 01:39 save
+-rw-rw-r-- 1 gvao gvao  1154 nov  3 01:39 tmux_resurrect_20261103T013909.txt
+-rw-rw-r-- 1 gvao gvao  1213 nov  3 10:07 tmux_resurrect_20261103T100755.txt

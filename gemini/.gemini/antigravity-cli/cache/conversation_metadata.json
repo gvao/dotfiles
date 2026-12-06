@@ -1,0 +1,236 @@
+{
+  "conversations": {
+    "01f74930-7f32-4ed7-a4c7-684e87448a5a": {
+      "summary": {
+        "ID": "01f74930-7f32-4ed7-a4c7-684e87448a5a",
+        "Title": "Sway Module Migration From i3",
+        "Preview": "estou usando o sway, pela primeira vez, pode criar um module como do meu @[i3] voltado para o sway",
+        "NumSteps": 216,
+        "Loaded": true,
+        "UpdatedAt": "2026-11-03T02:20:18.089676873Z",
+        "WorkspaceURIs": [
+          "file:///home/gvao/.dotfiles"
+        ],
+        "AppDataDir": "antigravity-cli",
+        "ProjectID": "default-cli-project",
+        "AgentName": "",
+        "GroupID": "",
+        "Internal": false,
+        "Cloud": false,
+        "CloudProject": {
+          "ID": "",
+          "Name": ""
+        },
+        "PermissionPreset": 0
+      },
+      "is_internal": false,
+      "last_modified_time": "2026-11-02T23:20:53.951742732-03:00"
+    },
+    "1297895f-b2ba-4378-a792-01d59c208d4a": {
+      "summary": {
+        "ID": "1297895f-b2ba-4378-a792-01d59c208d4a",
+        "Title": "Tmux Pane Shortcut Removal",
+        "Preview": "Quero uma ajuda com a configuração do tmux, remova os atalhos de mudaça de pane com ctrl+hjkl",
+        "NumSteps": 146,
+        "Loaded": true,
+        "UpdatedAt": "2026-11-15T03:35:13.086551498Z",
+        "WorkspaceURIs": [
+          "file:///home/gvao/.dotfiles"
+        ],
+        "AppDataDir": "antigravity-cli",
+        "ProjectID": "default-cli-project",
+        "AgentName": "",
+        "GroupID": "",
+        "Internal": false,
+        "Cloud": false,
+        "CloudProject": {
+          "ID": "",
+          "Name": ""
+        },
+        "PermissionPreset": 0
+      },
+      "is_internal": false,
+      "last_modified_time": "2026-11-15T00:35:18.494938658-03:00"
+    },
+    "24c5a0f5-351d-4a35-b9a0-213b48f663a2": {
+      "summary": {
+        "ID": "24c5a0f5-351d-4a35-b9a0-213b48f663a2",
+        "Title": "Sway Window Manager Cheatsheet",
+        "Preview": "quero que faça duas coisas, faça uma documentação como a do @[TMUX_CHEATSHEET.md] , para o sway.",
+        "NumSteps": 224,
+        "Loaded": true,
+        "UpdatedAt": "2026-11-03T13:34:06.973069949Z",
+        "WorkspaceURIs": [
+          "file:///home/gvao/.dotfiles"
+        ],
+        "AppDataDir": "antigravity-cli",
+        "ProjectID": "default-cli-project",
+        "AgentName": "",
+        "GroupID": "",
+        "Internal": false,
+        "Cloud": false,
+        "CloudProject": {
+          "ID": "",
+          "Name": ""
+        },
+        "PermissionPreset": 0
+      },
+      "is_internal": false,
+      "last_modified_time": "2026-11-03T10:34:43.031717384-03:00"
+    },
+    "52cf5d9e-1bc5-43e3-80aa-221e791e8b79": {
+      "summary": {
+        "ID": "52cf5d9e-1bc5-43e3-80aa-221e791e8b79",
+        "Title": "Tmux Saved Session Conflict",
+        "Preview": "/plan na minha configuração do tmux ainda está usando o ctrl+hjkl para mudar de panes, será que é por conta da sessão salva? sempre que eu abro o tmux trás um sessão de muito tempo atrás com varios panes, windows e sessions que nem uso mais, pode me ajudar a identificar?",
+        "NumSteps": 161,
+        "Loaded": true,
+        "UpdatedAt": "2026-11-19T01:35:51.217553426Z",
+        "WorkspaceURIs": [
+          "file:///home/gvao/.dotfiles"
+        ],
+        "AppDataDir": "antigravity-cli",
+        "ProjectID": "default-cli-project",
+        "AgentName": "",
+        "GroupID": "",
+        "Internal": false,
+        "Cloud": false,
+        "CloudProject": {
+          "ID": "",
+          "Name": ""
+        },
+        "PermissionPreset": 0
+      },
+      "is_internal": false,
+      "last_modified_time": "2026-11-18T22:36:27.817164892-03:00"
+    },
+    "669c4b01-4c9a-4bf5-8818-b68340c7af1d": {
+      "summary": {
+        "ID": "669c4b01-4c9a-4bf5-8818-b68340c7af1d",
+        "Title": "VRAM and Swap Configuration",
+        "Preview": "/grill-me configura o vram e swap, com prioridade no vram, desse computador",
+        "NumSteps": 75,
+        "Loaded": true,
+        "UpdatedAt": "2026-11-02T04:54:56.11310726Z",
+        "WorkspaceURIs": [
+          "file:///home/gvao"
+        ],
+        "AppDataDir": "antigravity-cli",
+        "ProjectID": "default-cli-project",
+        "AgentName": "",
+        "GroupID": "",
+        "Internal": false,
+        "Cloud": false,
+        "CloudProject": {
+          "ID": "",
+          "Name": ""
+        },
+        "PermissionPreset": 0
+      },
+      "is_internal": false,
+      "last_modified_time": "2026-11-02T01:55:41.786293937-03:00"
+    },
+    "8aa8276a-3761-44d3-8b81-4ae5dafe35d1": {
+      "summary": {
+        "ID": "8aa8276a-3761-44d3-8b81-4ae5dafe35d1",
+        "Title": "Atualização Do TLDR Falhou",
+        "Preview": "estou tentando usar o tldr mas não consigo atualizar ele, --update",
+        "NumSteps": 8,
+        "Loaded": true,
+        "UpdatedAt": "2026-11-03T04:29:15.497191875Z",
+        "WorkspaceURIs": [
+          "file:///home/gvao/.dotfiles"
+        ],
+        "AppDataDir": "antigravity-cli",
+        "ProjectID": "default-cli-project",
+        "AgentName": "",
+        "GroupID": "",
+        "Internal": false,
+        "Cloud": false,
+        "CloudProject": {
+          "ID": "",
+          "Name": ""
+        },
+        "PermissionPreset": 0
+      },
+      "is_internal": false,
+      "last_modified_time": "2026-11-03T01:29:55.192604057-03:00"
+    },
+    "9840b9e8-142c-49db-9dc6-04abd63cf497": {
+      "summary": {
+        "ID": "9840b9e8-142c-49db-9dc6-04abd63cf497",
+        "Title": "Testar Lazygit Antes Da Instalação",
+        "Preview": "Eu baixei os binarios do lazygit @[lazygit_0.66.2_linux_32-bit] , mas não consigo testar ele,antes de colocar no meu /usr/bin/ sabe instruir como fazer?",
+        "NumSteps": 9,
+        "Loaded": true,
+        "UpdatedAt": "2026-10-31T17:47:35.562028361Z",
+        "WorkspaceURIs": [
+          "file:///home/gvao/Downloads"
+        ],
+        "AppDataDir": "antigravity-cli",
+        "ProjectID": "default-cli-project",
+        "AgentName": "",
+        "GroupID": "",
+        "Internal": false,
+        "Cloud": false,
+        "CloudProject": {
+          "ID": "",
+          "Name": ""
+        },
+        "PermissionPreset": 0
+      },
+      "is_internal": false,
+      "last_modified_time": "2026-10-31T14:48:05.611663973-03:00"
+    },
+    "9df91aa4-891d-45ec-b349-c91649fb0ac7": {
+      "summary": {
+        "ID": "9df91aa4-891d-45ec-b349-c91649fb0ac7",
+        "Title": "Debugging Neovim Configuration Errors",
+        "Preview": "Pode me ajudar a entender, pq o meu nvim está dando erro?",
+        "NumSteps": 69,
+        "Loaded": true,
+        "UpdatedAt": "2026-10-31T15:54:39.156031864Z",
+        "WorkspaceURIs": [
+          "file:///home/gvao/.config/nvim"
+        ],
+        "AppDataDir": "antigravity-cli",
+        "ProjectID": "default-cli-project",
+        "AgentName": "",
+        "GroupID": "",
+        "Internal": false,
+        "Cloud": false,
+        "CloudProject": {
+          "ID": "",
+          "Name": ""
+        },
+        "PermissionPreset": 0
+      },
+      "is_internal": false,
+      "last_modified_time": "2026-10-31T12:55:14.828402641-03:00"
+    },
+    "bb0a6a0f-5896-4cd4-bcdb-3414106a04c7": {
+      "summary": {
+        "ID": "bb0a6a0f-5896-4cd4-bcdb-3414106a04c7",
+        "Title": "Go CRUD Event Sourcing Application",
+        "Preview": "/grill-me Quero montar uma aplicação em go lang de uma crud basico em event sourcing e command handler, desacoplado",
+        "NumSteps": 83,
+        "Loaded": true,
+        "UpdatedAt": "2026-11-15T02:33:52.506198883Z",
+        "WorkspaceURIs": null,
+        "AppDataDir": "antigravity",
+        "ProjectID": "outside-of-project",
+        "AgentName": "",
+        "GroupID": "",
+        "Internal": false,
+        "Cloud": false,
+        "CloudProject": {
+          "ID": "",
+          "Name": ""
+        },
+        "PermissionPreset": 0
+      },
+      "is_internal": false,
+      "last_modified_time": "2026-11-14T23:34:37.561256902-03:00"
+    }
+  }
+}

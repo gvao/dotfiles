@@ -1,0 +1,6 @@
+Created At: 2026-11-19T00:55:42-03:00
+Completed At: 2026-11-19T00:55:42-03:00
+Command exited with code 0.
+
+Command output:
+lrwxrwxrwx 1 gvao gvao 40 nov  2 23:11 /home/gvao/.config/alacritty -> ../.dotfiles/alacritty/.config/alacritty

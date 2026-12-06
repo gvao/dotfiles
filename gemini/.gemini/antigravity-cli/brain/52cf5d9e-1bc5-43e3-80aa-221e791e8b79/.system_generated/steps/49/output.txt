@@ -1,0 +1,19 @@
+Created At: 2026-11-18T22:04:44-03:00
+Completed At: 2026-11-18T22:04:48-03:00
+Command exited with code 0.
+
+Command output:
+/home/gvao/.tmux/plugins/tmux-resurrect/scripts/save.sh:233:	files=($(ls -t $(resurrect_dir)/${RESURRECT_FILE_PREFIX}_*.${RESURRECT_FILE_EXTENSION} | tail -n +6))
+/home/gvao/.tmux/plugins/tmux-resurrect/scripts/save.sh:241:	mkdir -p "$(resurrect_dir)"
+/home/gvao/.tmux/plugins/tmux-resurrect/scripts/helpers.sh:2:        default_resurrect_dir="$HOME/.tmux/resurrect"
+/home/gvao/.tmux/plugins/tmux-resurrect/scripts/helpers.sh:4:        default_resurrect_dir="${XDG_DATA_HOME:-$HOME/.local/share}"/tmux/resurrect
+/home/gvao/.tmux/plugins/tmux-resurrect/scripts/helpers.sh:6:resurrect_dir_option="@resurrect-dir"
+/home/gvao/.tmux/plugins/tmux-resurrect/scripts/helpers.sh:84:	tar cf - -C "$(resurrect_dir)/save/" ./pane_contents/ |
+/home/gvao/.tmux/plugins/tmux-resurrect/scripts/helpers.sh:93:			tar xf - -C "$(resurrect_dir)/restore/"
+/home/gvao/.tmux/plugins/tmux-resurrect/scripts/helpers.sh:99:resurrect_dir() {
+/home/gvao/.tmux/plugins/tmux-resurrect/scripts/helpers.sh:101:		local path="$(get_tmux_option "$resurrect_dir_option" "$default_resurrect_dir")"
+/home/gvao/.tmux/plugins/tmux-resurrect/scripts/helpers.sh:108:_RESURRECT_DIR="$(resurrect_dir)"
+/home/gvao/.tmux/plugins/tmux-resurrect/scripts/helpers.sh:113:		echo "$(resurrect_dir)/${RESURRECT_FILE_PREFIX}_${timestamp}.${RESURRECT_FILE_EXTENSION}"
+/home/gvao/.tmux/plugins/tmux-resurrect/scripts/helpers.sh:121:	echo "$(resurrect_dir)/last"
+/home/gvao/.tmux/plugins/tmux-resurrect/scripts/helpers.sh:125:	echo "$(resurrect_dir)/$1/pane_contents/"
+/home/gvao/.tmux/plugins/tmux-resurrect/scripts/helpers.sh:140:	echo "$(resurrect_dir)/pane_contents.tar.gz"

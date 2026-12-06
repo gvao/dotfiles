@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+Failed to connect to bus: Arquivo ou diretório inexistente

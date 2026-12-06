@@ -1,0 +1,13 @@
+Command exited with code 0.
+
+Command output:
+==========================================================
+ Configuração de Serviços Wayland (Sway vs COSMIC/Outros) 
+==========================================================
+1. Mascarando serviços no systemd --user para evitar autostart indesejado...
+2. Parando instâncias ativas do Waybar e Mako gerenciadas pelo systemd...
+
+✅ Pronto!
+   - Waybar e Mako não irão mais autoiniciar no COSMIC/GNOME.
+   - No Sway, o Waybar continuará abrindo normalmente via swaybar_command.
+   - Para desfazer no futuro, execute: bash /home/gvao/.dotfiles/scripts/configurar_servicos_wayland.sh --reverter

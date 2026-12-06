@@ -1,0 +1,20 @@
+Command exited with code 3.
+
+Command output:
+× mako.service - Lightweight Wayland notification daemon
+     Loaded: loaded (/usr/lib/systemd/user/mako.service; enabled; preset: enabled)
+     Active: failed (Result: exit-code) since Tue 2026-11-03 10:23:41 -03; 1min 56s ago
+   Duration: 82ms
+       Docs: man:mako(1)
+    Process: 6852 ExecCondition=/bin/sh -c [ -n "$WAYLAND_DISPLAY" ] (code=exited, status=0/SUCCESS)
+    Process: 6916 ExecStart=/usr/bin/mako (code=exited, status=1/FAILURE)
+   Main PID: 6916 (code=exited, status=1/FAILURE)
+        CPU: 23ms
+
+nov 03 10:23:41 pop-os systemd[1646]: Starting mako.service - Lightweight W…n...
+nov 03 10:23:41 pop-os systemd[1646]: Started mako.service - Lightweight Wa…mon.
+nov 03 10:23:41 pop-os mako[6916]: Failed to acquire service name: File exists
+nov 03 10:23:41 pop-os mako[6916]: Is a notification daemon already running?
+nov 03 10:23:41 pop-os systemd[1646]: mako.service: Main process exited, co…LURE
+nov 03 10:23:41 pop-os systemd[1646]: mako.service: Failed with result 'exi…de'.
+Hint: Some lines were ellipsized, use -l to show in full.

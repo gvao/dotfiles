@@ -1,0 +1,36 @@
+Created At: 2026-11-15T00:31:09-03:00
+Completed At: 2026-11-15T00:31:10-03:00
+Command exited with code 0.
+
+Command output:
+commit b5b9f110f067a8bcc14ea9586807a00325701869 (HEAD -> master, origin/master, origin/HEAD)
+Author: Yuri Galvão <yuri.gvao@gmail.com>
+Date:   Tue Nov 3 10:37:03 2026 -0300
+
+    updated configs
+
+diff --git a/alacritty/.config/alacritty/alacritty.toml b/alacritty/.config/alacritty/alacritty.toml
+index 5404cac..b899d38 100644
+--- a/alacritty/.config/alacritty/alacritty.toml
++++ b/alacritty/.config/alacritty/alacritty.toml
+@@ -27,8 +27,8 @@ columns = 200
+ lines = 40
+ 
+ [window.padding]
+-x = 12
+-y = 12
++x = 8
++y = 0
+ 
+ # ------------------------------------------------------------------------------
+ # Tipografia & Legibilidade
+@@ -116,6 +116,6 @@ bindings = [
+ # Inicialização Automática do Tmux (Opcional)
+ # Quando quiser iniciar o Alacritty já anexado a uma sessão do tmux, basta descomentar:
+ # ------------------------------------------------------------------------------
+-# [shell]
+-# program = "/usr/bin/tmux"
+-# args = ["new-session", "-A", "-s", "main"]
++[shell]
++program = "/usr/bin/tmux"
++args = ["new-session", "-A", "-s", "main"]

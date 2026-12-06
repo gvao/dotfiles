@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+The following unit files have been enabled in global scope. This means
+they will still be started automatically after a successful disablement
+in user scope:
+waybar.service

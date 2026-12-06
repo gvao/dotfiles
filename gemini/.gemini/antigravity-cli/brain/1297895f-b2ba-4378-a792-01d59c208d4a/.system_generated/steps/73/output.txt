@@ -1,0 +1,12 @@
+Created At: 2026-11-15T00:26:48-03:00
+Completed At: 2026-11-15T00:26:49-03:00
+Command exited with code 0.
+
+Command output:
+nvim/.config/nvim/init.lua
+nvim/.config/nvim/lua/config/keymaps.lua
+nvim/.config/nvim/lua/config/options.lua
+nvim/.config/nvim/lua/config/lazy.lua
+nvim/.config/nvim/lua/plugins/completion.lua
+nvim/.config/nvim/lua/plugins/lsp.lua
+nvim/.config/nvim/lua/plugins/theme.lua

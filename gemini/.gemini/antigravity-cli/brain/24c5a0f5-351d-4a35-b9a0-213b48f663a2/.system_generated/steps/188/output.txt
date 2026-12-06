@@ -1,0 +1,26 @@
+Command exited with code 0.
+
+Command output:
+/home/gvao/.config/systemd/user/:
+total 8
+drwxr-xr-x 2 gvao gvao 4096 nov  3 10:26 .
+drwxr-xr-x 3 gvao gvao 4096 nov  3 10:25 ..
+lrwxrwxrwx 1 gvao gvao    9 nov  3 10:26 mako.service -> /dev/null
+lrwxrwxrwx 1 gvao gvao    9 nov  3 10:25 waybar.service -> /dev/null
+
+/home/gvao/.dotfiles/:
+total 60
+drwxrwxr-x 12 gvao gvao 4096 nov  3 01:47 .
+drwxr-x--- 24 gvao gvao 4096 nov  3 02:22 ..
+drwxrwxr-x  3 gvao gvao 4096 out 31 14:24 alacritty
+drwxrwxr-x  3 gvao gvao 4096 nov  3 00:03 bash
+drwxrwxr-x  2 gvao gvao 4096 nov  3 02:08 docs
+drwxrwxr-x  8 gvao gvao 4096 nov  3 10:21 .git
+-rw-r--r--  1 gvao gvao  115 nov  3 00:56 .gitignore
+drwxrwxr-x  3 gvao gvao 4096 out 31 14:24 i3
+drwxrwxr-x  3 gvao gvao 4096 out 31 14:26 nvim
+-rw-rw-r--  1 gvao gvao 6158 nov  3 02:09 README.md
+drwxrwxr-x  2 gvao gvao 4096 nov  2 01:48 scripts
+drwxrwxr-x  3 gvao gvao 4096 nov  2 22:08 sway
+drwxrwxr-x  3 gvao gvao 4096 nov  3 02:25 tmux
+drwxrwxr-x  3 gvao gvao 4096 out 31 14:24 zsh

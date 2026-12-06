@@ -1,0 +1,46 @@
+Created At: 2026-11-18T21:59:27-03:00
+Completed At: 2026-11-18T22:01:46-03:00
+Command exited with code 0.
+
+Command output:
+./tmux
+./tmux/.tmux.conf
+./tmux/.tmux
+./tmux/.tmux/plugins/tmux-sensible
+./tmux/.tmux/plugins/tmux-sensible/sensible.tmux
+./tmux/.tmux/plugins/tmux-resurrect
+./tmux/.tmux/plugins/tmux-resurrect/tests/helpers/restore_and_save_tmux_test_environment.exp
+./tmux/.tmux/plugins/tmux-resurrect/tests/helpers/create_and_save_tmux_test_environment.exp
+./tmux/.tmux/plugins/tmux-resurrect/.git/modules/lib/tmux-test
+./tmux/.tmux/plugins/tmux-resurrect/docs/migrating_from_tmuxinator.md
+./tmux/.tmux/plugins/tmux-resurrect/lib/tmux-test
+./tmux/.tmux/plugins/tmux-resurrect/lib/tmux-test/tests/test_tmux_scripting.sh
+./tmux/.tmux/plugins/tmux-resurrect/resurrect.tmux
+./tmux/.tmux/plugins/tmux-resurrect/scripts/tmux_spinner.sh
+./tmux/.tmux/plugins/tmux-resurrect/scripts/check_tmux_version.sh
+./tmux/.tmux/plugins/tmux
+./tmux/.tmux/plugins/tmux/themes/catppuccin_latte_tmux.conf
+./tmux/.tmux/plugins/tmux/themes/catppuccin_mocha_tmux.conf
+./tmux/.tmux/plugins/tmux/themes/catppuccin_frappe_tmux.conf
+./tmux/.tmux/plugins/tmux/themes/catppuccin_macchiato_tmux.conf
+./tmux/.tmux/plugins/tmux/catppuccin_options_tmux.conf
+./tmux/.tmux/plugins/tmux/tmux.tera
+./tmux/.tmux/plugins/tmux/catppuccin_tmux.conf
+./tmux/.tmux/plugins/tmux/catppuccin.tmux
+./tmux/.tmux/plugins/tmux/status/gitmux.conf
+./tmux/.tmux/plugins/tmux-yank
+./tmux/.tmux/plugins/tmux-yank/yank.tmux
+./tmux/.tmux/plugins/tpm/lib/tmux-test
+./tmux/.tmux/plugins/tpm/scripts/helpers/tmux_utils.sh
+./tmux/.tmux/plugins/tpm/scripts/helpers/tmux_echo_functions.sh
+./tmux/.tmux/plugins/tpm/scripts/check_tmux_version.sh
+./tmux/.tmux/plugins/tmux-continuum
+./tmux/.tmux/plugins/tmux-continuum/continuum.tmux
+./tmux/.tmux/plugins/tmux-continuum/docs/multiple_tmux_servers.md
+./tmux/.tmux/plugins/tmux-continuum/scripts/handle_tmux_automatic_start
+./tmux/.tmux/plugins/tmux-continuum/scripts/handle_tmux_automatic_start/osx_terminal_start_tmux.sh
+./tmux/.tmux/plugins/tmux-continuum/scripts/handle_tmux_automatic_start/osx_iterm_start_tmux.sh
+./tmux/.tmux/plugins/tmux-continuum/scripts/handle_tmux_automatic_start/osx_alacritty_start_tmux.sh
+./tmux/.tmux/plugins/tmux-continuum/scripts/handle_tmux_automatic_start/osx_kitty_start_tmux.sh
+./tmux/.tmux/plugins/tmux-continuum/scripts/check_tmux_version.sh
+./tmux/.tmux/plugins/tmux-continuum/scripts/handle_tmux_automatic_start.sh

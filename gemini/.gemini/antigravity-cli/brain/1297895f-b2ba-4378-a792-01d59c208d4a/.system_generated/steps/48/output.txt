@@ -1,0 +1,23 @@
+Created At: 2026-11-15T00:23:11-03:00
+Completed At: 2026-11-15T00:23:11-03:00
+Command exited with code 0.
+
+Command output:
+diff --git a/tmux/.tmux.conf b/tmux/.tmux.conf
+index 72856f4..12932bf 100644
+--- a/tmux/.tmux.conf
++++ b/tmux/.tmux.conf
+@@ -73,13 +73,6 @@ set -g pane-active-border-style "#{?window_zoomed_flag,fg=#f9e2af,fg=#cba6f7}"
+ set -g @plugin 'tmux-plugins/tpm'
+ set -g @plugin 'tmux-plugins/tmux-sensible'
+ set -g @plugin 'catppuccin/tmux#v2.1.2'
+-# Navegação entre painéis/nvim com Ctrl+Shift+h/j/k/l (desabilita os defaults do plugin)
+-set -g @plugin 'christoomey/vim-tmux-navigator'
+-set -g @vim_navigator_mapping_left  "C-H"
+-set -g @vim_navigator_mapping_down  "C-J"
+-set -g @vim_navigator_mapping_up    "C-K"
+-set -g @vim_navigator_mapping_right "C-L"
+-set -g @vim_navigator_mapping_prev  ""
+ set -g @plugin 'tmux-plugins/tmux-yank'
+ set -g @plugin 'tmux-plugins/tmux-resurrect'
+ set -g @plugin 'tmux-plugins/tmux-continuum'

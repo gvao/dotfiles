@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+sway/.config/sway/config:#       BARRA DE STATUS (WAYBAR)
+sway/.config/sway/config:bar {
+sway/.config/sway/config:    swaybar_command waybar
+sway/.config/waybar/style.css:window#waybar {

@@ -1,0 +1,16 @@
+{
+  "model": "Gemini 3.8 Flash (Medium)",
+  "permissions": {
+    "allow": [
+      "command(ls)",
+      "command(which)",
+      "command(cat)"
+    ]
+  },
+  "trustedWorkspaces": [
+    "/home/gvao/.config/nvim",
+    "/home/gvao/Downloads",
+    "/home/gvao",
+    "/home/gvao/.dotfiles"
+  ]
+}

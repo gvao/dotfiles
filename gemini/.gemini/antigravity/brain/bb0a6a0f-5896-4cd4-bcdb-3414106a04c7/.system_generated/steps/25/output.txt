@@ -1,0 +1,47 @@
+Created At: 2026-11-14T23:29:51-03:00
+Completed At: 2026-11-14T23:29:51-03:00
+Command exited with code 2.
+
+Command output:
+total 120
+drwxr-x--- 24 gvao gvao  4096 nov  3 02:22  .
+dr-xr-xr-x  3 gvao gvao    60 nov 14 23:29  ..
+drwxr-xr-x  2 gvao gvao  4096 out 31 11:16 'Área de trabalho'
+-rw-------  1 gvao gvao 15674 nov  7 16:21  .bash_history
+lrwxrwxrwx  1 gvao gvao    27 out 31 14:33  .bash_logout -> .dotfiles/bash/.bash_logout
+lrwxrwxrwx  1 gvao gvao    22 nov  2 22:23  .bashrc -> .dotfiles/bash/.bashrc
+lrwxrwxrwx  1 gvao gvao    48 out 31 14:33  .bashrc.omb-backup-20261031120230 -> .dotfiles/bash/.bashrc.omb-backup-20261031120230
+lrwxrwxrwx  1 gvao gvao    22 out 31 14:33  .bashrc.omb-backup-20261102221933 -> .dotfiles/bash/.bashrc
+drwx------ 21 gvao gvao  4096 nov  3 09:31  .cache
+drwxr-xr-x 21 gvao gvao  4096 nov 14 23:18  .config
+drwxr-xr-x  2 gvao gvao  4096 out 30 22:42  Documentos
+drwxrwxr-x 12 gvao gvao  4096 nov  3 01:47  .dotfiles
+drwxrwxrwx  3 gvao gvao    60 nov 14 23:29  Downloads
+drwxr-xr-x  3 gvao gvao  4096 nov  2 00:47  Games
+drwxr-xr-x  5 gvao gvao  4096 nov 14 23:18  .gemini
+-rw-rw-r--  1 gvao gvao    57 out 31 14:22  .gitconfig
+drwx------  2 gvao gvao  4096 out 31 11:12  .gnupg
+drwxr-xr-x  2 gvao gvao  4096 out 30 22:42  Imagens
+lrwxrwxrwx  1 gvao gvao    23 nov  3 00:03  .inputrc -> .dotfiles/bash/.inputrc
+-rw-------  1 gvao gvao    34 nov  3 02:22  .lesshst
+drwxr-xr-x  5 gvao gvao  4096 out 31 12:11  .local
+drwxr-xr-x  2 gvao gvao  4096 out 30 22:42  Modelos
+drwxrwxr-x  2 gvao gvao  4096 nov  2 00:54 'monde app'
+drwxrwxr-x  4 gvao gvao  4096 out 31 10:48  .mozilla
+drwxr-xr-x  2 gvao gvao  4096 out 30 22:42  Músicas
+-rw-rw-r--  1 gvao gvao   346 nov  7 16:18  .nvidia-settings-rc
+drwxr-xr-x 15 gvao gvao  4096 nov  2 22:19  .oh-my-bash
+-rw-r--r--  1 gvao gvao    17 nov 14 23:23  .osh-update
+-rw-r--r--  1 gvao gvao   888 out 31 12:11  .profile
+drwxr-xr-x  2 gvao gvao  4096 out 30 22:42  Público
+-rw-r--r--  1 gvao gvao     0 out 31 12:02  .sdirs
+drwxrwxrwx  2 gvao gvao    40 nov 14 23:29  .ssh
+drwxrwxr-x  3 gvao gvao  4096 nov  3 01:06  .steam
+lrwxrwxrwx  1 gvao gvao    29 nov  3 01:04  .steampath -> /home/gvao/.steam/sdk32/steam
+lrwxrwxrwx  1 gvao gvao    27 nov  3 01:04  .steampid -> /home/gvao/.steam/steam.pid
+-rw-r--r--  1 gvao gvao     0 out 30 22:45  .sudo_as_admin_successful
+drwx------  6 gvao gvao  4096 out 31 10:48  .thunderbird
+lrwxrwxrwx  1 gvao gvao    20 nov  3 00:30  .tmux -> .dotfiles/tmux/.tmux
+lrwxrwxrwx  1 gvao gvao    25 out 31 14:34  .tmux.conf -> .dotfiles/tmux/.tmux.conf
+drwxr-xr-x  3 gvao gvao  4096 nov  2 00:47  .var
+drwxr-xr-x  2 gvao gvao  4096 out 30 22:42  Vídeos

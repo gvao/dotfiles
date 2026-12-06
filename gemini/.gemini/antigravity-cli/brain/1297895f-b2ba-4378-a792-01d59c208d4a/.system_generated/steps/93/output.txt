@@ -1,0 +1,6 @@
+Created At: 2026-11-15T00:30:43-03:00
+Completed At: 2026-11-15T00:30:43-03:00
+Command exited with code 0.
+
+Command output:
+bash/.bashrc:119:#      plugins+=(tmux-autoattach)

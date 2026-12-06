@@ -1,0 +1,8 @@
+Command exited with code 0.
+
+Command output:
+/home/gvao/.dotfiles/sway/.config/wofi/style.css
+/home/gvao/.dotfiles/sway/.config/sway/config
+/home/gvao/.dotfiles/sway/.config/mako/config
+/home/gvao/.dotfiles/sway/.config/waybar/config
+/home/gvao/.dotfiles/sway/.config/waybar/style.css

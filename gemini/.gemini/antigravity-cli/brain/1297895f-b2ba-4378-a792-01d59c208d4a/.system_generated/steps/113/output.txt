@@ -1,0 +1,12 @@
+Created At: 2026-11-15T00:32:03-03:00
+Completed At: 2026-11-15T00:32:04-03:00
+Command exited with code 0.
+
+Command output:
+README.md:13:| `alacritty/` | Terminal GPU-accelerated com tema Catppuccin (Mocha & Latte). | `~/.config/alacritty/` |
+README.md:79:stow zsh alacritty nvim tmux sway
+README.md:90:├── alacritty/          # Terminal
+README.md:91:│   └── .config/alacritty/
+README.md:92:│       ├── alacritty.toml
+docs/SWAY_CHEATSHEET.md:10:* **Terminal Padrão**: Alacritty (`$mod+Return`).
+docs/SWAY_CHEATSHEET.md:39:| `Super + Return` | Abre o **terminal** (Alacritty). |

@@ -1,0 +1,9 @@
+Created At: 2026-11-18T22:08:06-03:00
+Completed At: 2026-11-18T22:08:07-03:00
+Command exited with code 0.
+
+Command output:
+gvao       31208  0.1  0.0  26712  6420 ?        S<s  21:29   0:02 /usr/bin/tmux new-session
+gvao       66093  0.0  0.0  24328  5484 pts/1    S<s+ 21:48   0:00 /usr/bin/tmux new-session
+gvao       69121  0.0  0.0  19780  3772 pts/0    S<s+ 22:08   0:00 bash -c ps aux | grep -i tmux
+gvao       69123  0.0  0.0  19004  2580 pts/0    S<+  22:08   0:00 grep -i tmux

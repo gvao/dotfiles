@@ -1,0 +1,6 @@
+Created At: 2026-11-19T00:55:48-03:00
+Completed At: 2026-11-19T00:56:33-03:00
+Command exited with code 0.
+
+Command output:
+/bin/bash

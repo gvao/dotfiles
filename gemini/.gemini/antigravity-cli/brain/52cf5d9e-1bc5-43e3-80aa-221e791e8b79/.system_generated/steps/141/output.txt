@@ -1,0 +1,6 @@
+Created At: 2026-11-18T22:34:29-03:00
+Completed At: 2026-11-18T22:34:29-03:00
+Command exited with code 0.
+
+Command output:
+lrwxrwxrwx 1 gvao gvao 23 nov  3 00:03 /home/gvao/.inputrc -> .dotfiles/bash/.inputrc

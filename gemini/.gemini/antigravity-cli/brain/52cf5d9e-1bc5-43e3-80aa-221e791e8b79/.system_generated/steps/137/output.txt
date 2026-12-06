@@ -1,0 +1,8 @@
+Created At: 2026-11-18T22:34:20-03:00
+Completed At: 2026-11-18T22:34:21-03:00
+Command exited with code 0.
+
+Command output:
+zsh/.zsh/path.sh:6:export PATH="$PATH:opt/nvim-linux-x86_64/bin"
+zsh/.zsh/env.sh:1:export EDITOR="nvim"
+zsh/.zshrc:19:# Use emacs keybindings even if our EDITOR is set to vi

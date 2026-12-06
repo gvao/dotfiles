@@ -1,0 +1,117 @@
+Created At: 2026-11-15T00:21:19-03:00
+Completed At: 2026-11-15T00:21:20-03:00
+Command exited with code 0.
+
+Command output:
+commit b5b9f110f067a8bcc14ea9586807a00325701869 (HEAD -> master, origin/master, origin/HEAD)
+Author: Yuri Galvão <yuri.gvao@gmail.com>
+Date:   Tue Nov 3 10:37:03 2026 -0300
+
+    updated configs
+
+ README.md                                  |  15 ++-
+ alacritty/.config/alacritty/alacritty.toml |  10 +-
+ docs/NVIM_CHEATSHEET.md                    | 205 +++++++++++++++++++++++++++++
+ docs/SWAY_CHEATSHEET.md                    |  12 ++
+ scripts/configurar_servicos_wayland.sh     |  48 +++++++
+ sway/.config/sway/config                   |   4 +-
+ tmux/.tmux.conf                            |   8 +-
+ 7 files changed, 287 insertions(+), 15 deletions(-)
+
+commit f644bdd69767c7c9890ed9b62237962542aaf573
+Author: Yuri Galvão <yuri.gvao@gmail.com>
+Date:   Tue Nov 3 01:48:27 2026 -0300
+
+    created documentation
+
+ READ.md                                       |  14 --
+ README.md                                     | 178 ++++++++++++++++++++++++
+ docs/SWAY_CHEATSHEET.md                       | 192 ++++++++++++++++++++++++++
+ TMUX_CHEATSHEET.md => docs/TMUX_CHEATSHEET.md |   9 +-
+ tmux/.tmux.conf                               |   6 +
+ 5 files changed, 380 insertions(+), 19 deletions(-)
+
+commit b84ce6c6c8f2c7c53fd93b0b0c2b1251992bbe39
+Author: Yuri Galvão <yuri.gvao@gmail.com>
+Date:   Tue Nov 3 01:19:42 2026 -0300
+
+    Updated tmux
+
+ .gitignore                                        |   9 ++
+ TMUX_CHEATSHEET.md                                | 147 ++++++++++++++++++++++
+ alacritty/.config/alacritty/alacritty.toml        | 111 +++++++++++++++-
+ alacritty/.config/alacritty/catppuccin-mocha.toml |  65 ++++++++++
+ bash/.bashrc                                      |  55 ++++++++
+ bash/.inputrc                                     |  26 ++++
+ tmux/.tmux.conf                                   | 108 ++++++++++++++--
+ 7 files changed, 504 insertions(+), 17 deletions(-)
+
+commit b9bd08c84c3eed0f81f8081406f62116776df363
+Author: Yuri Galvão <yuri.gvao@gmail.com>
+Date:   Mon Nov 2 23:45:02 2026 -0300
+
+    Updated config
+
+ .nvim_bak/.config/nvim/.neoconf.json              |  15 --
+ .nvim_bak/.config/nvim/init.lua                   |   2 -
+ .nvim_bak/.config/nvim/lazy-lock.json             |  52 ------
+ .nvim_bak/.config/nvim/lazyvim.json               |  26 ---
+ .nvim_bak/.config/nvim/lua/config/autocmds.lua    |   8 -
+ .nvim_bak/.config/nvim/lua/config/keymaps.lua     |   7 -
+ .nvim_bak/.config/nvim/lua/config/lazy.lua        |  53 ------
+ .nvim_bak/.config/nvim/lua/config/options.lua     |   3 -
+ .nvim_bak/.config/nvim/lua/plugins/catppuccin.lua |   3 -
+ .nvim_bak/.config/nvim/lua/plugins/core.lua       |  12 --
+ .nvim_bak/.config/nvim/lua/plugins/example.lua    | 197 ----------------------
+ .nvim_bak/.config/nvim/stylua.toml                |   3 -
+ bash/.bash_logout                                 |   7 +
+ bash/.bashrc                                      | 162 ++++++++++++++++++
+ bash/.bashrc.omb-backup-20261031120230            | 117 +++++++++++++
+ scripts/otimizar_vram_swap.sh                     |  71 ++++++++
+ sway/.config/mako/config                          |  13 ++
+ sway/.config/sway/config                          | 169 +++++++++++++++++++
+ sway/.config/waybar/config                        |  65 +++++++
+ sway/.config/waybar/style.css                     |  81 +++++++++
+ sway/.config/wofi/style.css                       |  41 +++++
+ 21 files changed, 726 insertions(+), 381 deletions(-)
+
+commit 7bac937b8afc02804a5fb1a8e85b0acbdecef08f
+Author: Yuri Galvão <yuri.gvao@gmail.com>
+Date:   Fri Oct 30 01:05:24 2026 -0300
+
+    implement modules
+
+ {.config => .nvim_bak/.config}/nvim/.neoconf.json          |  0
+ {.config => .nvim_bak/.config}/nvim/init.lua               |  0
+ {.config => .nvim_bak/.config}/nvim/lazy-lock.json         |  0
+ {.config => .nvim_bak/.config}/nvim/lazyvim.json           |  0
+ .../.config}/nvim/lua/config/autocmds.lua                  |  0
+ {.config => .nvim_bak/.config}/nvim/lua/config/keymaps.lua |  0
+ {.config => .nvim_bak/.config}/nvim/lua/config/lazy.lua    |  0
+ {.config => .nvim_bak/.config}/nvim/lua/config/options.lua |  0
+ .../.config}/nvim/lua/plugins/catppuccin.lua               |  0
+ {.config => .nvim_bak/.config}/nvim/lua/plugins/core.lua   |  0
+ .../.config}/nvim/lua/plugins/example.lua                  |  0
+ {.config => .nvim_bak/.config}/nvim/stylua.toml            |  0
+ .tmux/plugins/catppuccin/tmux                              |  1 -
+ .tmux/plugins/tpm                                          |  1 -
+ READ.md                                                    | 14 ++++++++++++++
+ {.config => alacritty/.config}/alacritty/alacritty.toml    |  0
+ .../.config}/alacritty/catppuccin-latte.toml               |  0
+ {.config => i3/.config}/i3/config                          |  0
+ {.config => i3/.config}/i3/index.sh                        |  0
+ {.config => i3/.config}/i3status/config                    |  0
+ {.config => i3/.config}/picom/picom.conf                   |  0
+ nvim/.config/nvim                                          |  1 +
+ .tmux.conf => tmux/.tmux.conf                              |  0
+ {.zsh => zsh/.zsh}/aliases.sh                              |  0
+ {.zsh => zsh/.zsh}/completion.sh                           |  0
+ {.zsh => zsh/.zsh}/env.sh                                  |  0
+ {.zsh => zsh/.zsh}/fzf.sh                                  |  0
+ {.zsh => zsh/.zsh}/index.sh                                |  0
+ {.zsh => zsh/.zsh}/install.sh                              |  0
+ {.zsh => zsh/.zsh}/path.sh                                 |  0
+ {.zsh => zsh/.zsh}/prompt.sh                               |  0
+ {.zsh => zsh/.zsh}/syntax-highlighting.sh                  |  0
+ .zshrc => zsh/.zshrc                                       |  0
+ 33 files changed, 15 insertions(+), 2 deletions(-)

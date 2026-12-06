@@ -1,0 +1,30 @@
+Created At: 2026-11-15T00:21:55-03:00
+Completed At: 2026-11-15T00:21:56-03:00
+Command exited with code 0.
+
+Command output:
+./tmux/.tmux.conf:77:set -g @plugin 'christoomey/vim-tmux-navigator'
+./tmux/.tmux/plugins/vim-tmux-navigator/plugin/tmux_navigator.vim:38:      echohl ErrorMsg | echo 'vim-tmux-navigator conflicts with netrw <C-l> mapping. See https://github.com/christoomey/vim-tmux-navigator#netrw or add `let g:tmux_navigator_disable_netrw_workaround = 1` to suppress this warning.' | echohl None
+./tmux/.tmux/plugins/vim-tmux-navigator/.git/logs/HEAD:1:0000000000000000000000000000000000000000 e41c431a0c7b7388ae7ba341f01a0d217eb3a432 Yuri Galvão <yuri.gvao@gmail.com> 1793678327 -0300	clone: from https://github.com/christoomey/vim-tmux-navigator
+./tmux/.tmux/plugins/vim-tmux-navigator/.git/logs/refs/remotes/origin/HEAD:1:0000000000000000000000000000000000000000 e41c431a0c7b7388ae7ba341f01a0d217eb3a432 Yuri Galvão <yuri.gvao@gmail.com> 1793678327 -0300	clone: from https://github.com/christoomey/vim-tmux-navigator
+./tmux/.tmux/plugins/vim-tmux-navigator/.git/logs/refs/heads/master:1:0000000000000000000000000000000000000000 e41c431a0c7b7388ae7ba341f01a0d217eb3a432 Yuri Galvão <yuri.gvao@gmail.com> 1793678327 -0300	clone: from https://github.com/christoomey/vim-tmux-navigator
+./tmux/.tmux/plugins/vim-tmux-navigator/.git/config:9:	url = https://git::@github.com/christoomey/vim-tmux-navigator
+grep: ./tmux/.tmux/plugins/vim-tmux-navigator/.git/index: arquivo binário coincide com o padrão
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:4:[![GitHub Actions](https://img.shields.io/github/actions/workflow/status/christoomey/vim-tmux-navigator/main.yml?style=flat-square&logo=github)](https://github.com/christoomey/vim-tmux-navigator/actions/workflows/main.yml)
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:43:Plugin 'christoomey/vim-tmux-navigator'
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:55:git clone git@github.com:christoomey/vim-tmux-navigator.git ~/.vim/pack/plugins/start/vim-tmux-navigator
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:64:  "christoomey/vim-tmux-navigator",
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:95:# See: https://github.com/christoomey/vim-tmux-navigator
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:123:set -g @plugin 'christoomey/vim-tmux-navigator'
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:270:In interactive programs such as FZF or the built-in Vim terminal, Ctrl+hjkl can be used instead of the arrow keys to move the selection up and down. If vim-tmux-navigator is getting in your way trying to change the active window instead, you can make it be ignored and work as if this plugin were not enabled. Just modify the `is_vim` variable(that you have either on the snipped you pasted on `~/.tmux.conf` or on the `vim-tmux-navigator.tmux` file). For example, to add the program `foobar`:
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:431:for `<C-l>`. When using `vim-tmux-navigator` with default settings,
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:432:`vim-tmux-navigator` will try to override the netrw mapping so that `<C-l>` will
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:491:[open an issue]: https://github.com/christoomey/vim-tmux-navigator/issues/new
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:520:issue](https://github.com/christoomey/vim-tmux-navigator/issues/27) for more
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:560:/dev/pts/\*. vim-tmux-navigator relies on /dev/pts/\* to determine if vim is
+./tmux/.tmux/plugins/vim-tmux-navigator/README.md:563:the patch above vim-tmux-navigator will think vim is running when its not.
+./tmux/.tmux/plugins/vim-tmux-navigator/pattern-check:15:source 'vim-tmux-navigator.tmux'
+./tmux/.tmux/plugins/vim-tmux-navigator/pattern-check:88:  # sure it matches the canonical definition in vim-tmux-navigator.tmux. This
+./docs/TMUX_CHEATSHEET.md:45:## 4. Navegação Transparente com Neovim (`vim-tmux-navigator`)
+./docs/TMUX_CHEATSHEET.md:138:| `christoomey/vim-tmux-navigator` | Navegação fluida entre nvim e tmux (`Ctrl+h/j/k/l`). |
+./README.md:18:| `tmux/` | Tmux com TPM, Catppuccin, vim-tmux-navigator e resurrect. | `~/.tmux.conf`, `~/.tmux/` |

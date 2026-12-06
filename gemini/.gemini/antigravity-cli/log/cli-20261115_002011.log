@@ -1,0 +1,395 @@
+I1115 00:20:11.772606      40 server.go:2543] Starting language server process with pid 107387
+I1115 00:20:11.772803      40 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1115 00:20:11.773991      40 server.go:2602] Language server version: 1.5.9
+I1115 00:20:11.774004      40 server.go:1269] Language server will attempt to listen on host localhost
+I1115 00:20:11.774449      40 server.go:1284] Language server listening on random port at 41271 for HTTPS (gRPC)
+I1115 00:20:11.774622      40 server.go:1292] Language server listening on random port at 34279 for HTTP
+I1115 00:20:11.775921      82 model_configs.go:209] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1115 00:20:11.776681      66 cache.go:157] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1115 00:20:11.776731      66 cache.go:157] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+E1115 00:20:11.778417      82 errorreport.go:307] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1115 00:20:11.784011      88 store_client.go:714] summary store: starting background reconciliation (trigger=startup)
+I1115 00:20:11.788269      40 auth_store.go:199] Using file-based secret storage at /home/gvao/.config/antigravity/plugin-secrets.json
+I1115 00:20:11.788296      40 auth_store.go:199] Using file-based secret storage at /home/gvao/.config/antigravity/plugin-secrets.json
+W1115 00:20:11.788433     138 cache.go:157] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:20:11.788472     138 errorreport.go:307] error getting token source: You are not logged into Antigravity.
+W1115 00:20:11.788733      40 defaults.go:717] failed to get cs path: cs path /usr/bin/cs invalid
+I1115 00:20:11.788757      40 manager.go:140] Creating trajectory store manager with proto store and SQLite store
+I1115 00:20:11.794932      88 store_client.go:764] summary store: reconciliation complete, synced 1 records
+I1115 00:20:11.800213     148 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1115 00:20:11.800384     148 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1115 00:20:11.800395     148 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1115 00:20:11.800453     148 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1115 00:20:11.800461     148 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1115 00:20:11.800522     148 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1115 00:20:11.800535     148 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1115 00:20:11.800539     148 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1115 00:20:11.800557     148 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1115 00:20:11.800562     148 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1115 00:20:11.835606      40 server.go:3949] initialized server successfully in 62.863451ms
+I1115 00:20:11.835769     151 server.go:4693] Auth succeeded, refreshing features and managers
+W1115 00:20:11.836262     117 cache.go:157] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:20:11.836316     117 errorreport.go:307] error getting token source: You are not logged into Antigravity.
+W1115 00:20:11.836299     116 cache.go:157] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1115 00:20:11.836394     116 errorreport.go:307] error getting token source: You are not logged into Antigravity.
+I1115 00:20:11.836496       1 auto_updater.go:281] Last check was less than 15 minutes ago, skipping update (fast path)
+E1115 00:20:11.836524     151 errorreport.go:307] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1115 00:20:11.836569       1 common.go:191] Launching CLI mode
+W1115 00:20:11.836611     116 rpcs_plugin_auth.go:109] Not reloading plugin MCP servers: cannot get the signed-in user: error getting token source: You are not logged into Antigravity.
+E1115 00:20:11.836615       1 launchsteps.go:95] Failed to resolve GeminiDir ".gemini": .gemini must be an absolute path: path is not absolute, falling back to default
+I1115 00:20:11.836648     151 server.go:4712] State refresh took 0ms
+I1115 00:20:11.836656       1 common.go:212] CLI app data directory: /home/gvao/.gemini/antigravity-cli
+I1115 00:20:11.836670     151 server.go:4727] [RemoteControl] Subscription callback triggered.
+I1115 00:20:11.836685       1 server.go:313] Creating CLI server backend: product=antigravity workspaceDirs=[/home/gvao/.dotfiles] appDataDir=/home/gvao/.gemini/antigravity-cli languageServer=true codeAssist=true
+I1115 00:20:11.836915     151 server.go:4730] [RemoteControl] RemoteControlEnabled value: false
+I1115 00:20:11.836922     151 server.go:5828] [RemoteControl] Session toggle is off, staying disconnected
+I1115 00:20:11.836921       1 auth_provider.go:813] [AuthProvider] SetEnableBusinessLogin called with enable: true
+I1115 00:20:11.836925     151 server.go:5511] [RemoteControl] Resolved proxyServerURL: ""
+I1115 00:20:11.837076     151 profiler.go:231] Continuous pprof profiling is disabled.
+I1115 00:20:11.837092     129 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1115 00:20:11.837147     123 reconcile_summaries.go:94] [Summaries] reconcile checked 1 conversations, restored 0, cached 1, skipped 0, dropped 0, cancelled false in 0ms (resident: 0 -> 0)
+I1115 00:20:11.837198     129 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1115 00:20:11.837208     129 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1115 00:20:11.837267     129 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1115 00:20:11.837273     129 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1115 00:20:11.837327     129 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1115 00:20:11.837334     129 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1115 00:20:11.837338     129 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1115 00:20:11.837354     129 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1115 00:20:11.837358     129 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1115 00:20:11.838263       1 server.go:2267] Backend project ID updated dynamically to: default-cli-project
+I1115 00:20:11.838282       1 manager.go:555] Initializing CLI store manager for workspace /home/gvao/.dotfiles
+I1115 00:20:11.840858     174 server.go:3120] ListConversations: cache miss for 2 conversations, loading 2 in parallel, deferring 0
+I1115 00:20:11.845992       1 cli_setting_manager.go:164] applyUserSettings: no shared config permissions from /home/gvao/.gemini/config/config.json
+I1115 00:20:11.846295       1 cli_setting_manager.go:98] CLI settings initialized: permissions=&{Allow:[command(ls) command(which) command(cat)] Deny:[] Ask:[]}, toolPermission=request-review
+I1115 00:20:11.853152       1 hooks_manager.go:54] loaded 0 named hooks from 0 hooks.json file(s)
+I1115 00:20:11.853374       1 manager.go:729] CLI store manager initialized successfully
+I1115 00:20:11.853410       1 common.go:346] CLI store manager created successfully
+I1115 00:20:11.853452       1 cli_setting_manager.go:228] ApplyProjectPermissionGrants: no grants for project "CLI Project", cleared project permissions
+I1115 00:20:11.855326     215 quota_manager.go:36] doRefreshQuota: skipped (not logged in)
+I1115 00:20:11.868347     174 server.go:3141] ListConversations returning 2 summaries
+I1115 00:20:11.868379       1 terminal_info_manager.go:354] Terminal detection: TERM="tmux-256color" altScreen=true ssh=false osc8=false osc52=true appleTerminalSSH=false
+I1115 00:20:11.868428       1 common.go:549] Starting CLI program
+CLI ready for user input
+I1115 00:20:11.874707     263 gemini_extensions.go:29] Detecting Gemini extensions in /home/gvao/.gemini/extensions
+I1115 00:20:11.874775     263 gemini_extensions.go:50] No extensions found
+I1115 00:20:11.874855     270 manager.go:1677] Reloading system slash commands and skills
+I1115 00:20:11.874878     270 manager.go:1633] Reloading system slash commands
+I1115 00:20:11.874901     270 manager.go:1642] Slash commands unchanged, skipping update
+I1115 00:20:11.875257     269 hooks_manager.go:54] loaded 0 named hooks from 0 hooks.json file(s)
+I1115 00:20:11.875309       1 analytics.go:249] CLI startup completed (took 103.41246ms, phases [main_entered=0ms ls_start=0ms ls_ready=64ms launch_cli=64ms backend_created=66ms project_resolved=66ms manager_created=81ms program_run=96ms tui_init_start=100ms tui_init_done=101ms])
+I1115 00:20:11.879123      62 keyring.go:64] keyringAuth: loaded token, expiry=2026-11-15 01:13:50.411938733 -0300 -03 expired=false
+I1115 00:20:11.879169      61 auth.go:157] ChainedAuth: authenticated via keyring (effective: keyring)
+I1115 00:20:11.879175      61 server_oauth.go:221] applyAuthResult: email=yuri.gvao@gmail.com, authMethod=consumer, quotaProject=
+I1115 00:20:11.879180      61 server_oauth.go:226] OAuth: authenticated successfully as yuri.gvao@gmail.com
+I1115 00:20:11.879184      61 server_oauth.go:235] b.codeAssistClient.AuthProvider (0x20b7d8d48690) is same as b.cliAuth (0x20b7d8d48690)
+W1115 00:20:11.879299      77 cache.go:189] Failed to refresh cache in background: admin controls not applicable
+W1115 00:20:11.879297     285 cache.go:189] Failed to refresh cache in background: admin controls not applicable
+I1115 00:20:11.924660     435 manager.go:1122] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 0s
+I1115 00:20:12.663769     280 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xe85c1cb1bdb07431
+I1115 00:20:13.048860     281 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xe93f300b141b8a85
+I1115 00:20:13.150676      61 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 3.8 Flash (Medium)"
+I1115 00:20:13.150726     215 quota_manager.go:45] doRefreshQuota: starting reload (force=true)
+I1115 00:20:13.150893     216 experiment_manager.go:66] Starting experiment refresh after login
+I1115 00:20:13.773864     469 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xbc805535bad948c3
+I1115 00:20:13.888150     350 code_assist_client.go:461] CCPA routed this account to AICode; serving AICode FetchConfig flags after 737.198913ms
+I1115 00:20:13.888631     216 http_helpers.go:108] UseAICodeMendel routing switch changed: false -> true
+I1115 00:20:13.888721     216 server.go:5348] [RemoteControl] Mendel flags changed (remote-control-setting-enabled=true, remote-control-proxy-server-url="jetski-webchannel.googleapis.com:443"), re-evaluating the connection
+I1115 00:20:13.888979     448 server.go:5828] [RemoteControl] Session toggle is off, staying disconnected
+I1115 00:20:13.888993     448 server.go:5511] [RemoteControl] Resolved proxyServerURL: ""
+I1115 00:20:13.889005     216 server.go:5828] [RemoteControl] Session toggle is off, staying disconnected
+I1115 00:20:13.889011     216 server.go:5511] [RemoteControl] Resolved proxyServerURL: ""
+I1115 00:20:13.889029     216 experiment_manager.go:70] Experiments refreshed after login
+I1115 00:20:13.889090     473 manager.go:1633] Reloading system slash commands
+I1115 00:20:13.889092     218 manager.go:1726] SetCycleMode called: auto
+I1115 00:20:14.046264     160 auth_store.go:199] Using file-based secret storage at /home/gvao/.config/antigravity/plugin-secrets.json
+I1115 00:20:14.196642     469 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x3ffb11a511dc920e
+I1115 00:20:14.507881     469 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 3.8 Flash (Medium)"
+I1115 00:20:14.508060     216 experiment_manager.go:66] Starting experiment refresh after login
+I1115 00:20:14.508256     215 quota_manager.go:45] doRefreshQuota: starting reload (force=true)
+I1115 00:20:14.508762     631 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 3.8 Flash (Medium)"
+I1115 00:20:14.509907     216 server.go:5828] [RemoteControl] Session toggle is off, staying disconnected
+I1115 00:20:14.509932     216 server.go:5511] [RemoteControl] Resolved proxyServerURL: ""
+I1115 00:20:14.509941     216 experiment_manager.go:70] Experiments refreshed after login
+I1115 00:20:14.509993     216 experiment_manager.go:66] Starting experiment refresh after login
+I1115 00:20:14.510022     606 manager.go:1633] Reloading system slash commands
+I1115 00:20:14.511016     216 server.go:5828] [RemoteControl] Session toggle is off, staying disconnected
+I1115 00:20:14.511041     216 server.go:5511] [RemoteControl] Resolved proxyServerURL: ""
+I1115 00:20:14.511046     216 experiment_manager.go:70] Experiments refreshed after login
+I1115 00:20:14.511082     661 manager.go:1633] Reloading system slash commands
+I1115 00:20:14.516402     606 manager.go:1642] Slash commands unchanged, skipping update
+I1115 00:20:14.516519     661 manager.go:1642] Slash commands unchanged, skipping update
+I1115 00:20:15.122697     630 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x9be27d7e22c49fd
+I1115 00:20:15.122791     215 quota_manager.go:45] doRefreshQuota: starting reload (force=true)
+I1115 00:20:20.786927     853 server.go:3141] ListConversations returning 2 summaries
+I1115 00:21:08.434269     890 input_loop.go:104] HandleUserInput called with text: "Quero uma ajuda com a configuração do tmux, remova os atalhos de mudaça de pane com ctrl+hjkl"
+I1115 00:21:08.434680     862 conversation_manager.go:673] Starting new conversation (agent=false)
+I1115 00:21:08.434741     862 server.go:1199] Creating new cascade trajectory (agentScript=false)
+I1115 00:21:08.434794     862 server.go:1225] Conversation using project ID: default-cli-project
+I1115 00:21:08.494339     862 server.go:1242] Created conversation 1297895f-b2ba-4378-a792-01d59c208d4a (backend=BACKEND_TYPE_UNSPECIFIED)
+I1115 00:21:08.494804     862 server.go:3410] GetConversationDetail: found conversation 1297895f-b2ba-4378-a792-01d59c208d4a (active=true)
+I1115 00:21:08.495270     862 server.go:3410] GetConversationDetail: found conversation 1297895f-b2ba-4378-a792-01d59c208d4a (active=true)
+I1115 00:21:08.495285     862 conversation_manager.go:727] project: switching to conversation belonging to project ID: default-cli-project
+I1115 00:21:08.495325     862 server.go:2267] Backend project ID updated dynamically to: default-cli-project
+I1115 00:21:08.495336     862 cli_setting_manager.go:228] ApplyProjectPermissionGrants: no grants for project "CLI Project", cleared project permissions
+I1115 00:21:08.495349     862 conversation_manager.go:743] project: synced active project to "CLI Project" (id=default-cli-project) from conversation switch
+I1115 00:21:08.495357     862 conversation_manager.go:1060] Streaming conversation 1297895f-b2ba-4378-a792-01d59c208d4a
+I1115 00:21:08.495398     931 manager.go:1677] Reloading system slash commands and skills
+I1115 00:21:08.495412     931 manager.go:1633] Reloading system slash commands
+I1115 00:21:08.495559     862 server.go:3410] GetConversationDetail: found conversation 1297895f-b2ba-4378-a792-01d59c208d4a (active=true)
+I1115 00:21:08.496095     862 server.go:1260] Starting conversation update stream for 1297895f-b2ba-4378-a792-01d59c208d4a
+I1115 00:21:08.496457     862 conversation_manager.go:862] Forwarding user message to conversation 1297895f-b2ba-4378-a792-01d59c208d4a (items=1, media=0)
+I1115 00:21:08.496475     862 server.go:1826] Sending user message to conversation 1297895f-b2ba-4378-a792-01d59c208d4a (items=1, media=0)
+I1115 00:21:08.497314     933 manager.go:653] Ignoring IDLE update at 0 steps; it predates the sent message (0 steps at send)
+I1115 00:21:08.498864     862 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:1297895f-b2ba-4378-a792-01d59c208d4a cascade_send_latency_ms:0 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:0 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:1 trajectory_id:23d87f51-643e-45a1-be13-779beea0faf0]
+I1115 00:21:08.501700     931 manager.go:1642] Slash commands unchanged, skipping update
+I1115 00:21:08.511658     937 monitor_config_manager_external.go:53] externalMonitorConfigManager: initialized with embedded config (3 monitors)
+I1115 00:21:08.511707     937 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_auto policy_guardian sonar_skip_tags] (detected surface: "")
+I1115 00:21:08.511724     937 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_auto policy_guardian sonar_skip_tags] (detected surface: "")
+I1115 00:21:09.250147     893 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x3c83e6da7c019056 ResponseID: JCX5atGUObWf5NoPqa3PgAI
+I1115 00:21:11.780464    1277 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x5e6c5b803a9fad2 ResponseID: JSX5auf9A4uf5NoPkoDY2QE
+I1115 00:21:11.864236    1249 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:21:11.864258    1249 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:21:15.027456    1402 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x7f618a17b6ee2dc7 ResponseID: KCX5aqztHcmu5NoPmbHzgQ0
+I1115 00:21:19.021267    1475 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x84f159c41ef400bd ResponseID: KyX5atbHI7uuuMYPu5KBqAE
+I1115 00:21:19.971925    1587 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:21:19.971952    1587 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:21:24.242798    1609 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x65657a346191ecfb ResponseID: MCX5arSBNu-PytMPia7MCQ
+I1115 00:21:24.255544    1693 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:21:24.255570    1693 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:21:28.223295    1678 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xd360e32ce466eac1 ResponseID: NSX5ap_fBuGE1sgPg4j-wA4
+I1115 00:21:28.352946    1810 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:21:28.352974    1810 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:21:31.794185    1842 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x2359f48751e646de ResponseID: OSX5aurdGOzP5NoPrIP28Qw
+I1115 00:21:31.836340    1914 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:21:31.836366    1914 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:21:36.218354    1947 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x4b6ccd966ed0d6ac ResponseID: PCX5aoivMs38wbUPtNLD8Q4
+I1115 00:21:36.365520    1882 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:21:36.365659    1882 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:21:39.911380    2060 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x44dc1d087012c72a ResponseID: QSX5atW5GO6EuMYPm_iAqQI
+I1115 00:21:39.949375    2152 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:21:39.949399    2152 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:21:42.758016    2171 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xc3aa046f64649e75 ResponseID: RCX5auzBOe_jytMP0auHEQ
+I1115 00:21:42.816851    2250 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:21:42.816874    2250 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:21:45.747925    2260 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x7408e4dc921813c8 ResponseID: RyX5au24K_aqxdIPyNeDoAI
+I1115 00:21:49.742105    2368 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xb12af944390140ae ResponseID: SiX5aoD4EufViLMPoaLQ4Q4
+I1115 00:21:52.518752    2472 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:21:52.518775    2472 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:21:55.808262    2513 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xb62883e742a0177e ResponseID: USX5auTTL-Pi0_gP9PCoyQM
+I1115 00:21:55.915747    2594 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:21:55.915783    2594 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:21:59.098042    2616 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xbd9b3e0f905b9391 ResponseID: VCX5aoe2O_euwbUP0InbgAI
+I1115 00:21:59.291023    2568 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:21:59.291082    2568 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:22:02.951287    2727 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xce8e110a5cacf85a ResponseID: WCX5arrAE_rbytMPhrnjgQk
+I1115 00:22:02.989473    2821 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:22:02.989490    2821 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:22:05.477240    2857 manager.go:1122] Full redraw completed (RerenderAll) for conversation 1297895f-b2ba-4378-a792-01d59c208d4a (epoch 1, items 4) in 2ms
+I1115 00:22:06.115162    2880 manager.go:1122] Full redraw completed (RerenderAll) for conversation 1297895f-b2ba-4378-a792-01d59c208d4a (epoch 1, items 4) in 2ms
+I1115 00:22:06.330526    2785 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xfde9981a08e179f7 ResponseID: WyX5aom7NsvaytMPke_-iAQ
+I1115 00:22:06.347505    2920 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:22:06.347533    2920 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:22:10.274149    2945 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xddb534dd78f86940 ResponseID: XyX5apGGE_aqxdIPr9eDoAI
+I1115 00:22:14.054955    3093 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 3.8 Flash (Medium)"
+I1115 00:22:14.054988    3094 manager.go:1633] Reloading system slash commands
+I1115 00:22:14.061132    3094 manager.go:1642] Slash commands unchanged, skipping update
+I1115 00:22:16.531426    3189 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:22:16.531444    3189 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:22:20.461143    3220 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xb53324a9880ba034 ResponseID: aSX5aoaeGJ2-uMYPtZ6GgAE
+I1115 00:22:41.383622    3610 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x4957c5ca72befb20 ResponseID: fiX5atz0Ld_U0_gPwdbJ0AI
+I1115 00:22:41.465797    3470 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:22:41.465825    3470 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:22:45.658612    3710 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x7dacb9ad5a2d116c ResponseID: giX5atjXJt-pxdIP8u2I4AU
+I1115 00:22:54.253802    3856 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xf634a2bf2f6950b3 ResponseID: iyX5auvVOuGg5NoPgKS6iQ0
+I1115 00:22:57.325727    3969 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x30383ce00e080a4d ResponseID: jiX5auGUPOuzytMPxtDVKA
+I1115 00:23:00.573174    4067 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x970664e120c5f2ea ResponseID: kiX5aqOUB5m7wbUPyPyX6QQ
+I1115 00:23:02.558575    4167 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:23:02.558654    4167 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:23:08.592176    4206 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x68fbcd3dac8cf06e ResponseID: lyX5apnxI7quwbUPx6_ZqQ0
+I1115 00:23:08.647446     933 tool_confirmation_manager.go:185] auto mode: auto-approving file write "Edit" at step 46
+I1115 00:23:08.647492    4307 server.go:2738] Tool confirmation for conversation 1297895f-b2ba-4378-a792-01d59c208d4a step 46 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1115 00:23:11.186051    4342 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x80eaa9286e04bece ResponseID: nSX5atWqHu2twbUP6PqP-Qs
+I1115 00:23:11.293416    4428 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:23:11.293556    4428 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:23:15.737110    4459 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x57149d1371a622cb ResponseID: oCX5avzxJqS9wbUPko6WmAs
+I1115 00:23:21.412444     933 tool_confirmation_manager.go:185] auto mode: auto-approving file write "Edit" at step 50
+I1115 00:23:21.412490    4555 server.go:2738] Tool confirmation for conversation 1297895f-b2ba-4378-a792-01d59c208d4a step 50 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1115 00:23:26.220534    4638 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xbf0985c4f0035bc0 ResponseID: qiX5arS9E-vYytMPofi-GA
+I1115 00:23:26.277295     933 tool_confirmation_manager.go:185] auto mode: auto-approving file write "Edit" at step 52
+I1115 00:23:26.277358    4711 server.go:2738] Tool confirmation for conversation 1297895f-b2ba-4378-a792-01d59c208d4a step 52 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1115 00:23:30.196489    4778 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xf2657aceea794849 ResponseID: ryX5as3-CvyxytMP74ylqAM
+I1115 00:23:30.206898     933 tool_confirmation_manager.go:185] auto mode: auto-approving file write "Edit" at step 54
+I1115 00:23:30.206960    4812 server.go:2738] Tool confirmation for conversation 1297895f-b2ba-4378-a792-01d59c208d4a step 54 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1115 00:23:32.961417    4879 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xd561217a1dd3c5e7 ResponseID: syX5aoJ8xavBtQ-X0PPYAQ
+I1115 00:23:32.972512    4937 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:23:32.972530    4937 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:23:37.569317    4955 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xc90e2216c9665d0 ResponseID: tiX5auzUA8CfiLMP2pLH8Qo
+I1115 00:23:37.889669    5059 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:23:37.889699    5059 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:23:40.641388    5095 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1449a0911964545e ResponseID: uiX5atmtNs-LytMP2vuBsQM
+I1115 00:23:40.669723    5152 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:23:40.669748    5152 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:23:46.094874    5179 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xd1585c3ac1171939 ResponseID: vSX5apOYMsmho_UPy6HsqA8
+I1115 00:23:51.104538     215 quota_manager.go:45] doRefreshQuota: starting reload (force=false)
+I1115 00:24:29.248735    5245 manager.go:1122] Full redraw completed (RerenderAll) for conversation 1297895f-b2ba-4378-a792-01d59c208d4a (epoch 1, items 7) in 6ms
+I1115 00:24:42.967008    5473 manager.go:1122] Full redraw completed (RerenderAll) for conversation 1297895f-b2ba-4378-a792-01d59c208d4a (epoch 1, items 7) in 4ms
+I1115 00:25:04.403743    5530 manager.go:1122] Full redraw completed (RerenderAll) for conversation 1297895f-b2ba-4378-a792-01d59c208d4a (epoch 1, items 7) in 4ms
+I1115 00:25:11.051143    5589 input_loop.go:104] HandleUserInput called with text: "exit"
+I1115 00:25:11.051393    5578 conversation_manager.go:862] Forwarding user message to conversation 1297895f-b2ba-4378-a792-01d59c208d4a (items=1, media=0)
+I1115 00:25:11.051414    5578 server.go:1826] Sending user message to conversation 1297895f-b2ba-4378-a792-01d59c208d4a (items=1, media=0)
+I1115 00:25:11.053327    5578 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:1297895f-b2ba-4378-a792-01d59c208d4a cascade_send_latency_ms:0 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:0 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:1 trajectory_id:23d87f51-643e-45a1-be13-779beea0faf0]
+I1115 00:25:11.063518    5579 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_auto policy_guardian sonar_skip_tags] (detected surface: "")
+I1115 00:25:11.063547    5579 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_auto policy_guardian sonar_skip_tags] (detected surface: "")
+I1115 00:25:12.692015    5869 conversation_manager.go:1880] Cancelling in-progress response for conversation 1297895f-b2ba-4378-a792-01d59c208d4a
+I1115 00:25:12.692046    5869 server.go:2504] Cancelling conversation 1297895f-b2ba-4378-a792-01d59c208d4a (killBackgroundTasks=false)
+I1115 00:25:12.692116    5869 server.go:1260] Starting conversation update stream for 1297895f-b2ba-4378-a792-01d59c208d4a
+I1115 00:25:12.692043     934 server.go:1323] Stream goroutine exited for 1297895f-b2ba-4378-a792-01d59c208d4a, sending completion signal
+I1115 00:26:12.249085    5986 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xab1b27bc15a8d781
+I1115 00:26:12.249157    5987 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x3b1dfb113121a770
+I1115 00:26:24.232994    6009 search_ripgrep.go:132] extracted embedded ripgrep to /home/gvao/.cache/antigravity/bin/rg_embedded-327d660f69add999 (7980872 bytes)
+I1115 00:26:24.233025    6009 search_ripgrep.go:475] ripgrep resolved to /home/gvao/.cache/antigravity/bin/rg_embedded-327d660f69add999 (embedded copy)
+I1115 00:26:24.233039    6009 path_ripgrep.go:146] Executing ripgrep (/home/gvao/.cache/antigravity/bin/rg_embedded-327d660f69add999) to list files for query "" in /home/gvao/.dotfiles
+I1115 00:26:24.233487    6009 path_ripgrep.go:167] ripgrep /home/gvao/.cache/antigravity/bin/rg_embedded-327d660f69add999 failed to start: fork/exec /home/gvao/.cache/antigravity/bin/rg_embedded-327d660f69add999: no such file or directory
+I1115 00:26:24.233524    6009 path_ripgrep.go:102] ripgrep at /home/gvao/.cache/antigravity/bin/rg_embedded-327d660f69add999 could not be executed (failed to start ripgrep /home/gvao/.cache/antigravity/bin/rg_embedded-327d660f69add999: fork/exec /home/gvao/.cache/antigravity/bin/rg_embedded-327d660f69add999: no such file or directory: ripgrep: binary could not be executed), falling back to in-process walk
+I1115 00:26:28.483408    6031 input_loop.go:104] HandleUserInput called with text: "Pode atualizar a documentaçao do @docs/"
+I1115 00:26:28.484240    6014 conversation_manager.go:862] Forwarding user message to conversation 1297895f-b2ba-4378-a792-01d59c208d4a (items=2, media=0)
+I1115 00:26:28.484267    6014 server.go:1826] Sending user message to conversation 1297895f-b2ba-4378-a792-01d59c208d4a (items=2, media=0)
+I1115 00:26:28.486014    6014 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:1297895f-b2ba-4378-a792-01d59c208d4a cascade_send_latency_ms:0 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:0 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:0 trajectory_id:23d87f51-643e-45a1-be13-779beea0faf0]
+I1115 00:26:28.497196    6015 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_auto policy_guardian sonar_skip_tags] (detected surface: "")
+I1115 00:26:28.497227    6015 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_auto policy_guardian sonar_skip_tags] (detected surface: "")
+I1115 00:26:31.649021    6342 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x4e3be503a3f9268f ResponseID: ZSb5aumeE7Ci5NoP44qf6AE
+I1115 00:26:31.716301    6409 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:26:31.716319    6409 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:26:35.134139    6431 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xce7bf2e1087f4efe ResponseID: aCb5ar-kK72vytMP3anXuAM
+I1115 00:26:35.161268    6510 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:26:35.161291    6510 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:26:39.127995    6535 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x2723d402bceb6a0f ResponseID: bCb5aum6DYSjo_UPqoL44AI
+I1115 00:26:43.429592    6612 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x7c98e70dd51db6da ResponseID: cCb5araZA_yxytMP74ylqAM
+I1115 00:26:48.958421    6745 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xef806dc45a264646 ResponseID: dSb5aqevK4Si5NoP2obXqQs
+I1115 00:26:48.983573    6850 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:26:48.983603    6850 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:26:52.646503    6884 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x998a557af5ab52d6 ResponseID: eib5av3gBNqr5NoPmvDLoQg
+I1115 00:26:56.638513    6962 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xf5fbc230f1818669 ResponseID: fSb5auruH6zI0_gPyJCV6As
+I1115 00:27:01.553829    7098 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x882d3a6f395590b4 ResponseID: gib5apGOKZCf5NoP_vOP4AE
+I1115 00:27:18.155814    5873 tool_confirmation_manager.go:185] auto mode: auto-approving file write "Edit" at step 79
+I1115 00:27:18.155868    7321 server.go:2738] Tool confirmation for conversation 1297895f-b2ba-4378-a792-01d59c208d4a step 79 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1115 00:27:21.215105    7459 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x5c9dbdf784f9f9d6 ResponseID: lib5aqmMO5-siLMPkou1iA0
+I1115 00:27:21.225713    7543 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:27:21.225734    7543 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:27:24.901487    7569 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x249c0b774f718a37 ResponseID: mib5auWjJuSo5NoP9_yLgAY
+I1115 00:27:24.969545    7651 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:27:24.969572    7651 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:27:27.973678    7671 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xa142ade4145a6401 ResponseID: nib5aurhCpuhxdIP1O-E-A8
+I1115 00:27:30.134060     215 quota_manager.go:45] doRefreshQuota: starting reload (force=false)
+I1115 00:30:22.156295    7511 input_loop.go:104] HandleUserInput called with text: "Eu tbm quero que quando abrir um terminal alacrity novo, abra uma sessão nova do tmux"
+I1115 00:30:22.156646    7513 conversation_manager.go:862] Forwarding user message to conversation 1297895f-b2ba-4378-a792-01d59c208d4a (items=1, media=0)
+I1115 00:30:22.156664    7513 server.go:1826] Sending user message to conversation 1297895f-b2ba-4378-a792-01d59c208d4a (items=1, media=0)
+I1115 00:30:22.158053    7513 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:1297895f-b2ba-4378-a792-01d59c208d4a cascade_send_latency_ms:0 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:0 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:0 trajectory_id:23d87f51-643e-45a1-be13-779beea0faf0]
+I1115 00:30:22.169247    7514 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_auto policy_guardian sonar_skip_tags] (detected surface: "")
+I1115 00:30:22.169275    7514 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_auto policy_guardian sonar_skip_tags] (detected surface: "")
+I1115 00:30:27.381823    8364 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xb5274321518dcb13 ResponseID: Tyf5auO3Cuij5NoPxO-XmA0
+I1115 00:30:30.175051    8505 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1048750a73a64159 ResponseID: VCf5aq6GGenQ0_gP6eXuoQo
+I1115 00:30:35.141847    8465 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x58d4a8f217fe6a0f ResponseID: Vyf5aqblDaWjytMP1rqlmAM
+I1115 00:30:37.536947    8730 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:30:37.537036    8730 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:30:43.055467    8148 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x9e0f4c56758f0dc4 ResponseID: Xif5avqWNOij5NoPxO-XmA0
+I1115 00:30:43.126013    8867 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:30:43.126057    8867 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:30:46.735316    8907 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x136bb3bb40f5231e ResponseID: ZCf5aqrzJZaquMYPtNqYiQI
+I1115 00:30:46.791118    8209 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:30:46.791155    8209 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:30:50.874587    8973 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x3048666bceab1d81 ResponseID: aCf5aqOHDe6f5NoP_4qb-QE
+I1115 00:30:54.434948    9130 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:30:54.434988    9130 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:30:59.330773    9153 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x8785cf2141cffd8b ResponseID: cCf5arWiFrDjytMP4fvosA4
+I1115 00:31:05.486270    9378 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:31:05.486296    9378 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:31:09.776126    9394 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xfc96b37002786aa9 ResponseID: eyf5av-IBJTc0_gP77DR8AU
+I1115 00:31:09.789295    9489 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:31:09.789389    9489 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:31:14.691155    9514 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x6121070b55709e07 ResponseID: fyf5aqHVD9eho_UPvcGb-AY
+I1115 00:31:14.704193    5873 tool_confirmation_manager.go:185] auto mode: auto-approving file write "Edit" at step 103
+I1115 00:31:14.704244    9292 server.go:2738] Tool confirmation for conversation 1297895f-b2ba-4378-a792-01d59c208d4a step 103 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1115 00:31:14.950040    9592 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x4c0d1698daae06ea
+I1115 00:31:15.202208    9582 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xe06e9054bafc524f
+I1115 00:31:18.377630    9675 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x69fb900843eb3b73 ResponseID: hCf5arTECYi9wbUP5q-TsQ8
+I1115 00:31:18.389206    9764 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:31:18.389232    9764 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:31:23.204378    9791 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1949472f0beea63 ResponseID: hyf5aqHLK7OBiLMPqIOfqQ0
+I1115 00:31:23.215238    9649 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:31:23.215268    9649 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:31:26.672133    9914 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x3f92feaac718d26b ResponseID: jCf5auSOH6qNytMP18GHoAM
+I1115 00:31:26.682548    9974 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:31:26.682565    9974 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:31:30.051242    9999 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xe4ea25c02da7160d ResponseID: kCf5atjTBPzUiLMPuuWV-Qw
+I1115 00:31:31.600651     215 quota_manager.go:45] doRefreshQuota: starting reload (force=false)
+I1115 00:31:59.359149   10226 input_loop.go:104] HandleUserInput called with text: "Mudou na documentação?"
+I1115 00:31:59.359522   10228 conversation_manager.go:862] Forwarding user message to conversation 1297895f-b2ba-4378-a792-01d59c208d4a (items=1, media=0)
+I1115 00:31:59.359537   10228 server.go:1826] Sending user message to conversation 1297895f-b2ba-4378-a792-01d59c208d4a (items=1, media=0)
+I1115 00:31:59.360766   10228 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:1297895f-b2ba-4378-a792-01d59c208d4a cascade_send_latency_ms:0 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:0 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:0 trajectory_id:23d87f51-643e-45a1-be13-779beea0faf0]
+I1115 00:31:59.374292   10229 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_auto policy_guardian sonar_skip_tags] (detected surface: "")
+I1115 00:31:59.374323   10229 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_auto policy_guardian sonar_skip_tags] (detected surface: "")
+I1115 00:32:03.844078   10498 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1b16bd47d3fdcaa4 ResponseID: sCf5aqTpKO2twbUP6PqP-Qs
+I1115 00:32:03.853894   10579 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:32:03.853917   10579 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:32:09.680733   10601 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x9e35b4a252617c58 ResponseID: tSf5aqLwD6S9wbUPjv2VmAs
+I1115 00:32:17.975643   10842 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x735c73f638badfae ResponseID: wCf5apHuDuijo_UP1IW26As
+I1115 00:32:22.276135   10929 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x14454287cce608de ResponseID: wyf5auOwFfaio_UPrJihgA8
+I1115 00:32:24.034275    5873 tool_confirmation_manager.go:185] auto mode: auto-approving file write "Edit" at step 119
+I1115 00:32:24.034320   11016 server.go:2738] Tool confirmation for conversation 1297895f-b2ba-4378-a792-01d59c208d4a step 119 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1115 00:32:28.727807   11067 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x18624acff7dcaa3a ResponseID: ySf5aonVFrWdo_UP-5vs8AE
+I1115 00:32:28.755277    5873 tool_confirmation_manager.go:185] auto mode: auto-approving file write "Edit" at step 121
+I1115 00:32:28.755360   10974 server.go:2738] Tool confirmation for conversation 1297895f-b2ba-4378-a792-01d59c208d4a step 121 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1115 00:32:31.799778   11178 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xf955d04bbe4e5401 ResponseID: zSf5ara4NevJ0_gPlu6_-Qw
+I1115 00:32:31.850291    5873 tool_confirmation_manager.go:185] auto mode: auto-approving file write "Edit" at step 123
+I1115 00:32:31.850336   11220 server.go:2738] Tool confirmation for conversation 1297895f-b2ba-4378-a792-01d59c208d4a step 123 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1115 00:32:35.322348   11273 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xbb015096b940df73 ResponseID: 0Sf5auHpAcvBxdIP8PDZsAw
+I1115 00:32:35.377455    5873 tool_confirmation_manager.go:185] auto mode: auto-approving file write "Edit" at step 125
+I1115 00:32:35.377491   11332 server.go:2738] Tool confirmation for conversation 1297895f-b2ba-4378-a792-01d59c208d4a step 125 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1115 00:32:38.865195   11362 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x60866f2dba3d5d41 ResponseID: 1Cf5arv2IprmytMPw5GIkA8
+I1115 00:32:38.877417   11479 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:32:38.877458   11479 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:32:42.149499   11504 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x3169f2e753eb957 ResponseID: 2Cf5asfoFMWG1sgPiJrA8AM
+I1115 00:32:44.252225     215 quota_manager.go:45] doRefreshQuota: starting reload (force=false)
+I1115 00:33:41.400249   11752 input_loop.go:104] HandleUserInput called with text: "Coloque uma regra no repositorio que a documentação sempre tem que ser atualizada caso tenha alguma alteração, pode se .gemini.md"
+I1115 00:33:41.400556   11754 conversation_manager.go:862] Forwarding user message to conversation 1297895f-b2ba-4378-a792-01d59c208d4a (items=1, media=0)
+I1115 00:33:41.400628   11754 server.go:1826] Sending user message to conversation 1297895f-b2ba-4378-a792-01d59c208d4a (items=1, media=0)
+I1115 00:33:41.402139   11754 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:1297895f-b2ba-4378-a792-01d59c208d4a cascade_send_latency_ms:0 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:0 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:0 trajectory_id:23d87f51-643e-45a1-be13-779beea0faf0]
+I1115 00:33:41.415339   11755 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_auto policy_guardian sonar_skip_tags] (detected surface: "")
+I1115 00:33:41.415370   11755 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_auto policy_guardian sonar_skip_tags] (detected surface: "")
+I1115 00:33:46.143460   12036 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xcf75cf9c9a3ab9c9 ResponseID: Fij5aq_NK8ao5NoP18XR-Qc
+I1115 00:33:46.160130   12136 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:33:46.160153   12136 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:33:49.378070   12110 manager.go:1122] Full redraw completed (RerenderAll) for conversation 1297895f-b2ba-4378-a792-01d59c208d4a (epoch 6, items 23) in 11ms
+I1115 00:33:50.444222   11985 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x827d35a72c568810 ResponseID: Gyj5arzsK8CfiLMP2pLH8Qo
+I1115 00:33:54.944273   12275 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xd5661c3b0a6e35d7 ResponseID: Hyj5ao2kLe_GiLMP3PX0qQY
+I1115 00:34:01.196488   12390 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x99a82a3a050c1818 ResponseID: JCj5asPuMu2FytMPjrSKwQY
+I1115 00:34:06.441998    5873 tool_confirmation_manager.go:185] auto mode: auto-approving file write "Edit" at step 137
+I1115 00:34:06.442039   12567 server.go:2738] Tool confirmation for conversation 1297895f-b2ba-4378-a792-01d59c208d4a step 137 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1115 00:34:09.799253   12591 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x2cff051ff6f3decf ResponseID: Lyj5asWoKrmiuMYPwM-awQ4
+I1115 00:34:09.813382   12574 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:34:09.813426   12574 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:34:13.177459   12729 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x2e27abd486dccc58 ResponseID: Myj5atXwHJrmytMPjpGIkA8
+I1115 00:34:13.189555   12805 trusted_escape.go:172] [trusted-cli-escape] escapable binaries=[]
+I1115 00:34:13.189572   12805 trusted_escape.go:174] [trusted-cli-escape] no escapable binaries; escape wiring skipped
+I1115 00:34:16.556567   12838 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x6b6a909ca35bf59 ResponseID: Nij5auH6J8jhytMPlPXwuQ4
+I1115 00:34:19.935929   12906 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x5c5497630f9ef1a0 ResponseID: OSj5avqvNefViLMPoaLQ4Q4
+I1115 00:34:21.704304     215 quota_manager.go:45] doRefreshQuota: starting reload (force=false)
+I1115 00:35:13.084842   13165 input_loop.go:104] HandleUserInput called with text: "exit"
+I1115 00:35:13.085284   13167 conversation_manager.go:862] Forwarding user message to conversation 1297895f-b2ba-4378-a792-01d59c208d4a (items=1, media=0)
+I1115 00:35:13.085303   13167 server.go:1826] Sending user message to conversation 1297895f-b2ba-4378-a792-01d59c208d4a (items=1, media=0)
+I1115 00:35:13.086735   13167 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:1297895f-b2ba-4378-a792-01d59c208d4a cascade_send_latency_ms:0 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:0 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:0 trajectory_id:23d87f51-643e-45a1-be13-779beea0faf0]
+I1115 00:35:13.118765   13168 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_auto policy_guardian sonar_skip_tags] (detected surface: "")
+I1115 00:35:13.118818   13168 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_auto policy_guardian sonar_skip_tags] (detected surface: "")
+I1115 00:35:15.424445   13465 conversation_manager.go:1880] Cancelling in-progress response for conversation 1297895f-b2ba-4378-a792-01d59c208d4a
+I1115 00:35:15.424523   13465 server.go:2504] Cancelling conversation 1297895f-b2ba-4378-a792-01d59c208d4a (killBackgroundTasks=false)
+I1115 00:35:15.424486    5890 server.go:1323] Stream goroutine exited for 1297895f-b2ba-4378-a792-01d59c208d4a, sending completion signal
+I1115 00:35:15.424670   13465 server.go:1260] Starting conversation update stream for 1297895f-b2ba-4378-a792-01d59c208d4a
+I1115 00:35:18.481450       1 common.go:558] CLI program exited, shutting down
+I1115 00:35:18.481992       1 manager.go:940] CLI store manager shutting down
+I1115 00:35:18.485110       1 conversation_manager.go:1001] Stopping conversation stream
+I1115 00:35:18.485242   13507 server.go:1323] Stream goroutine exited for 1297895f-b2ba-4378-a792-01d59c208d4a, sending completion signal
+I1115 00:35:18.504565   13245 server.go:4395] Language server shutting down
+I1115 00:35:18.504617   13245 server.go:4422] Waiting for migrations to complete to prevent partial migration state...
+E1115 00:35:18.514517      68 file_watcher.go:194] skipping empty or temp file: 

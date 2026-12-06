@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+/home/gvao/.dotfiles/nvim/.config/nvim/init.lua
+/home/gvao/.dotfiles/nvim/.config/nvim/lua/config/keymaps.lua
+/home/gvao/.dotfiles/nvim/.config/nvim/lua/config/options.lua
+/home/gvao/.dotfiles/nvim/.config/nvim/lua/config/lazy.lua
+/home/gvao/.dotfiles/nvim/.config/nvim/lua/plugins/completion.lua
+/home/gvao/.dotfiles/nvim/.config/nvim/lua/plugins/lsp.lua
+/home/gvao/.dotfiles/nvim/.config/nvim/lua/plugins/theme.lua

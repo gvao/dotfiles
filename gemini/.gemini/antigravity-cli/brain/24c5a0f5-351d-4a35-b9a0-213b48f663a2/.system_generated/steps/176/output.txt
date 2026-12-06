@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+Created symlink /home/gvao/.config/systemd/user/waybar.service → /dev/null.

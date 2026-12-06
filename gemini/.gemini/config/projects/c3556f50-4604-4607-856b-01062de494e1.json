@@ -1,0 +1,16 @@
+{
+  "id": "c3556f50-4604-4607-856b-01062de494e1",
+  "name": "projects",
+  "projectResources": {
+    "resources": [
+      {
+        "folderUri": "file:///home/gvao/Documentos/projects"
+      }
+    ]
+  },
+  "permissionGrants": {
+    "v2Migrated": true
+  },
+  "settings": {},
+  "isWorkspaceOnly": false
+}

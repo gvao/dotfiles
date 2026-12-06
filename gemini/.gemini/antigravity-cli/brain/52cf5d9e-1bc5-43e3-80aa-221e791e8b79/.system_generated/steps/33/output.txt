@@ -1,0 +1,396 @@
+Created At: 2026-11-18T22:03:21-03:00
+Completed At: 2026-11-18T22:03:23-03:00
+Command exited with code 0.
+
+Command output:
+commit b5b9f110f067a8bcc14ea9586807a00325701869 (HEAD -> master, origin/master, origin/HEAD)
+Author: Yuri Galvão <yuri.gvao@gmail.com>
+Date:   Tue Nov 3 10:37:03 2026 -0300
+
+    updated configs
+
+diff --git a/README.md b/README.md
+index bb9f8a6..03f2b7f 100644
+--- a/README.md
++++ b/README.md
+@@ -17,7 +17,7 @@ Cada diretório na raiz é um **módulo independente** que espelha a estrutura d
+ | `sway/` | Window manager Sway (Wayland) com Waybar, Mako e Wofi. | `~/.config/sway/`, `~/.config/waybar/`, `~/.config/mako/`, `~/.config/wofi/` |
+ | `tmux/` | Tmux com TPM, Catppuccin, vim-tmux-navigator e resurrect. | `~/.tmux.conf`, `~/.tmux/` |
+ | `zsh/` | Zsh com configuração modular (aliases, FZF, prompt, syntax highlighting). | `~/.zshrc`, `~/.zsh/` |
+-| `scripts/` | Scripts utilitários avulsos (ex: otimização de VRAM/swap). | `~/scripts/` |
++| `scripts/` | Scripts utilitários avulsos (otimização de VRAM/swap, isolamento de daemons Wayland). | `~/scripts/` |
+ 
+ ---
+ 
+@@ -127,10 +127,12 @@ stow zsh alacritty nvim tmux sway
+ │       ├── prompt.sh
+ │       └── syntax-highlighting.sh
+ ├── scripts/            # Utilitários
+-│   └── otimizar_vram_swap.sh
+-└── docs/               # Documentação
+-    ├── TMUX_CHEATSHEET.md
+-    └── SWAY_CHEATSHEET.md
++│   ├── otimizar_vram_swap.sh
++│   └── configurar_servicos_wayland.sh
++├── docs/               # Documentação
++│   ├── NVIM_CHEATSHEET.md
++│   ├── SWAY_CHEATSHEET.md
++│   └── TMUX_CHEATSHEET.md
+ ```
+ 
+ ---
+@@ -141,8 +143,9 @@ Guias de referência rápida com todos os atalhos e configurações documentados
+ 
+ | Documento | Descrição |
+ | :--- | :--- |
+-| [TMUX_CHEATSHEET.md](docs/TMUX_CHEATSHEET.md) | Atalhos, plugins, copy-mode, sessões e visual do Tmux. |
++| [NVIM_CHEATSHEET.md](docs/NVIM_CHEATSHEET.md) | Atalhos, LSP, autocompletar (blink.cmp), plugins e opções do Neovim. |
+ | [SWAY_CHEATSHEET.md](docs/SWAY_CHEATSHEET.md) | Keybindings, workspaces, Waybar, Wofi e daemons do Sway. |
++| [TMUX_CHEATSHEET.md](docs/TMUX_CHEATSHEET.md) | Atalhos, plugins, copy-mode, sessões e visual do Tmux. |
+ 
+ ---
+ 
+diff --git a/alacritty/.config/alacritty/alacritty.toml b/alacritty/.config/alacritty/alacritty.toml
+index 5404cac..b899d38 100644
+--- a/alacritty/.config/alacritty/alacritty.toml
++++ b/alacritty/.config/alacritty/alacritty.toml
+@@ -27,8 +27,8 @@ columns = 200
+ lines = 40
+ 
+ [window.padding]
+-x = 12
+-y = 12
++x = 8
++y = 0
+ 
+ # ------------------------------------------------------------------------------
+ # Tipografia & Legibilidade
+@@ -116,6 +116,6 @@ bindings = [
+ # Inicialização Automática do Tmux (Opcional)
+ # Quando quiser iniciar o Alacritty já anexado a uma sessão do tmux, basta descomentar:
+ # ------------------------------------------------------------------------------
+-# [shell]
+-# program = "/usr/bin/tmux"
+-# args = ["new-session", "-A", "-s", "main"]
++[shell]
++program = "/usr/bin/tmux"
++args = ["new-session", "-A", "-s", "main"]
+diff --git a/docs/NVIM_CHEATSHEET.md b/docs/NVIM_CHEATSHEET.md
+new file mode 100644
+index 0000000..6c977ef
+--- /dev/null
++++ b/docs/NVIM_CHEATSHEET.md
+@@ -0,0 +1,205 @@
++# Neovim Cheatsheet & Guia de Produtividade
++
++> Documentação e referência rápida baseada nas configurações portáteis dos seus dotfiles em [`nvim/.config/nvim/`](file:///home/gvao/.dotfiles/nvim/.config/nvim/).
++
++---
++
++## 1. Destaques da Configuração & Visual
++
++* **Tema**: Catppuccin Mocha com True Color (`termguicolors`).
++* **Fonte de Ícones**: Nerd Fonts (`mono` variant) integrada ao autocompletar.
++* **Números de Linha**: Híbrido — **absoluto** na linha do cursor, **relativo** nas demais.
++* **Cursor**: Linha atual destacada (`cursorline`) com coluna de sinais sempre visível (`signcolumn=yes`).
++* **Scroll Confortável**: 8 linhas de margem vertical e horizontal (`scrolloff`, `sidescrolloff`).
++* **Sem Quebra de Linha**: `wrap = false` — linhas longas rolam horizontalmente.
++* **Clipboard do Sistema**: Integrado via `unnamedplus` — copiar/colar compartilha com o OS.
++* **Splits**: Novos splits abrem à **direita** e **abaixo** (comportamento natural).
++* **Gerenciador de Plugins**: [Lazy.nvim](https://github.com/folke/lazy.nvim) com bootstrap automático.
++* **Portabilidade**: Ao clonar os dotfiles num computador novo, o Lazy.nvim se instala sozinho na primeira execução. Servidores LSP só ativam se o binário existir no PATH — sem erros em máquinas sem tooling.
++* **Performance**: Plugins nativos desnecessários desabilitados (`gzip`, `tarPlugin`, `tohtml`, `tutor`, `zipPlugin`).
++
++---
++
++## 2. Tecla Leader
++
++> **Leader:** `Espaço` *(pressione `Espaço` e em seguida a tecla do comando)*
++
++---
++
++## 3. Atalhos Gerais
++
++| Atalho | Modo | Ação |
++| :--- | :--- | :--- |
++| `Espaço + w` | Normal | **Salvar** o arquivo (`:w`). |
++| `Espaço + q` | Normal | **Fechar** o buffer/janela (`:q`). |
++| `Esc` | Normal | **Limpar** o destaque da busca (`nohlsearch`). |
++
++---
++
++## 4. Navegação entre Splits
++
++| Atalho | Ação |
++| :--- | :--- |
++| `Ctrl + h` | Foca o split da **esquerda**. |
++| `Ctrl + j` | Foca o split de **baixo**. |
++| `Ctrl + k` | Foca o split de **cima**. |
++| `Ctrl + l` | Foca o split da **direita**. |
++
++---
++
++## 5. Mover Linhas no Modo Visual
++
++| Atalho | Modo | Ação |
++| :--- | :--- | :--- |
++| `J` | Visual | Move a seleção **uma linha para baixo** (reindenta automaticamente). |
++| `K` | Visual | Move a seleção **uma linha para cima** (reindenta automaticamente). |
++
++> Selecione linhas com `V` (visual line), depois use `J` / `K` para reorganizar.
++
++---
++
++## 6. Busca de Texto
++
++| Atalho | Ação |
++| :--- | :--- |
++| `/texto` | Busca **à frente** no arquivo. |
++| `?texto` | Busca **para trás** no arquivo. |
++| `n` | Próxima ocorrência. |
++| `N` | Ocorrência anterior. |
++| `*` | Busca a palavra sob o cursor (à frente). |
++| `#` | Busca a palavra sob o cursor (para trás). |
++
++> A busca ignora maiúsculas/minúsculas (`ignorecase`), exceto quando você digita uma letra maiúscula (`smartcase`). O destaque das ocorrências (`hlsearch`) é limpo com `Esc`.
++
++---
++
++## 7. Autocompletar (blink.cmp)
++
++> Plugin: [`saghen/blink.cmp`](https://github.com/saghen/blink.cmp) · Configuração em [`completion.lua`](file:///home/gvao/.dotfiles/nvim/.config/nvim/lua/plugins/completion.lua).
++
++O autocompletar é alimentado por 4 fontes, em ordem de prioridade:
++
++1. **LSP** — sugestões inteligentes do servidor de linguagem.
++2. **Path** — caminhos de arquivos e diretórios.
++3. **Snippets** — trechos de código expandíveis.
++4. **Buffer** — palavras do arquivo atual.
++
++### Atalhos do Autocompletar
++
++| Atalho | Ação |
++| :--- | :--- |
++| `Ctrl + Espaço` | **Abre** o menu / alterna exibição da documentação. |
++| `Tab` | Seleciona o **próximo** item da lista. |
++| `Shift + Tab` | Seleciona o item **anterior** da lista. |
++| `Enter` | **Aceita** a sugestão selecionada. |
++
++---
++
++## 8. LSP (Language Server Protocol)
++
++> Plugin: [`neovim/nvim-lspconfig`](https://github.com/neovim/nvim-lspconfig) · Configuração em [`lsp.lua`](file:///home/gvao/.dotfiles/nvim/.config/nvim/lua/plugins/lsp.lua).
++
++### Servidores Configurados
++
++| Servidor | Linguagem | Binário Necessário |
++| :--- | :--- | :--- |
++| `lua_ls` | Lua | `lua-language-server` |
++| `ts_ls` | TypeScript / JavaScript | `typescript-language-server` |
++| `jsonls` | JSON | `vscode-json-language-server` |
++| `yamlls` | YAML | `yaml-language-server` |
++| `dockerls` | Dockerfile | `docker-langserver` |
++| `bashls` | Bash / Shell | `bash-language-server` |
++| `gopls` | Go | `gopls` |
++
++> Cada servidor só é ativado se o binário correspondente existir no `$PATH`. Em máquinas sem o tooling instalado, nenhum erro é gerado — o LSP simplesmente não carrega.
++
++### Atalhos do LSP (ativos apenas com servidor conectado)
++
++| Atalho | Ação |
++| :--- | :--- |
++| `gd` | Ir para a **definição** do símbolo. |
++| `gD` | Ir para a **declaração** do símbolo. |
++| `gi` | Ir para a **implementação**. |
++| `K` | Exibir **documentação** (hover) do símbolo sob o cursor. |
++| `Espaço + rn` | **Renomear** o símbolo em todo o projeto. |
++| `Espaço + ca` | Exibir **ações de código** disponíveis (quick fixes, refactors). |
++| `Espaço + d` | Ver **detalhes do diagnóstico** (erro/warning) em float. |
++| `[d` | Ir para o **diagnóstico anterior**. |
++| `]d` | Ir para o **próximo diagnóstico**. |
++
++### Diagnósticos Visuais
++
++| Recurso | Estado |
++| :--- | :--- |
++| Texto virtual inline | ✅ Ativo |
++| Ícones na coluna de sinais | ✅ Ativo |
++| Sublinhado no código | ✅ Ativo |
++| Atualização durante digitação | ❌ Desativado (só ao sair do insert mode) |
++| Ordenação por severidade | ✅ Ativo |
++
++---
++
++## 9. Indentação & Formatação
++
++| Opção | Valor | Descrição |
++| :--- | :--- | :--- |
++| `tabstop` | `2` | Largura visual de um tab. |
++| `shiftwidth` | `2` | Espaços usados em cada nível de indentação. |
++| `softtabstop` | `2` | Espaços inseridos ao pressionar Tab. |
++| `expandtab` | `true` | Converte tabs em espaços. |
++| `smartindent` | `true` | Indentação automática inteligente baseada na sintaxe. |
++
++---
++
++## 10. Plugins Instalados (Lazy.nvim)
++
++| Plugin | Descrição |
++| :--- | :--- |
++| [`folke/lazy.nvim`](https://github.com/folke/lazy.nvim) | Gerenciador de plugins moderno com lazy-loading. |
++| [`catppuccin/nvim`](https://github.com/catppuccin/nvim) | Tema Catppuccin Mocha (prioridade máxima de carregamento). |
++| [`saghen/blink.cmp`](https://github.com/saghen/blink.cmp) | Engine de autocompletar rápido com múltiplas fontes. |
++| [`neovim/nvim-lspconfig`](https://github.com/neovim/nvim-lspconfig) | Configuração facilitada de servidores LSP. |
++
++### Comandos de Gestão do Lazy.nvim
++
++| Comando | Ação |
++| :--- | :--- |
++| `:Lazy` | Abre o painel interativo do Lazy.nvim. |
++| `:Lazy install` | Instala plugins declarados que estão faltando. |
++| `:Lazy update` | Atualiza todos os plugins para a versão mais recente. |
++| `:Lazy sync` | Instala, atualiza e remove plugins de uma vez. |
++| `:Lazy clean` | Remove plugins que foram excluídos da configuração. |
++| `:Lazy profile` | Exibe tempos de carregamento de cada plugin. |
++
++---
++
++## 11. Estrutura dos Arquivos
++
++```
++nvim/.config/nvim/
++├── init.lua                  # Ponto de entrada — carrega options, keymaps e lazy
++├── lua/
++│   ├── config/
++│   │   ├── options.lua       # Opções gerais (números, indentação, visual, clipboard)
++│   │   ├── keymaps.lua       # Atalhos customizados (leader, splits, mover linhas)
++│   │   └── lazy.lua          # Bootstrap e inicialização do Lazy.nvim
++│   └── plugins/
++│       ├── theme.lua         # Catppuccin Mocha
++│       ├── completion.lua    # blink.cmp (autocompletar)
++│       └── lsp.lua           # nvim-lspconfig + servidores LSP
++└── lazy-lock.json            # Lockfile de versões dos plugins (gerado automaticamente)
++```
++
++---
++
++## 12. Opções de Performance
++
++Plugins nativos do Neovim desabilitados para reduzir tempo de startup:
++
++| Plugin Desabilitado | Motivo |
++| :--- | :--- |
++| `gzip` | Edição de arquivos `.gz` — raramente usado. |
++| `tarPlugin` | Edição de arquivos `.tar` — raramente usado. |
++| `tohtml` | Conversão de buffer para HTML — desnecessário. |
++| `tutor` | Tutorial interativo — já não precisa mais. |
++| `zipPlugin` | Edição de arquivos `.zip` — raramente usado. |
+diff --git a/docs/SWAY_CHEATSHEET.md b/docs/SWAY_CHEATSHEET.md
+index 328924d..7242ba4 100644
+--- a/docs/SWAY_CHEATSHEET.md
++++ b/docs/SWAY_CHEATSHEET.md
+@@ -190,3 +190,15 @@ Programas que iniciam automaticamente com o Sway:
+ | [`waybar/style.css`](file:///home/gvao/.dotfiles/sway/.config/waybar/style.css) | Tema visual da Waybar (cores, fontes, bordas). |
+ | [`mako/config`](file:///home/gvao/.dotfiles/sway/.config/mako/config) | Configuração do daemon de notificações Mako. |
+ | [`wofi/style.css`](file:///home/gvao/.dotfiles/sway/.config/wofi/style.css) | Tema visual do launcher Wofi. |
++| [`scripts/configurar_servicos_wayland.sh`](file:///home/gvao/.dotfiles/scripts/configurar_servicos_wayland.sh) | Script para mascarar autostart do Waybar/Mako fora do Sway. |
++
++---
++
++## 14. Dica: Convivência com COSMIC Desktop / GNOME
++
++Se você alterna entre o Sway e outros ambientes Wayland como o **COSMIC Desktop**, o systemd pode tentar carregar o Waybar no boot desses outros ambientes. Para evitar que o Waybar e o Mako transbordem para o COSMIC, basta executar:
++
++```bash
++bash ~/.dotfiles/scripts/configurar_servicos_wayland.sh
++```
++*(Para reverter caso necessário: `bash ~/.dotfiles/scripts/configurar_servicos_wayland.sh --reverter`)*
+diff --git a/scripts/configurar_servicos_wayland.sh b/scripts/configurar_servicos_wayland.sh
+new file mode 100755
+index 0000000..dd7f43d
+--- /dev/null
++++ b/scripts/configurar_servicos_wayland.sh
+@@ -0,0 +1,48 @@
++#!/usr/bin/env bash
++set -euo pipefail
++
++# ==============================================================================
++# Script: configurar_servicos_wayland.sh
++# Objetivo: Evitar que Waybar e Mako iniciem automaticamente no boot/login de
++#           outros ambientes Wayland (como COSMIC ou GNOME).
++#           No Sway, o Waybar continua iniciando diretamente via 'swaybar_command'.
++# ==============================================================================
++
++# Não executar como root (systemctl --user deve ser rodado pelo seu usuário normal)
++if [ "${EUID}" -eq 0 ]; then
++  echo "❌ Erro: Não execute este script com sudo. Execute como seu usuário normal:"
++  echo "   bash $0"
++  exit 1
++fi
++
++echo "=========================================================="
++echo " Configuração de Serviços Wayland (Sway vs COSMIC/Outros) "
++echo "=========================================================="
++
++if [ "${1:-}" = "--reverter" ] || [ "${1:-}" = "--unmask" ]; then
++  echo "🔄 Revertendo máscaras do systemd..."
++  systemctl --user unmask waybar.service 2>/dev/null || true
++  systemctl --user unmask mako.service 2>/dev/null || true
++  echo "✅ Serviços desmascarados com sucesso."
++  exit 0
++fi
++
++echo "1. Mascarando serviços no systemd --user para evitar autostart indesejado..."
++systemctl --user mask waybar.service
++systemctl --user mask mako.service
++
++echo "2. Parando instâncias ativas do Waybar e Mako gerenciadas pelo systemd..."
++systemctl --user stop waybar.service 2>/dev/null || true
++systemctl --user stop mako.service 2>/dev/null || true
++
++# Caso haja processos órfãos soltos
++if pgrep -x waybar >/dev/null 2>&1; then
++  echo "3. Finalizando processo waybar órfão..."
++  killall -q waybar || true
++fi
++
++echo ""
++echo "✅ Pronto!"
++echo "   - Waybar e Mako não irão mais autoiniciar no COSMIC/GNOME."
++echo "   - No Sway, o Waybar continuará abrindo normalmente via swaybar_command."
++echo "   - Para desfazer no futuro, execute: bash $0 --reverter"
+diff --git a/sway/.config/sway/config b/sway/.config/sway/config
+index a2fc456..5ee7d9f 100644
+--- a/sway/.config/sway/config
++++ b/sway/.config/sway/config
+@@ -118,8 +118,8 @@ bindsym $mod+Shift+0 move container to workspace number $ws10
+ # ===============================
+ #        SAIR / RELOAD
+ # ===============================
+-bindsym $mod+Shift+q exec swaynag -t warning -m 'Deseja realmente sair do Sway?' -B 'Sim, sair' 'swaymsg exit'
+-bindsym $mod+Shift+Escape exec swaymsg exit
++bindsym $mod+Shift+q exec swaynag -t warning -m 'Deseja realmente sair do Sway?' -B 'Sim, sair' 'killall -q waybar mako; swaymsg exit'
++bindsym $mod+Shift+Escape exec killall -q waybar mako; swaymsg exit
+ bindsym $mod+Shift+r reload
+ bindsym $mod+Shift+c reload
+ 
+diff --git a/tmux/.tmux.conf b/tmux/.tmux.conf
+index cf224c0..72856f4 100644
+--- a/tmux/.tmux.conf
++++ b/tmux/.tmux.conf
+@@ -105,8 +105,12 @@ if "test ! -d ~/.tmux/plugins/tpm" \
+ run '~/.tmux/plugins/tpm/tpm'
+ 
+ # Configuração da barra de status (após o carregamento dos módulos do Catppuccin)
+-set -g status-left ""
++set -g status-left " "
+ set -g status-left-length 100
+ set -g status-right-length 100
+-set -g status-right "#{E:@catppuccin_status_directory}"
++set -g status-right " #{E:@catppuccin_status_directory}"
+ set -ag status-right "#{E:@catppuccin_status_session}"
++
++# Padding vertical (linha em branco de respiro abaixo da barra de status)
++set -g status 2
++set -g status-format[1] ''

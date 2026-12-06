@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+    PID    PPID CMD
+   6857    1646 /usr/bin/waybar

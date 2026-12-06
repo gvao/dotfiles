@@ -1,0 +1,409 @@
+I1118 21:52:25.300039      35 server.go:2543] Starting language server process with pid 66615
+I1118 21:52:25.308088      35 workflow_python.go:21] run_workflow Python: interpreter "", embedded true
+I1118 21:52:25.310974      35 server.go:2602] Language server version: 1.5.9
+I1118 21:52:25.311019      35 server.go:1269] Language server will attempt to listen on host localhost
+I1118 21:52:25.318542      35 server.go:1284] Language server listening on random port at 42091 for HTTPS (gRPC)
+I1118 21:52:25.318686      35 server.go:1292] Language server listening on random port at 33095 for HTTP
+W1118 21:52:25.353235      45 cache.go:157] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+W1118 21:52:25.365652      45 cache.go:157] Cache(userInfo): Singleflight refresh failed: failed to get load code assist response: error getting token source: You are not logged into Antigravity.
+I1118 21:52:25.366215      69 model_configs.go:209] Auth mode is unspecified, skipping fetchAvailableModels and returning empty response
+W1118 21:52:25.372530      24 cache.go:157] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1118 21:52:25.372573      24 errorreport.go:307] error getting token source: You are not logged into Antigravity.
+E1118 21:52:25.378620      69 errorreport.go:307] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1118 21:52:25.444742      56 store_client.go:714] summary store: starting background reconciliation (trigger=startup)
+W1118 21:52:25.451696      92 cache.go:157] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1118 21:52:25.451976      92 errorreport.go:307] error getting token source: You are not logged into Antigravity.
+I1118 21:52:25.454867      35 auth_store.go:199] Using file-based secret storage at /home/gvao/.config/antigravity/plugin-secrets.json
+I1118 21:52:25.454907      35 auth_store.go:199] Using file-based secret storage at /home/gvao/.config/antigravity/plugin-secrets.json
+I1118 21:52:25.455182      56 store_client.go:764] summary store: reconciliation complete, synced 2 records
+W1118 21:52:25.462631      35 defaults.go:717] failed to get cs path: cs path /usr/bin/cs invalid
+I1118 21:52:25.462701      35 manager.go:140] Creating trajectory store manager with proto store and SQLite store
+I1118 21:52:25.485211     137 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1118 21:52:25.485465     137 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1118 21:52:25.485476     137 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1118 21:52:25.485611     137 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1118 21:52:25.485619     137 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1118 21:52:25.485713     137 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1118 21:52:25.485725     137 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1118 21:52:25.485729     137 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1118 21:52:25.486897     137 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1118 21:52:25.486920     137 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1118 21:52:25.663139      35 server.go:3949] initialized server successfully in 355.952713ms
+I1118 21:52:25.664608     107 server.go:4693] Auth succeeded, refreshing features and managers
+W1118 21:52:25.664895      27 cache.go:157] Cache(loadCodeAssistResponse): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1118 21:52:25.664931      27 errorreport.go:307] error getting token source: You are not logged into Antigravity.
+E1118 21:52:25.665181     107 errorreport.go:307] Failed to poll ListExperiments: error getting token source: You are not logged into Antigravity.
+I1118 21:52:25.665282     107 server.go:4712] State refresh took 0ms
+I1118 21:52:25.665295     107 server.go:4727] [RemoteControl] Subscription callback triggered.
+I1118 21:52:25.665571     107 server.go:4730] [RemoteControl] RemoteControlEnabled value: false
+I1118 21:52:25.665600     107 server.go:5828] [RemoteControl] Session toggle is off, staying disconnected
+I1118 21:52:25.665604     107 server.go:5511] [RemoteControl] Resolved proxyServerURL: ""
+I1118 21:52:25.665955     151 manager.go:98] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] is enabled
+I1118 21:52:25.666208     151 manager.go:107] Migration [MIGRATION_ID_SANITY_CHECK_PROJECT_URIS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1118 21:52:25.666225     151 manager.go:98] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] is enabled
+I1118 21:52:25.666341     151 manager.go:107] Migration [MIGRATION_ID_PLUGIN_ENABLEMENT] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1118 21:52:25.666348     151 manager.go:98] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] is enabled
+I1118 21:52:25.666432     151 manager.go:107] Migration [MIGRATION_ID_BUILTIN_SIDECARS_TO_PLUGINS] already has status MIGRATION_STATUS_COMPLETED, skipping
+I1118 21:52:25.666460     151 manager.go:95] Migration [MIGRATION_ID_LIN_BUILTIN_TO_MARKETPLACE] is disabled, skipping entirely
+I1118 21:52:25.666466     151 manager.go:95] Migration [MIGRATION_ID_ADOPT_BWG_INSTALLS] is disabled, skipping entirely
+I1118 21:52:25.666484     151 manager.go:95] Migration [MIGRATION_ID_GDRIVE_BUILTIN_PLUGIN] is disabled, skipping entirely
+I1118 21:52:25.666490     151 manager.go:95] Migration [MIGRATION_ID_SPLIT_SCIENCE_PLUGIN] is disabled, skipping entirely
+I1118 21:52:25.667163     107 profiler.go:231] Continuous pprof profiling is disabled.
+I1118 21:52:25.672926      33 reconcile_summaries.go:94] [Summaries] reconcile checked 2 conversations, restored 0, cached 2, skipped 0, dropped 0, cancelled false in 7ms (resident: 0 -> 0)
+I1118 21:52:25.684159       1 auto_updater.go:334] Spawned background update process with PID 66637
+I1118 21:52:25.692956       1 common.go:191] Launching CLI mode
+E1118 21:52:25.692990       1 launchsteps.go:95] Failed to resolve GeminiDir ".gemini": .gemini must be an absolute path: path is not absolute, falling back to default
+I1118 21:52:25.693023       1 common.go:212] CLI app data directory: /home/gvao/.gemini/antigravity-cli
+W1118 21:52:25.694372      26 cache.go:157] Cache(peopleInfo): Singleflight refresh failed: error getting token source: You are not logged into Antigravity.
+E1118 21:52:25.694428      26 errorreport.go:307] error getting token source: You are not logged into Antigravity.
+W1118 21:52:25.694519      26 rpcs_plugin_auth.go:109] Not reloading plugin MCP servers: cannot get the signed-in user: error getting token source: You are not logged into Antigravity.
+I1118 21:52:25.693049       1 server.go:313] Creating CLI server backend: product=antigravity workspaceDirs=[/home/gvao/.dotfiles] appDataDir=/home/gvao/.gemini/antigravity-cli languageServer=true codeAssist=true
+I1118 21:52:25.700127       1 auth_provider.go:813] [AuthProvider] SetEnableBusinessLogin called with enable: true
+I1118 21:52:25.709987       1 server.go:2267] Backend project ID updated dynamically to: default-cli-project
+I1118 21:52:25.712246       1 manager.go:555] Initializing CLI store manager for workspace /home/gvao/.dotfiles
+I1118 21:52:25.725514     182 server.go:3120] ListConversations: cache miss for 1 conversations, loading 1 in parallel, deferring 0
+I1118 21:52:25.742836       1 cli_setting_manager.go:164] applyUserSettings: no shared config permissions from /home/gvao/.gemini/config/config.json
+I1118 21:52:25.745261       1 cli_setting_manager.go:98] CLI settings initialized: permissions=&{Allow:[command(ls) command(which) command(cat)] Deny:[] Ask:[]}, toolPermission=request-review
+I1118 21:52:25.807255       1 hooks_manager.go:54] loaded 0 named hooks from 0 hooks.json file(s)
+I1118 21:52:25.807347       1 manager.go:729] CLI store manager initialized successfully
+I1118 21:52:25.807364       1 common.go:346] CLI store manager created successfully
+I1118 21:52:25.807376       1 cli_setting_manager.go:228] ApplyProjectPermissionGrants: no grants for project "CLI Project", cleared project permissions
+I1118 21:52:25.807377     190 quota_manager.go:36] doRefreshQuota: skipped (not logged in)
+I1118 21:52:25.866314     182 server.go:3141] ListConversations returning 3 summaries
+I1118 21:52:25.963749       1 terminal_info_manager.go:354] Terminal detection: TERM="tmux-256color" altScreen=true ssh=false osc8=false osc52=true appleTerminalSSH=false
+I1118 21:52:25.963807       1 common.go:549] Starting CLI program
+CLI ready for user input
+I1118 21:52:25.975127     277 manager.go:1677] Reloading system slash commands and skills
+I1118 21:52:25.975220     277 manager.go:1633] Reloading system slash commands
+I1118 21:52:25.975258     277 manager.go:1642] Slash commands unchanged, skipping update
+I1118 21:52:25.975361     238 gemini_extensions.go:29] Detecting Gemini extensions in /home/gvao/.gemini/extensions
+I1118 21:52:25.975416     238 gemini_extensions.go:50] No extensions found
+I1118 21:52:25.975716     276 hooks_manager.go:54] loaded 0 named hooks from 0 hooks.json file(s)
+I1118 21:52:25.975702       1 analytics.go:249] CLI startup completed (took 691.662848ms, phases [main_entered=6ms ls_start=9ms ls_ready=379ms launch_cli=408ms backend_created=419ms project_resolved=425ms manager_created=523ms program_run=679ms tui_init_start=685ms tui_init_done=688ms])
+I1118 21:52:26.029632     153 manager.go:1122] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 4ms
+I1118 21:52:26.047851      11 keyring.go:64] keyringAuth: loaded token, expiry=2026-11-15 01:13:50.411938733 -0300 -03 expired=true
+I1118 21:52:26.323361      11 browser.go:265] token refreshed, new expiry=2026-11-18 22:52:25.32334523 -0300 -03 m=+3602.941768931
+I1118 21:52:26.341695      10 auth.go:157] ChainedAuth: authenticated via keyring (effective: keyring)
+I1118 21:52:26.341735      10 server_oauth.go:221] applyAuthResult: email=yuri.gvao@gmail.com, authMethod=consumer, quotaProject=
+I1118 21:52:26.341744      10 server_oauth.go:226] OAuth: authenticated successfully as yuri.gvao@gmail.com
+I1118 21:52:26.341748      10 server_oauth.go:235] b.codeAssistClient.AuthProvider (0x1b2a4d8d6b40) is same as b.cliAuth (0x1b2a4d8d6b40)
+W1118 21:52:26.341855     455 cache.go:189] Failed to refresh cache in background: admin controls not applicable
+W1118 21:52:26.341881     444 cache.go:189] Failed to refresh cache in background: admin controls not applicable
+I1118 21:52:27.232668     454 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x8e3a030a82131d40
+I1118 21:52:27.731539     440 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x781dea2a9665a1ff
+I1118 21:52:27.815303      10 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 3.8 Flash (Medium)"
+I1118 21:52:27.815434     190 quota_manager.go:45] doRefreshQuota: starting reload (force=true)
+I1118 21:52:27.815578     191 experiment_manager.go:66] Starting experiment refresh after login
+I1118 21:52:28.233351     485 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xcfbcdef2386c340f
+I1118 21:52:28.434182     525 code_assist_client.go:461] CCPA routed this account to AICode; serving AICode FetchConfig flags after 618.552555ms
+I1118 21:52:28.434728     191 http_helpers.go:108] UseAICodeMendel routing switch changed: false -> true
+I1118 21:52:28.434812     191 server.go:5348] [RemoteControl] Mendel flags changed (remote-control-setting-enabled=true, remote-control-proxy-server-url="jetski-webchannel.googleapis.com:443"), re-evaluating the connection
+I1118 21:52:28.435059     381 server.go:5828] [RemoteControl] Session toggle is off, staying disconnected
+I1118 21:52:28.435122     381 server.go:5511] [RemoteControl] Resolved proxyServerURL: ""
+I1118 21:52:28.435132     191 server.go:5828] [RemoteControl] Session toggle is off, staying disconnected
+I1118 21:52:28.435136     191 server.go:5511] [RemoteControl] Resolved proxyServerURL: ""
+I1118 21:52:28.435139     191 experiment_manager.go:70] Experiments refreshed after login
+I1118 21:52:28.435269     430 manager.go:1633] Reloading system slash commands
+I1118 21:52:28.435215     193 manager.go:1726] SetCycleMode called: auto
+I1118 21:52:28.663482     231 auth_store.go:199] Using file-based secret storage at /home/gvao/.config/antigravity/plugin-secrets.json
+I1118 21:52:28.811147     485 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x1d584aa47ab0b0a4
+I1118 21:52:29.016654     485 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 3.8 Flash (Medium)"
+I1118 21:52:29.016745     190 quota_manager.go:45] doRefreshQuota: starting reload (force=true)
+I1118 21:52:29.016754     191 experiment_manager.go:66] Starting experiment refresh after login
+I1118 21:52:29.017068     654 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 3.8 Flash (Medium)"
+I1118 21:52:29.017801     191 server.go:5828] [RemoteControl] Session toggle is off, staying disconnected
+I1118 21:52:29.017819     191 server.go:5511] [RemoteControl] Resolved proxyServerURL: ""
+I1118 21:52:29.017826     191 experiment_manager.go:70] Experiments refreshed after login
+I1118 21:52:29.017867     670 manager.go:1633] Reloading system slash commands
+I1118 21:52:29.017874     191 experiment_manager.go:66] Starting experiment refresh after login
+I1118 21:52:29.019156     191 server.go:5828] [RemoteControl] Session toggle is off, staying disconnected
+I1118 21:52:29.019177     191 server.go:5511] [RemoteControl] Resolved proxyServerURL: ""
+I1118 21:52:29.019186     191 experiment_manager.go:70] Experiments refreshed after login
+I1118 21:52:29.019253     709 manager.go:1633] Reloading system slash commands
+I1118 21:52:29.025133     670 manager.go:1642] Slash commands unchanged, skipping update
+I1118 21:52:29.026003     709 manager.go:1642] Slash commands unchanged, skipping update
+I1118 21:52:29.369603     190 quota_manager.go:45] doRefreshQuota: starting reload (force=true)
+I1118 21:52:29.796929     653 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xd1c4bf2454311f4d
+I1118 21:57:10.255558       1 manager.go:1726] SetCycleMode called: plan
+I1118 21:57:10.926261       1 manager.go:1726] SetCycleMode called: 
+I1118 21:57:11.446395       1 manager.go:1726] SetCycleMode called: accept-edits
+I1118 21:57:12.151437       1 manager.go:1726] SetCycleMode called: auto
+I1118 21:57:15.198586       1 manager.go:1726] SetCycleMode called: plan
+I1118 21:57:34.450792    1147 manager.go:1122] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 0s
+I1118 21:57:35.238827     958 manager.go:1122] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 0s
+I1118 21:57:35.580348    1218 manager.go:1122] Full redraw completed (RerenderAll) for conversation  (epoch 0, items 1) in 0s
+I1118 21:58:26.047600    1264 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x75845c5c434e51fc
+I1118 21:58:26.049093    1265 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x6bb3bf5029c70b42
+I1118 21:59:22.051645    1353 input_loop.go:104] HandleUserInput called with text: "/plan na minha configuração do tmux ainda está usando o ctrl+hjkl para mudar de panes, será que é por conta da sessão salva? sempre que eu abro o tmux trás um sessão de muito tempo atrás com varios panes, windows e sessions que nem uso mais, pode me ajudar a identificar?"
+I1118 21:59:22.052416    1355 conversation_manager.go:673] Starting new conversation (agent=false)
+I1118 21:59:22.052843    1355 server.go:1199] Creating new cascade trajectory (agentScript=false)
+I1118 21:59:22.052871    1355 server.go:1225] Conversation using project ID: default-cli-project
+I1118 21:59:22.095014    1355 server.go:1242] Created conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (backend=BACKEND_TYPE_UNSPECIFIED)
+I1118 21:59:22.095659    1355 server.go:3410] GetConversationDetail: found conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (active=true)
+I1118 21:59:22.096206    1355 server.go:3410] GetConversationDetail: found conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (active=true)
+I1118 21:59:22.096263    1355 conversation_manager.go:727] project: switching to conversation belonging to project ID: default-cli-project
+I1118 21:59:22.096323    1355 server.go:2267] Backend project ID updated dynamically to: default-cli-project
+I1118 21:59:22.096333    1355 cli_setting_manager.go:228] ApplyProjectPermissionGrants: no grants for project "CLI Project", cleared project permissions
+I1118 21:59:22.096346    1355 conversation_manager.go:743] project: synced active project to "CLI Project" (id=default-cli-project) from conversation switch
+I1118 21:59:22.096356    1355 conversation_manager.go:1060] Streaming conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79
+I1118 21:59:22.096428    1382 manager.go:1677] Reloading system slash commands and skills
+I1118 21:59:22.096468    1382 manager.go:1633] Reloading system slash commands
+I1118 21:59:22.096672    1355 server.go:3410] GetConversationDetail: found conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (active=true)
+I1118 21:59:22.097481    1355 server.go:1260] Starting conversation update stream for 52cf5d9e-1bc5-43e3-80aa-221e791e8b79
+I1118 21:59:22.098551     190 quota_manager.go:45] doRefreshQuota: starting reload (force=false)
+I1118 21:59:22.103372    1355 conversation_manager.go:862] Forwarding user message to conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (items=2, media=0)
+I1118 21:59:22.103439    1355 server.go:1826] Sending user message to conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (items=2, media=0)
+I1118 21:59:22.103604    1382 manager.go:1642] Slash commands unchanged, skipping update
+I1118 21:59:22.107079    1355 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:52cf5d9e-1bc5-43e3-80aa-221e791e8b79 cascade_send_latency_ms:1 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:0 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:2 trajectory_id:133947ba-b464-4def-8516-15b6d0772b6e]
+I1118 21:59:22.144885    1388 monitor_config_manager_external.go:53] externalMonitorConfigManager: initialized with embedded config (3 monitors)
+I1118 21:59:22.144939    1388 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1118 21:59:22.144964    1388 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1118 21:59:23.495635    1433 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xbd0797a410c7a06d ResponseID: 6kn-aoudNYTokPIPx9WX2Q4
+I1118 21:59:25.859830    1771 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x3428c0b241fcc058 ResponseID: 6kn-aoPKN4ebo_UPtKrAwQw
+I1118 21:59:27.541941    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 2
+I1118 22:01:45.995883     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=2, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:01:45.996129    2070 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 2 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:01:49.417340    2152 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x17619d4c49a990cc ResponseID: ekr-asHtOenhytMPiMfX-Q8
+I1118 22:01:53.103562    2246 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x33a0dd3169ce2c7 ResponseID: fkr-aqiiA9e4uMYP86vHgQ4
+I1118 22:01:57.577131    2421 model_config_manager.go:375] Propagating selected model override to backend: label="Gemini 3.8 Flash (Medium)"
+I1118 22:01:57.577223    2422 manager.go:1633] Reloading system slash commands
+I1118 22:01:57.584618    2422 manager.go:1642] Slash commands unchanged, skipping update
+I1118 22:01:58.019237    2346 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x9d9452d9ae735def ResponseID: gkr-av-EBbi7xdIPqPyZ8Qg
+I1118 22:01:58.027839    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 8
+I1118 22:01:59.225749     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=8, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:01:59.225875    2500 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 8 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:02:02.012677    2523 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x13a08b6784efb381 ResponseID: h0r-aqGuO4bP0_gPtYuRgQY
+I1118 22:02:02.021676    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 10
+I1118 22:02:03.767033     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=10, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:02:03.767108    2570 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 10 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:02:06.620710    2670 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xb8a14b73d1c2cdd1 ResponseID: jEr-au7MHdWOytMPlIyM6QM
+I1118 22:02:06.629097    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 12
+I1118 22:02:08.221074     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=12, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:02:08.221156    2462 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 12 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:02:12.662821    2778 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x84629720d327a699 ResponseID: kUr-au_zB-WuytMP-af1sAs
+I1118 22:02:14.931097    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 14
+I1118 22:02:23.132839     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=14, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:02:23.132908    2609 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 14 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:02:26.281748    2923 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1ed8af9f84eb342e ResponseID: oEr-asH3E9a0xdIPyZf0iQ8
+I1118 22:02:30.582787    3032 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x727ebf0dbd43fe42 ResponseID: o0r-auuZAdTDxdIP783deQ
+I1118 22:02:30.593262    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 18
+I1118 22:02:34.636742     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=18, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:02:34.636893    3139 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 18 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:02:37.956903    3161 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xeff0a8ac3052e4ee ResponseID: q0r-as6MGsHGiLMPn_eF2AM
+I1118 22:02:37.965253    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 20
+I1118 22:02:41.570499     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=20, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:02:41.570569    3266 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 20 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:02:50.246142    3394 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xc74b5e5d45e3af90 ResponseID: t0r-auPBD8riytMPsZOWiAQ
+I1118 22:02:54.106917    3479 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xc5384ce83fc306a3 ResponseID: u0r-apL-BOvYytMP86O1yAI
+I1118 22:02:54.154558    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "ReadFile" at step 25
+I1118 22:02:56.836354     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=25, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:02:56.836459    3086 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 25 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:03:01.612697    3624 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x5482182aeacdc750 ResponseID: wUr-aoegJ5OguMYPn4aXsA0
+I1118 22:03:02.244696    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 27
+I1118 22:03:04.316885     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=27, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:03:04.316956    3732 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 27 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:03:08.062738    3790 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x8ab9b9a93dbc91ef ResponseID: yUr-auPECKqbo_UPq_vs4Qw
+I1118 22:03:08.099703    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 29
+I1118 22:03:12.624372     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=29, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:03:12.624505    3839 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 29 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:03:15.741873    3915 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x39f8345685c0212d ResponseID: 0Ur-asXnHreho_UP9o7k8Qs
+I1118 22:03:15.765542    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 31
+I1118 22:03:17.644894     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=31, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:03:17.644959    3948 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 31 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:03:21.578841    4032 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xe02f4a2309a49826 ResponseID: 1kr-apmQE9fNytMP2_nE8Qg
+I1118 22:03:21.591884    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 33
+I1118 22:03:23.240543     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=33, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:03:23.240760    4007 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 33 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:03:27.416138    4196 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x83a3e784e7b45616 ResponseID: 20r-ap3XOcWPwbUPpeDAEQ
+I1118 22:03:27.521122    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 35
+I1118 22:03:28.030147    4275 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x4469a7c3ca0f99a0
+I1118 22:03:28.036979    4234 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0xa5faf634cb15d7f3
+I1118 22:03:28.730647     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=35, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:03:28.730710    4310 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 35 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:03:31.716607    4341 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x3f7242eb3c62b967 ResponseID: 4Ur-atTrJ_PnytMP2tT5mA0
+I1118 22:03:35.486967    3992 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xec9bd6055a1f5a91 ResponseID: 5Er-atPqKtOio_UP0djl6Q4
+I1118 22:03:36.031934    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 39
+I1118 22:03:37.432926     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=39, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:03:37.433023    4429 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 39 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:03:40.013092    4565 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x4547bf6375162a43 ResponseID: 6kr-ar_MEomgo_UP8KOhqQY
+I1118 22:03:40.124128    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 41
+I1118 22:03:43.848551     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=41, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:03:43.848634    4659 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 41 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:03:47.999467    4678 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x7399e1c3ba4af0ea ResponseID: 8Er-aoH6Hreho_UP9o7k8Qs
+I1118 22:04:02.129722    4961 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xfef03e7c61f18ddb ResponseID: _kr-aprgPP2YuMYP9-zisAM
+I1118 22:04:10.772967    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 45
+I1118 22:04:33.359398     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=45, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:04:33.359495    5207 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 45 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:04:38.072765    5275 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x379e9783b123ceac ResponseID: Ikv-arKDGtSyytMPv9TUoA0
+I1118 22:04:38.084410    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 47
+I1118 22:04:40.571155     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=47, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:04:40.571296    5337 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 47 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:04:44.301733    5436 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x575f415a0fd82aee ResponseID: KUv-as21LP7GxdIP1Z706Q0
+I1118 22:04:44.375362    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 49
+I1118 22:04:48.815802     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=49, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:04:48.815960    5529 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 49 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:04:53.555878    5592 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xdad518fc1096e112 ResponseID: Mkv-arTmAtOGytMPkMfo8Qc
+I1118 22:04:53.622051    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 51
+I1118 22:04:57.330639     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=51, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:04:57.330738    5714 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 51 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:05:01.133521    5758 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x2bc917bc515a144a ResponseID: Okv-atbeFtiG1sgPmM_mwAk
+I1118 22:05:04.596762    5852 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xd97dde9cea811cee ResponseID: Pkv-aqrlA_Ob0_gP-6DsmQU
+I1118 22:05:07.928751    1384 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 55
+I1118 22:05:17.477917     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=55, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:05:17.478006    6003 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 55 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:05:22.076429    6054 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x420385606f279f65 ResponseID: Tkv-aqOYH_jAxdIPsIuh4Qs
+I1118 22:05:34.906238    6320 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x8055f471e8d3ab48 ResponseID: W0v-aoKsOpaG1sgPgszBoQ0
+I1118 22:05:36.386497    6406 conversation_manager.go:1880] Cancelling in-progress response for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79
+I1118 22:05:36.386563    1385 server.go:1323] Stream goroutine exited for 52cf5d9e-1bc5-43e3-80aa-221e791e8b79, sending completion signal
+I1118 22:05:36.386578    6406 server.go:2504] Cancelling conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (killBackgroundTasks=false)
+I1118 22:05:36.386750    6406 server.go:1260] Starting conversation update stream for 52cf5d9e-1bc5-43e3-80aa-221e791e8b79
+I1118 22:06:43.513089    6509 input_loop.go:104] HandleUserInput called with text: "/plan lembrando que eu quero apenas no tmux, pois no tmux eu quero limpar com ctrl+l para limpar, mas ele fica mudando de pane. eu já tinha pedido antes mas não foi romovido em outra sessão agy"
+I1118 22:06:43.513518    6459 conversation_manager.go:862] Forwarding user message to conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (items=2, media=0)
+I1118 22:06:43.513543    6459 server.go:1826] Sending user message to conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (items=2, media=0)
+I1118 22:06:43.515249    6459 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:52cf5d9e-1bc5-43e3-80aa-221e791e8b79 cascade_send_latency_ms:0 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:0 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:0 trajectory_id:133947ba-b464-4def-8516-15b6d0772b6e]
+I1118 22:06:43.529311    6460 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1118 22:06:43.529341    6460 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1118 22:06:47.408445    6819 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xc6ec727ed5b12d4f ResponseID: pEv-aqjIJY29xdIP7ea8wQM
+I1118 22:06:47.489853    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 61
+I1118 22:08:02.607081     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=61, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:08:02.607219    6966 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 61 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:08:06.050864    6717 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x6d63e4c7d704585a ResponseID: 80v-auCfJpGt5NoPuqriiA8
+I1118 22:08:06.070191    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 63
+I1118 22:08:07.849144     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=63, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:08:07.849256    6589 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 63 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:08:12.809255    7174 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x789292498471335e ResponseID: -Ev-apG3LOS5wbUPs7Xh8AE
+I1118 22:08:19.260733    7294 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xa668d25176850ad6 ResponseID: _0v-avqtCtDbytMPyq-ToQ0
+I1118 22:08:19.284156    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 67
+I1118 22:08:58.845875     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=67, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:08:58.845959    7415 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 67 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:08:59.504573    7503 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x9e2907c3ac4cf9a2
+I1118 22:08:59.506665    7506 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x4f4c2760bb2231d0
+I1118 22:09:03.761993    7589 manager.go:1122] Full redraw completed (RerenderAll) for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (epoch 2, items 11) in 6ms
+I1118 22:09:12.714664    7532 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xfd0bac25315d6190 ResponseID: K0z-asreM8HGiLMPn_eF2AM
+I1118 22:09:12.725558    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 69
+I1118 22:09:33.441611    7722 manager.go:1122] Full redraw completed (RerenderAll) for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (epoch 2, items 11) in 4ms
+I1118 22:09:35.767276     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=69, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:09:35.767366    7826 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 69 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:09:39.748173    7852 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x76b2f74abc4ecbb6 ResponseID: UEz-apyPNMCs5NoPh_OvqAE
+I1118 22:09:43.744086    7999 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xa17f30ba7a65f7cd ResponseID: VEz-ap6vKe2RytMPtOyN4QM
+I1118 22:09:43.758923    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 73
+I1118 22:09:47.406733     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=73, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:09:47.406807    8049 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 73 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:09:52.240506    8125 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x8589bbd36378bce7 ResponseID: XEz-av7aH7ego_UPsa3biAk
+I1118 22:09:52.312602    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 75
+I1118 22:10:06.536678     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=75, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:10:06.536790    8260 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 75 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:10:11.083272    8303 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x858e69160928dd0d ResponseID: b0z-aoGfNKetytMPvJTz2Qg
+I1118 22:10:45.490250    8875 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x49370c7dbc8ad428 ResponseID: kEz-aqvnPI3GxdIPjfTmwQg
+I1118 22:10:49.497284     190 quota_manager.go:45] doRefreshQuota: starting reload (force=false)
+I1118 22:13:56.250670       1 artifact_detail.go:963] artifact: render applied: lines=116 maxLineW=175 termW=187 contentW=177 maxHScroll=0 hscrollActive=false
+I1118 22:14:22.208725       1 artifact_detail.go:2286] artifact renderer dismiss: fileName="implementation_plan.md" commentCount=0 commentsLen=0
+I1118 22:14:23.702079       1 artifact_view.go:419] artifact applyStatus: uri="implementation_plan.md" status=approved cursor=0
+I1118 22:14:23.702150       1 artifact_view.go:496] artifact submitAndExit: draft=map[file:///home/gvao/.gemini/antigravity-cli/brain/52cf5d9e-1bc5-43e3-80aa-221e791e8b79/implementation_plan.md:approved] text="[Approved] implementation_plan.md\n"
+I1118 22:14:23.702768    9153 input_loop.go:104] HandleUserInput called with text: "[Approved] implementation_plan.md\n"
+I1118 22:14:23.703189    9442 conversation_manager.go:862] Forwarding user message to conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (items=1, media=0)
+I1118 22:14:23.703238    9442 server.go:1826] Sending user message to conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (items=1, media=0)
+I1118 22:14:23.707133    9442 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:52cf5d9e-1bc5-43e3-80aa-221e791e8b79 cascade_send_latency_ms:0 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:1 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:2 trajectory_id:133947ba-b464-4def-8516-15b6d0772b6e]
+I1118 22:14:23.720058    9448 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1118 22:14:23.720119    9448 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1118 22:14:24.023873    9443 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xc2c4bb5cbedaea82
+I1118 22:14:24.195436    9398 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x7f28cbaa783a76ed
+I1118 22:14:27.907508    9767 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x76e6307ebef94df0 ResponseID: cU3-apnzB6OD1sgPj9Hc8Qw
+I1118 22:14:36.040513    9898 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x4c3254450d830343 ResponseID: eE3-auTBKe--uMYPmN6h0Qg
+I1118 22:14:44.551490    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 83
+I1118 22:15:46.366088     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=83, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:15:46.366161   10244 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 83 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:15:51.467912   10317 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1d3e65e68c4df2f9 ResponseID: w03-ap_NK9P7ytMPzpjeuQg
+I1118 22:15:51.815835    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 85
+I1118 22:16:01.958216     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=85, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:16:01.958278   10421 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 85 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:16:05.439042   10474 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xbac944a36202eabb ResponseID: 003-arWoBo29xdIPnozR6QU
+I1118 22:16:05.479702    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 87
+I1118 22:16:06.978348     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=87, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:16:06.978444   10536 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 87 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:16:10.821426   10597 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xbed7f61d3a2d49c0 ResponseID: 2E3-arDwFpypytMPk8-x0Q8
+I1118 22:16:10.859892    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 89
+I1118 22:16:18.195382     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=89, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:16:18.195478   10667 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 89 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:16:21.266638   10734 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x4958b341dae246fe ResponseID: 403-arG1FI7gytMP4MPu8QM
+I1118 22:16:21.321651    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 91
+I1118 22:16:22.323920     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=91, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:16:22.324013   10792 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 91 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:16:26.488814   10868 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x7bb339e11e3bc9a3 ResponseID: 503-aq2-Hfejo_UPp6js-Q4
+I1118 22:16:35.234634   11006 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xc909906db756d418 ResponseID: 7k3-aufiGMz8ytMPpoP14QQ
+I1118 22:16:35.255806    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Edit" at step 95
+I1118 22:16:48.182081     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=95, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:16:48.182182   11121 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 95 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:16:51.679070   11159 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xb61b5c6b2682add5 ResponseID: AU7-aq_ZE9P7ytMPzpjeuQg
+I1118 22:16:57.480559   11254 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x1cec3502a165f37d ResponseID: BE7-aqnDMo7gytMP4MPu8QM
+I1118 22:16:57.524283    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Edit" at step 99
+I1118 22:18:12.380883     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=99, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:18:12.380973   11459 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 99 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:18:17.501611   11482 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x9a68466ac14a541d ResponseID: VU7-aq2eNduu5NoPk_Kk0Qo
+I1118 22:18:17.581123    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 101
+I1118 22:18:19.307002     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=101, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:18:19.307088   11467 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 101 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:18:23.768708   11660 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x113d1108e2c1828a ResponseID: XE7-apXqIeejo_UPpYi2uAQ
+I1118 22:18:23.934283    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 103
+I1118 22:18:29.916064     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=103, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:18:29.916190   11749 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 103 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:18:33.728723   11812 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x2c3575dced3e6919 ResponseID: Z07-aoTHFcK_xdIPtOL10QU
+I1118 22:18:33.793936    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 105
+I1118 22:19:09.559603     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=105, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:19:09.559747   11773 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 105 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:19:14.808476   11978 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x8967e34065b938e7 ResponseID: j07-aq7eE92ho_UP9cnboAM
+I1118 22:19:14.882480    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 107
+I1118 22:19:25.896229   12117 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0xa4ba8cf8db628b5f
+I1118 22:19:25.898121   12118 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x95f1f5bda3dd78f5
+I1118 22:19:47.862916     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=107, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:19:47.863034   12133 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 107 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:19:51.242494   12197 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xb6099d8afb0d9172 ResponseID: tU7-aqrtEOzP5NoP65XJgAw
+I1118 22:19:51.306886    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 109
+I1118 22:20:10.003996     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=109, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:20:10.004069   12236 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 109 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:20:14.883740   12337 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x41fd2f3a55c0b981 ResponseID: y07-asDjM966xdIPpa_i8AQ
+I1118 22:20:14.950150    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 111
+I1118 22:20:18.326519     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=111, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:20:18.326594   12468 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 111 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:20:19.265438       1 manager.go:1726] SetCycleMode called: 
+I1118 22:20:20.731985       1 manager.go:1726] SetCycleMode called: accept-edits
+I1118 22:20:22.070155       1 manager.go:1726] SetCycleMode called: auto
+I1118 22:20:22.810704   12511 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xb809b76a5fa256d8 ResponseID: 007-au7DLI6ho_UP46X0wAY
+I1118 22:20:28.056106   12633 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xa8347d3d75895645 ResponseID: 2E7-au7YKfTUiLMPnqOTsAw
+I1118 22:20:32.579054   12738 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x9a33582bf30708bc ResponseID: 3U7-arvMK66pytMP6eTPkAU
+I1118 22:20:32.658115    6436 tool_confirmation_manager.go:185] auto mode: auto-approving file write "Edit" at step 117
+I1118 22:20:32.658157   12449 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 117 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:20:36.777189   12854 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x7b49d137c2ffe4a1 ResponseID: 4k7-arTMBrq8xdIP9tua4AE
+I1118 22:20:36.852894    6436 tool_confirmation_manager.go:236] Surfacing tool confirmation: "Bash" at step 119
+I1118 22:20:58.546486     188 input_loop.go:805] Responding to tool confirmation: convID=52cf5d9e-1bc5-43e3-80aa-221e791e8b79, stepIdx=119, approved=true, sandboxOverride=false, scope=PERMISSION_SCOPE_UNSPECIFIED, persistGrants=[], denyGrants=[]
+I1118 22:20:58.546589   12965 server.go:2738] Tool confirmation for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 step 119 (type=*gemini_coder_go_proto.Step_Generic approved=true)
+I1118 22:21:02.349804   13039 conversation_manager.go:1880] Cancelling in-progress response for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79
+I1118 22:21:02.349851   13039 server.go:2504] Cancelling conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (killBackgroundTasks=false)
+I1118 22:21:02.349813    6437 server.go:1323] Stream goroutine exited for 52cf5d9e-1bc5-43e3-80aa-221e791e8b79, sending completion signal
+I1118 22:21:02.350050   13039 server.go:1260] Starting conversation update stream for 52cf5d9e-1bc5-43e3-80aa-221e791e8b79
+I1118 22:21:03.244847       1 manager.go:1726] SetCycleMode called: plan
+I1118 22:21:03.864981       1 manager.go:1726] SetCycleMode called: 
+I1118 22:21:04.236079       1 manager.go:1726] SetCycleMode called: accept-edits
+I1118 22:21:08.686315   13099 input_loop.go:104] HandleUserInput called with text: "continue"
+I1118 22:21:08.686615   13101 conversation_manager.go:862] Forwarding user message to conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (items=1, media=0)
+I1118 22:21:08.686631   13101 server.go:1826] Sending user message to conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (items=1, media=0)
+I1118 22:21:08.688479   13101 latency_breakdown.go:168] SEND_USER_CASCADE_MESSAGE_LATENCY latency breakdown: map[active_user_state_latency_ms:0 blocking:false cascade_id:52cf5d9e-1bc5-43e3-80aa-221e791e8b79 cascade_send_latency_ms:0 hydrate_slash_commands_latency_ms:0 load_trajectory_latency_ms:0 media_count:0 media_summaries_latency_ms:0 message_origin:AGENT_MESSAGE_ORIGIN_UNSPECIFIED resolve_agent_config_latency_ms:0 save_media_latency_ms:0 saved_media_count:0 status:OK total_latency_ms:1 trajectory_id:133947ba-b464-4def-8516-15b6d0772b6e]
+I1118 22:21:08.702690   13102 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1118 22:21:08.702719   13102 monitoring.go:409] [Sonar] Resolved active tags: [jetski_mode_default policy_guardian sonar_skip_tags] (detected surface: "")
+I1118 22:21:12.775908   13136 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0x86e65fc43fc0e90a ResponseID: BU_-aqfgN_-io_UPs_TzgQc
+I1118 22:21:16.496731   13486 manager.go:1122] Full redraw completed (RerenderAll) for conversation 52cf5d9e-1bc5-43e3-80aa-221e791e8b79 (epoch 4, items 16) in 13ms
+I1118 22:21:26.320175   13657 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:streamGenerateContent?alt=sse Trace: 0xb281c21cb379209 ResponseID: FE_-asDgF8riytMPsZOWiAQ
+I1118 22:21:30.148561     190 quota_manager.go:45] doRefreshQuota: starting reload (force=false)
+I1118 22:25:15.595581       1 artifact_detail.go:963] artifact: render applied: lines=78 maxLineW=80 termW=91 contentW=81 maxHScroll=0 hscrollActive=false
+I1118 22:25:24.093960       1 artifact_detail.go:2286] artifact renderer dismiss: fileName="walkthrough.md" commentCount=0 commentsLen=0
+I1118 22:25:25.940181   14062 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:fetchAvailableModels Trace: 0x6a7c3beeed6ddf82
+I1118 22:25:25.941450   14063 http_helpers.go:709] URL: https://daily-cloudcode-pa.googleapis.com/v1internal:loadCodeAssist Trace: 0x9e472f738979dc0c
+I1118 22:26:10.474241       1 common.go:558] CLI program exited, shutting down
+I1118 22:26:10.476583       1 manager.go:940] CLI store manager shutting down
+I1118 22:26:10.478162       1 conversation_manager.go:1001] Stopping conversation stream
+I1118 22:26:10.478367   12992 server.go:1323] Stream goroutine exited for 52cf5d9e-1bc5-43e3-80aa-221e791e8b79, sending completion signal
+I1118 22:26:10.479677   14268 server.go:4395] Language server shutting down
+I1118 22:26:10.479734   14268 server.go:4422] Waiting for migrations to complete to prevent partial migration state...
+E1118 22:26:10.480110     114 file_watcher.go:194] skipping empty or temp file: 
+E1118 22:26:10.480143     114 file_watcher.go:194] skipping empty or temp file: 
+E1118 22:26:10.480148     114 file_watcher.go:194] skipping empty or temp file: 

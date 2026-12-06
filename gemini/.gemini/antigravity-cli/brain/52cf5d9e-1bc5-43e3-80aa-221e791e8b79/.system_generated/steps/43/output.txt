@@ -1,0 +1,14 @@
+Created At: 2026-11-18T22:03:58-03:00
+Completed At: 2026-11-18T22:03:58-03:00
+Command exited with code 0.
+
+Command output:
+total 32
+drwxrwxr-x  8 gvao gvao 4096 nov 15 00:23 .
+drwxrwxr-x  3 gvao gvao 4096 nov  3 00:28 ..
+drwxrwxr-x 10 gvao gvao 4096 nov  3 00:58 tmux
+drwxrwxr-x  5 gvao gvao 4096 nov  3 00:58 tmux-continuum
+drwxrwxr-x 10 gvao gvao 4096 nov  3 00:58 tmux-resurrect
+drwxrwxr-x  3 gvao gvao 4096 nov  3 00:58 tmux-sensible
+drwxrwxr-x  5 gvao gvao 4096 nov  3 00:58 tmux-yank
+drwxrwxr-x  9 gvao gvao 4096 nov  3 00:28 tpm

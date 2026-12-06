@@ -1,0 +1,8 @@
+Created At: 2026-11-15T00:21:11-03:00
+Completed At: 2026-11-15T00:21:12-03:00
+Command exited with code 0.
+
+Command output:
+./tmux
+./tmux/.tmux.conf
+./tmux/.tmux

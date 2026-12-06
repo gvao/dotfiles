@@ -1,0 +1,3 @@
+Created At: 2026-11-14T23:25:13-03:00
+Completed At: 2026-11-14T23:25:38-03:00
+A1: Projeção Assíncrona via Canais do Go / Event Bus (desacoplamento em background ilustrando consistência eventual)

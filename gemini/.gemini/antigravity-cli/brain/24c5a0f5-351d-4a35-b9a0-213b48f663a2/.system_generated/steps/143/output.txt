@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+140-| :--- | :--- |
+141-| `Super + Shift + r` | **Recarrega** a configuração do Sway (sem reiniciar). |
+142-| `Super + Shift + c` | **Recarrega** a configuração do Sway (alias alternativo). |
+143:| `Super + Shift + q` | **Sair do Sway** com confirmação visual via `swaynag`. |
+144:| `Super + Shift + Escape` | **Sair do Sway** imediatamente (sem confirmação). |
+145-
+146----
+147-

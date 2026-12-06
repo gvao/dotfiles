@@ -1,0 +1,4 @@
+Command exited with code 2.
+
+Command output:
+ls: não foi possível acessar '/home/gvao/.dotfiles/TMUX*': Arquivo ou diretório inexistente

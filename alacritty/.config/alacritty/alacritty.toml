@@ -1,3 +1,6 @@
+[general]
+import = ["~/.config/alacritty/themes/noctalia.toml"]
+
 # ==============================================================================
 # Alacritty Configuration
 # Otimizado para máxima produtividade, conforto visual e baixo consumo de recursos
@@ -7,9 +10,9 @@
 live_config_reload = true
 
 # Tema de cores: Catppuccin Mocha
-import = [
-    "~/.config/alacritty/catppuccin-mocha.toml"
-]
+# import = [
+#     "~/.config/alacritty/catppuccin-mocha.toml"
+# ]
 
 [env]
 TERM = "xterm-256color"
@@ -34,7 +37,7 @@ y = 0
 # Tipografia & Legibilidade
 # ------------------------------------------------------------------------------
 [font]
-size = 14.0
+size = 10.0
 
 # Espaçamento vertical extra (y = 2) para maior descanso visual na leitura de código
 offset = { x = 0, y = 0 }

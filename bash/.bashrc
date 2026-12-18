@@ -160,6 +160,7 @@ source "$OSH"/oh-my-bash.sh
 # Added by Antigravity CLI installer
 export PATH="/home/gvao/.local/bin:$PATH"
 export PATH="$PATH:/opt/nvim-linux-x86_64/bin"
+export PATH="$PATH:/usr/local/go/bin:$HOME/go/bin"
 
 # Modo Vi por padrão na linha de comando
 set -o vi
@@ -215,3 +216,4 @@ bind -m vi-command -x '"y": __vi_yank_to_clipboard'
 bind -m vi-command -x '"p": __vi_paste_from_clipboard'
 bind -m vi-command -x '"P": __vi_Paste_from_clipboard'
 
+. "$HOME/.cargo/env"
